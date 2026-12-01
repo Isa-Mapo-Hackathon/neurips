@@ -2,12 +2,12 @@
 
 Team workspace for the [NeurIPS 2026 ML Intern Reproductions hackathon](https://huggingface.co/Neurips-2026-MLIntern-Repro).
 
-## 候选论文
+## Candidate papers
 
-| 论文 | 核心研究问题 |
+| Paper | Research question |
 |---|---|
-| [Who&When Pro](https://arxiv.org/abs/2607.09996) | 能否根据执行日志，定位哪个智能体在哪一步导致了任务失败？ |
-| [AutoSaddler](https://arxiv.org/abs/2608.23041) | 根据失败日志改进智能体的工具和工作流程，能否提高它在新任务上的成功率？ |
-| [CALI](https://arxiv.org/abs/2601.23026) | 观测到异常时，能否区分是测量出了错，还是系统本身发生了变化，并找出根因？ |
-| [C-GRPO](https://arxiv.org/abs/2611.05591) | 训练时，能否按题目调整答案采样次数，在减少总采样量的同时保持数学解题准确率？ |
-| [Neural Neural Scaling Laws（NeuNeu）](https://arxiv.org/abs/2601.19831) | 根据训练早期的数据，能多准确地预测模型在训练后期的各项下游任务表现？ |
+| [Who&When Pro](https://arxiv.org/abs/2607.09996) | Can execution logs reveal which agent caused a task to fail and at which step? |
+| [AutoSaddler](https://arxiv.org/abs/2608.23041) | Can changes to an agent's tools and workflow, guided by logs from failed runs, improve its success rate on new tasks? |
+| [CALI](https://arxiv.org/abs/2601.23026) | Can we identify the cause of an anomaly and tell whether it stems from a measurement error or a change in the system itself? |
+| [C-GRPO](https://arxiv.org/abs/2611.05591) | Can varying the number of answers sampled per math problem reduce the total number of training samples while preserving accuracy? |
+| [Neural Neural Scaling Laws (NeuNeu)](https://arxiv.org/abs/2601.19831) | How accurately can early training data predict a model's performance on downstream tasks later in training? |
