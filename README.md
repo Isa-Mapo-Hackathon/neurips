@@ -11,3 +11,5 @@ Team workspace for the [NeurIPS 2026 ML Intern Reproductions hackathon](https://
 | [CALI](https://arxiv.org/abs/2601.23026) | Can we identify the cause of an anomaly and tell whether it stems from a measurement error or a change in the system itself? |
 | [C-GRPO](https://arxiv.org/abs/2611.05591) | Can varying the number of answers sampled per math problem reduce the total number of training samples while preserving accuracy? |
 | [Neural Neural Scaling Laws (NeuNeu)](https://arxiv.org/abs/2601.19831) | How accurately can early training data predict a model's performance on downstream tasks later in training? |
+| [Rational Tuning of LLM Cascades](https://arxiv.org/abs/2501.09345) | With 30 or fewer labeled examples, can modeling a cascade's errors probabilistically pick better escalation thresholds than Bayesian optimization, giving a better error vs. cost tradeoff? |
+| [ProSearch](https://arxiv.org/abs/2610.41396) | When a search must meet several constraints at once, does reranking the top 100 candidates improve retrieval quality (nDCG@10) over first-stage retrieval alone? |
