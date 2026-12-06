@@ -17,7 +17,7 @@
 
 - **All-at-Once** — The released harness (`whowhen_eval`, pinned commit), unchanged.
 - **Step-by-step** — Not released by the authors (asked in an issue on ag2ai/whowhen_pro, Dec 6). We implement it from the Appendix K.2 prompt template, closed-book, with the loop logic of the original Who&When repo (ag2ai/Agents_Failure_Attribution). The transcript is revealed one step at a time using the harness's own step rendering; at each step the model answers Yes/No on whether the latest step is a decisive error. The first Yes is the predicted step, and its author is the predicted agent. Prompt building, model calls and step scoring reuse the harness, so the protocol is the only difference.
-- **Step-by-step edge cases (not specified in the paper)** — If no step is ever flagged, or a reply is neither Yes nor No, the trace gets no prediction for that step and evaluation continues to the next step; a trace with no flagged step counts as wrong. We report how often each happens.
+- **Step-by-step edge cases (not specified in the paper)** — A reply that is neither Yes nor No is treated as No and evaluation continues to the next step. A trace with no flagged step counts as wrong. We report how often each happens.
 
 ## Verdict rule (written before running)
 
