@@ -1,0 +1,13 @@
+[taxonomy] 17 modes: P.1, P.2, R.1, R.2, R.3, R.4, PL.1, PL.2, A.1, A.2, A.3, A.4, V.1, V.2, C.1, C.2, C.3
+[math] 5 pending, 0 skipped (already on disk), 443 held back by --max-traces -> whowhen_pro/results/openai_openai_gpt-oss-120b_deepinfra/math.jsonl
+  [math] 1/5 (20%) failed=0 0.12/s eta=35s
+  [math] 2/5 (40%) failed=0 0.14/s eta=21s
+  [math] 3/5 (60%) failed=0 0.18/s eta=11s
+  [math] 4/5 (80%) failed=0 0.12/s eta=8s
+  [math] 5/5 (100%) failed=0 0.11/s eta=0s
+
+=== run summary ===
+  benchmarks: 1
+  done:       5
+  skipped:    0 (already on disk)
+  failed:     0
