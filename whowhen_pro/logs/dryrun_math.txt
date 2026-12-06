@@ -1,0 +1,11 @@
+[taxonomy] 17 modes: P.1, P.2, R.1, R.2, R.3, R.4, PL.1, PL.2, A.1, A.2, A.3, A.4, V.1, V.2, C.1, C.2, C.3
+[math] 2 pending, 0 skipped (already on disk), 446 held back by --max-traces -> whowhen_pro/results/openai_gpt-4o-mini/math.jsonl
+  [math] 1/2 (50%) failed=0 1049.27/s eta=0s
+  [math] 2/2 (100%) failed=0 2059.56/s eta=0s
+
+=== run summary ===
+  benchmarks: 1
+  done:       2
+  skipped:    0 (already on disk)
+  failed:     0
+  (dry run — nothing written)
