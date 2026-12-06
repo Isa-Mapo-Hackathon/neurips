@@ -4,11 +4,12 @@
 
 ## Scope
 
-- **Models** — Qwen3.5-122B and Gemma 4, pending a pilot. Record the final model IDs before scoring the evaluation subset.
-- **Modality** — Text only. Table 5 averages step accuracy over three modalities and reports no per-modality breakdown, so our text-only gaps cannot be compared directly to its numbers. We test the direction of the claim, not its exact size.
+- **Models** — gpt-oss-120b (primary), plus one second model chosen at the pilot on projected cost only: DeepSeek-V4-Pro if affordable, otherwise Gemma 4 31B. Record exact model IDs before scoring the evaluation subset. Originally planned Qwen3.5-122B is not served by Hugging Face Inference Providers.
+- **Provider** — Hugging Face Inference Providers. One provider is pinned per model for all runs and recorded here before the full runs.
+- **Modality** — Text only. gpt-oss-120b and DeepSeek-V4-Pro are text-only models in the paper, so their Table 5 numbers are text-only and directly comparable to ours. Gemma 4's Table 5 numbers are averaged over three modalities, so for Gemma we test direction only.
 - **Subset** — 500 text traces, stratified by source benchmark and error mode in proportion to the full text split, sampling seed 0. Trace IDs are saved to `results/subset_ids.txt` before any model is run. The paper's exact 1,444-trace subset is not released. Both protocols run on the same traces for each model. If the pilot shows 500 traces don't fit the budget, we reduce to 300 and record the change here before the full runs.
-- **Decoding** — Temperature 0, one run per model and protocol. The paper does not report its decoding settings.
-- **Possible extension** — Image traces (500, same stratification and settings). We decide after the pilot and before any full text run, based only on projected cost: we add image only if projected spend for text plus image stays within our credits. The decision is recorded here before the full runs. If added, text and image get separate verdicts under the same rule, and the text verdict stands on its own.
+- **Decoding** — Temperature 0 requested, one run per model and protocol. Both candidate models are reasoning models, and the harness silently drops parameters a provider doesn't support, so we record whether temperature 0 was actually applied. Reasoning effort and the output token cap are set at the smoke test and recorded here before the full runs. The paper does not report its decoding settings.
+- **Possible extension** — Image traces (500, same stratification and settings), only for a second model that accepts images. We decide after the pilot and before any full text run, based only on projected cost. The decision is recorded here before the full runs. If added, text and image get separate verdicts under the same rule, and the text verdict stands on its own.
 
 ## Verdict rule (written before running)
 
@@ -18,15 +19,15 @@ For each model, gap = All-at-Once step accuracy minus Step-by-step step accuracy
 - **Falsified within scope** — For either model, the whole interval is at or below 0 (Step-by-step ties or wins).
 - **Inconclusive** — Any interval crosses 0, or either model lacks a complete paired evaluation.
 
-**Context, not pass/fail** — We report each gap next to the Table 5 gaps (7.4 points for Qwen3.5-122B, 8.3 for Gemma 4), knowing those are averaged over modalities.
+**Context, not pass/fail** — We report each gap next to its Table 5 gap: gpt-oss-120b 10.8 points, DeepSeek-V4-Pro 3.9, Gemma 4 8.3. For the text-only models we also report whether the paper's gap falls inside our 95% interval. Gemma 4's reference is averaged over modalities, so it is context only.
 
-**Sanity check before the verdict** — On text, the paper reports All-at-Once step accuracy of 73.9% for Qwen3.5-122B and 68.4% for Gemma 4 (Table 4, full text set). If our All-at-Once accuracy is more than 10 points away from these, we treat it as a likely setup problem and investigate before deciding the verdict.
+**Sanity check before the verdict** — On text, the paper reports All-at-Once step accuracy of 63.9% for gpt-oss-120b, 68.7% for DeepSeek-V4-Pro and 68.4% for Gemma 4 (Table 4, full text set; 62.6%, 66.2% and 59.7% on the Table 5 subset). If our All-at-Once accuracy is more than 10 points away from the Table 4 number, we treat it as a likely setup problem and investigate before deciding the verdict.
 
 ## Noise handling
 
 - Gaps use paired comparisons: each trace is scored under both protocols.
 - 95% confidence intervals come from a paired bootstrap: 10,000 resamples of traces with replacement, percentile interval, bootstrap seed 0.
-- Traces where a model's output can't be parsed count as wrong, for both protocols. We report how many there were.
+- Traces where a model's output can't be parsed, including outputs cut off by the token cap, count as wrong, for both protocols. We report how many there were.
 
 ## Results
 
