@@ -1,0 +1,46 @@
+Subset summary: n=500, seed=0, source=text.jsonl
+Full split: 6257 traces in 85 (benchmark, error mode) strata
+Strata with 0 slots (too small for their share to round up): 5
+  bigcodebench/A.2 (1 in full split)
+  bigcodebench/PL.1 (3 in full split)
+  humaneval/R.4 (1 in full split)
+  livecodebench_pro/A.2 (5 in full split)
+  math/R.1 (4 in full split)
+
+benchmark            full   share  subset   share    diff
+---------------------------------------------------------------
+tablebench            913  14.59%      72  14.40%   -0.19
+dsqa                  830  13.27%      67  13.40%   +0.13
+databench             818  13.07%      65  13.00%   -0.07
+scibench              555   8.87%      45   9.00%   +0.13
+simpleqa_verified     509   8.13%      41   8.20%   +0.07
+math                  448   7.16%      36   7.20%   +0.04
+mmlu_pro              371   5.93%      29   5.80%   -0.13
+dabench               327   5.23%      26   5.20%   -0.03
+alfworld              311   4.97%      25   5.00%   +0.03
+dacode                306   4.89%      24   4.80%   -0.09
+gaia                  302   4.83%      25   5.00%   +0.17
+bigcodebench          195   3.12%      16   3.20%   +0.08
+gpqa                  143   2.29%      11   2.20%   -0.09
+livecodebench_pro     129   2.06%      10   2.00%   -0.06
+kramabench             82   1.31%       7   1.40%   +0.09
+humaneval              18   0.29%       1   0.20%   -0.09
+total                6257             500
+
+error mode    full   share  subset   share    diff
+--------------------------------------------------------
+A.3           1207  19.29%      97  19.40%   +0.11
+R.4           1120  17.90%      91  18.20%   +0.30
+R.2           1089  17.40%      86  17.20%   -0.20
+R.3            739  11.81%      58  11.60%   -0.21
+R.1            621   9.92%      48   9.60%   -0.32
+V.2            486   7.77%      40   8.00%   +0.23
+C.3            346   5.53%      29   5.80%   +0.27
+A.2            287   4.59%      22   4.40%   -0.19
+V.1            128   2.05%      10   2.00%   -0.05
+PL.1            90   1.44%       7   1.40%   -0.04
+A.4             53   0.85%       4   0.80%   -0.05
+C.2             33   0.53%       3   0.60%   +0.07
+A.1             31   0.50%       3   0.60%   +0.10
+C.1             27   0.43%       2   0.40%   -0.03
+total         6257             500
