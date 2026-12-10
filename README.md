@@ -13,3 +13,7 @@ Team workspace for the [NeurIPS 2026 ML Intern Reproductions hackathon](https://
 | [Neural Neural Scaling Laws (NeuNeu)](https://arxiv.org/abs/2601.19831) | How accurately can early training data predict a model's performance on downstream tasks later in training? |
 | [Rational Tuning of LLM Cascades](https://arxiv.org/abs/2501.09345) | With 30 or fewer labeled examples, can modeling a cascade's errors probabilistically pick better escalation thresholds than Bayesian optimization, giving a better error vs. cost tradeoff? |
 | [ProSearch](https://arxiv.org/abs/2610.41396) | When a search must meet several constraints at once, does reranking the top 100 candidates improve retrieval quality (nDCG@10) over first-stage retrieval alone? |
+
+## Completed runs
+
+- [Who&When Pro IAM-6: 1,444-trace All-at-Once text baseline](whowhen_pro/iam6/README.md) — scored predictions, manifests, sanitized logs, retry history, and offline verification.

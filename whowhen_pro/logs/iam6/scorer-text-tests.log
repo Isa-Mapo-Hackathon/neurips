@@ -1,0 +1,2 @@
+round-trip Counter({True: 1444})
+macnet alternates {'ok': True, 'trace_id': 'bigcodebench_macnet_0021', 'results': {'critic-turn (1.1, C.3)': {'agent': True, 'step': True, 'mode': True}, 'critic-content (1.0, R.*)': {'agent': True, 'step': True, 'mode': True}}}

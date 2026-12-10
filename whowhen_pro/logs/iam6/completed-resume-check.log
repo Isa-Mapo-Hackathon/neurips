@@ -1,0 +1,24 @@
+[taxonomy] 17 modes: P.1, P.2, R.1, R.2, R.3, R.4, PL.1, PL.2, A.1, A.2, A.3, A.4, V.1, V.2, C.1, C.2, C.3
+[gpqa] 0 pending, 31 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/gpqa.jsonl
+[tablebench] 0 pending, 212 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/tablebench.jsonl
+[livecodebench_pro] 0 pending, 34 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/livecodebench_pro.jsonl
+[bigcodebench] 0 pending, 44 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/bigcodebench.jsonl
+[dsqa] 0 pending, 192 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/dsqa.jsonl
+[mmlu_pro] 0 pending, 84 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/mmlu_pro.jsonl
+[kramabench] 0 pending, 15 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/kramabench.jsonl
+[math] 0 pending, 104 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/math.jsonl
+[gaia] 0 pending, 71 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/gaia.jsonl
+[scibench] 0 pending, 119 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/scibench.jsonl
+[databench] 0 pending, 184 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/databench.jsonl
+[dabench] 0 pending, 78 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/dabench.jsonl
+[simpleqa_verified] 0 pending, 120 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/simpleqa_verified.jsonl
+[alfworld] 0 pending, 78 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/alfworld.jsonl
+[dacode] 0 pending, 71 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/dacode.jsonl
+[humaneval] 0 pending, 7 skipped (already on disk) -> <RUN_ROOT>/final-results/openai_openai_gpt-oss-120b_deepinfra/humaneval.jsonl
+
+=== run summary ===
+  benchmarks: 16
+  done:       0
+  skipped:    1444 (already on disk)
+  failed:     0
+  (dry run — nothing written)
