@@ -1,0 +1,30 @@
+{
+  "protocol": "all_at_once",
+  "model": "openai/openai/gpt-oss-120b:deepinfra",
+  "trace_id": "gpqa_debate_0067",
+  "framework": "debate",
+  "benchmark": "gpqa",
+  "modality": "text",
+  "error_mode": "R.2",
+  "timestamp": "2026-12-09T08:46:16+00:00",
+  "score": {
+    "agent": false,
+    "step": false,
+    "mode": false
+  },
+  "usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "total_tokens": null
+  },
+  "duration_s": 0.58,
+  "error": "APIError: litellm.APIError: APIError: OpenAIException - Error code: 402",
+  "prediction": null,
+  "ground_truth": {
+    "agents": [
+      "agent_2"
+    ],
+    "round": 0,
+    "mode": "R.2"
+  }
+}

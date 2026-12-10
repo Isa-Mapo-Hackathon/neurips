@@ -1,0 +1,15 @@
+{
+  "rows_checked": 1444,
+  "all_text": true,
+  "ground_truth_removed_prompt_unchanged": true,
+  "sampled_frameworks": [
+    "alfagent",
+    "debate",
+    "dylan",
+    "macnet",
+    "magentic-one",
+    "mathchat",
+    "metagpt",
+    "smolagents"
+  ]
+}

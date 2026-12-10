@@ -1,0 +1,288 @@
+{
+  "manifest_count": 1444,
+  "records": 1444,
+  "completed_requests": 1444,
+  "exact_step_matches": 1070,
+  "denominator": 1444,
+  "missing_ids": [],
+  "failed_ids": [],
+  "unparseable_ids": [
+    "scibench_dylan_0023"
+  ],
+  "parse_warning_ids": [
+    "bigcodebench_macnet_0078",
+    "databench_smolagents_0141",
+    "dsqa_smolagents_0485",
+    "scibench_dylan_0023",
+    "scibench_dylan_0081",
+    "simpleqa_verified_magentic-one_0410"
+  ],
+  "duplicate_ids": [],
+  "unexpected_ids": [],
+  "malformed_records": [],
+  "score_mismatches": [],
+  "metadata_mismatches": [],
+  "usage": {
+    "input_tokens": 6159963,
+    "output_tokens": 931735,
+    "total_tokens": 7091698
+  },
+  "missing_usage_ids": [],
+  "http_status_counts": {
+    "402": 1,
+    "200": 1444,
+    "429": 21,
+    "RemoteProtocolError": 2
+  },
+  "http_attempts": 1468,
+  "sdk_retry_attempts": 23,
+  "repeated_http_ids": {
+    "gpqa_debate_0067": 2,
+    "tablebench_smolagents_0492": 2,
+    "tablebench_smolagents_0055": 2,
+    "bigcodebench_macnet_0033": 2,
+    "dsqa_smolagents_0148": 3,
+    "dsqa_smolagents_0416": 2,
+    "dsqa_smolagents_0075": 2,
+    "dsqa_smolagents_0395": 2,
+    "dsqa_smolagents_0595": 2,
+    "dsqa_smolagents_0084": 2,
+    "dsqa_smolagents_0019": 2,
+    "math_mathchat_0171": 4,
+    "gaia_magentic-one_0106": 2,
+    "gaia_magentic-one_0297": 2,
+    "databench_smolagents_0377": 3,
+    "dabench_smolagents_0309": 3,
+    "dabench_smolagents_0151": 2,
+    "dabench_smolagents_0244": 2,
+    "dabench_smolagents_0321": 2
+  },
+  "unmapped_http_attempts": 0,
+  "per_benchmark": {
+    "gpqa": {
+      "denominator": 31,
+      "records": 31,
+      "exact_step_matches": 24,
+      "accuracy": 0.7741935483870968,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 321372,
+        "output_tokens": 30469,
+        "total_tokens": 351841
+      }
+    },
+    "tablebench": {
+      "denominator": 212,
+      "records": 212,
+      "exact_step_matches": 187,
+      "accuracy": 0.8820754716981132,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 536927,
+        "output_tokens": 111969,
+        "total_tokens": 648896
+      }
+    },
+    "livecodebench_pro": {
+      "denominator": 34,
+      "records": 34,
+      "exact_step_matches": 19,
+      "accuracy": 0.5588235294117647,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 203152,
+        "output_tokens": 43336,
+        "total_tokens": 246488
+      }
+    },
+    "bigcodebench": {
+      "denominator": 44,
+      "records": 44,
+      "exact_step_matches": 37,
+      "accuracy": 0.8409090909090909,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 176288,
+        "output_tokens": 37988,
+        "total_tokens": 214276
+      }
+    },
+    "dsqa": {
+      "denominator": 192,
+      "records": 192,
+      "exact_step_matches": 130,
+      "accuracy": 0.6770833333333334,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 1257018,
+        "output_tokens": 107499,
+        "total_tokens": 1364517
+      }
+    },
+    "mmlu_pro": {
+      "denominator": 84,
+      "records": 84,
+      "exact_step_matches": 81,
+      "accuracy": 0.9642857142857143,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 307480,
+        "output_tokens": 46429,
+        "total_tokens": 353909
+      }
+    },
+    "kramabench": {
+      "denominator": 15,
+      "records": 15,
+      "exact_step_matches": 5,
+      "accuracy": 0.3333333333333333,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 65734,
+        "output_tokens": 15653,
+        "total_tokens": 81387
+      }
+    },
+    "math": {
+      "denominator": 104,
+      "records": 104,
+      "exact_step_matches": 90,
+      "accuracy": 0.8653846153846154,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 539800,
+        "output_tokens": 82830,
+        "total_tokens": 622630
+      }
+    },
+    "gaia": {
+      "denominator": 71,
+      "records": 71,
+      "exact_step_matches": 54,
+      "accuracy": 0.7605633802816901,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 272712,
+        "output_tokens": 52987,
+        "total_tokens": 325699
+      }
+    },
+    "scibench": {
+      "denominator": 119,
+      "records": 119,
+      "exact_step_matches": 96,
+      "accuracy": 0.8067226890756303,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 1,
+      "usage": {
+        "input_tokens": 785842,
+        "output_tokens": 95147,
+        "total_tokens": 880989
+      }
+    },
+    "databench": {
+      "denominator": 184,
+      "records": 184,
+      "exact_step_matches": 147,
+      "accuracy": 0.7989130434782609,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 461523,
+        "output_tokens": 87604,
+        "total_tokens": 549127
+      }
+    },
+    "dabench": {
+      "denominator": 78,
+      "records": 78,
+      "exact_step_matches": 56,
+      "accuracy": 0.717948717948718,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 219024,
+        "output_tokens": 49960,
+        "total_tokens": 268984
+      }
+    },
+    "simpleqa_verified": {
+      "denominator": 120,
+      "records": 120,
+      "exact_step_matches": 81,
+      "accuracy": 0.675,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 414828,
+        "output_tokens": 63245,
+        "total_tokens": 478073
+      }
+    },
+    "alfworld": {
+      "denominator": 78,
+      "records": 78,
+      "exact_step_matches": 35,
+      "accuracy": 0.44871794871794873,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 299172,
+        "output_tokens": 42868,
+        "total_tokens": 342040
+      }
+    },
+    "dacode": {
+      "denominator": 71,
+      "records": 71,
+      "exact_step_matches": 22,
+      "accuracy": 0.30985915492957744,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 277919,
+        "output_tokens": 58832,
+        "total_tokens": 336751
+      }
+    },
+    "humaneval": {
+      "denominator": 7,
+      "records": 7,
+      "exact_step_matches": 6,
+      "accuracy": 0.8571428571428571,
+      "missing": 0,
+      "failed": 0,
+      "unparseable": 0,
+      "usage": {
+        "input_tokens": 21172,
+        "output_tokens": 4919,
+        "total_tokens": 26091
+      }
+    }
+  },
+  "complete": true
+}

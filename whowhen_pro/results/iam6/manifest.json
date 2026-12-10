@@ -1,0 +1,52 @@
+{
+  "python": "3.11.15",
+  "project_commit": "75ee8a3fd1be61c9e186c03dfd255ff450bc129a",
+  "evaluator": {
+    "url": "https://github.com/ag2ai/whowhen_pro",
+    "vcs_info": {
+      "vcs": "git",
+      "commit_id": "2c0d925a224a0a207cdd9669ffed5db911d19abd",
+      "requested_revision": "2c0d925a224a0a207cdd9669ffed5db911d19abd"
+    }
+  },
+  "release_sha256": "51403bfd1b6570d0a9f8e62d25a50aa62504cb1264c33a3627ead893b7e2dd51",
+  "release_rows": 6257,
+  "sample_rows": 1444,
+  "sampling": "random.Random(0).sample(rows, 1444), input release order, output sampled order",
+  "benchmarks": {
+    "gpqa": 31,
+    "tablebench": 212,
+    "livecodebench_pro": 34,
+    "bigcodebench": 44,
+    "dsqa": 192,
+    "mmlu_pro": 84,
+    "kramabench": 15,
+    "math": 104,
+    "gaia": 71,
+    "scibench": 119,
+    "databench": 184,
+    "dabench": 78,
+    "simpleqa_verified": 120,
+    "alfworld": 78,
+    "dacode": 71,
+    "humaneval": 7
+  },
+  "smoke_rows": 5,
+  "smoke_overlap_ids": [
+    "math_debate_0002",
+    "math_debate_0005"
+  ],
+  "existing_cohort_scored_rows": 0,
+  "checksums": {
+    "ordered_ids.txt": "4b8b4bbd21ea2e04b458727a44b6f450a6667598dcbbd0881c2b14b4820b07be",
+    "preserved_subset_500_ids.txt": "0daf54596c955df90640e937ed59b398b5402b939fed1a2e7a7540cd6172c861",
+    "frozen/data/text.jsonl": "fc2036111305c6ec471fa2bc6f526edcc8338e727ab6688d6f425d448cf3177f",
+    "frozen/taxonomy.yaml": "f5d77edee84622e025519c31404a5b741ff4e008171392e35df0cceebd41d140"
+  },
+  "dataset": {
+    "repo": "Leoxx/whowhen_pro",
+    "license": "CC-BY-4.0",
+    "card": "https://huggingface.co/datasets/Leoxx/whowhen_pro",
+    "terms_checked": "2026-12-10"
+  }
+}

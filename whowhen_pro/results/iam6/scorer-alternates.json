@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "trace_id": "bigcodebench_macnet_0021",
+  "results": {
+    "critic-turn (1.1, C.3)": {
+      "agent": true,
+      "step": true,
+      "mode": true
+    },
+    "critic-content (1.0, R.*)": {
+      "agent": true,
+      "step": true,
+      "mode": true
+    }
+  }
+}

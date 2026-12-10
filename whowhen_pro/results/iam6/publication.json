@@ -1,0 +1,30 @@
+{
+  "removed_fields": [
+    "raw_output",
+    "prediction.reason",
+    "ground_truth.accepted_predictions_note",
+    "trace_path"
+  ],
+  "removed_artifacts": [
+    "full prompts",
+    "duplicate source dataset",
+    "duplicate first-checkpoint result",
+    "local credential loader and machine-specific process files"
+  ],
+  "log_transforms": [
+    "Replace original artifact root with <RUN_ROOT>",
+    "Remove ANSI color escapes",
+    "Normalize trailing blank lines to one final newline"
+  ],
+  "original_final_ordered_sha256": "f420c17c7b1721f81a582a098b929d375ca3c88c0d0c2251e6a952808d466f22",
+  "original_log_sha256": {
+    "first-trace.log": "22aef3d3142b9e9bd8ce13b09a18a7ead1f5db8b3c1894a1838891a4627c02f6",
+    "dry-run.log": "59457b21e1a677d0e1105344cb2af896f98a11ec91389a261869c7912b7f1b6b",
+    "full-run.log": "ebb0571f1d1443fccd7fa32e57a20c1f641595dbcadb56640c194c3964b679e6",
+    "scorer-text-tests.log": "d1641cad20063dc7f154730d28867e00de1d4cd6e75eb90adefa856ed50cac46",
+    "retry-01.log": "ea7cfec03dff743725da6d5296a50a5eeca967b5f8e53aff1029ffe0ee8450d2",
+    "scorer-tests.log": "04f136355b7701e099c5be2aa077b57e967f3ae782fbb7388aa79a20599221bf",
+    "completed-resume-check.log": "025e37172b96922c49ea0959157ba742ea0415176cdb69b072c0755e7fbfd7a1"
+  },
+  "source_parity": "All other published prediction fields match the original per ID; checked locally before publication."
+}
