@@ -1,6 +1,6 @@
-# IAM-7: GLM-5 checkpoint — evaluation blocked
+# IAM-7: GLM-5 evidence and guarded continuation
 
-**Observed exact-step: 0/1 (0%); 1,443 of 1,444 IDs remain missing.** This is a partial checkpoint for [issue #8](https://github.com/Isa-Mapo-Hackathon/neurips/issues/8), not a completed benchmark or a model comparison. Paid inference stopped after the first response because its projected cost materially exceeded the baseline estimate. The owner spending decision remains pending. Do not merge this draft as a completed evaluation.
+**Historical first checkpoint: 0/1 observed exact-step (0%); 1,443 IDs were missing.** Current continuation authorization and guard behavior are documented in [CONTINUATION.md](CONTINUATION.md). The owner has since authorized USD 50 total and Home granted capacity; the following checkpoint account describes the original hold. This is a partial checkpoint for [issue #8](https://github.com/Isa-Mapo-Hackathon/neurips/issues/8), not a completed benchmark or a model comparison. Paid inference stopped after the first response because its projected cost materially exceeded the baseline estimate. The owner spending decision was pending at that checkpoint. Do not merge this draft as a completed evaluation.
 
 The first ordered ID, `gpqa_debate_0067`, returned HTTP 200 with an empty visible answer and `finish_reason=length`. It exhausted the 8,192 output-token cap and is unparseable, so the pinned scorer counts it wrong. The successful response remains in the resume store and must never be retried for a better answer. There are zero request-error IDs, zero duplicates and one completed ID. The other 1,443 IDs are missing, not scored misses. GPQA has 0/1 observed with 30/31 missing; every other benchmark has zero observations. [`summary.json`](../results/iam7/summary.json) lists all missing IDs and all per-benchmark observed and cohort denominators.
 
@@ -42,7 +42,7 @@ From the repository root, with the pinned requirements installed:
 
 The completed-ID dry-run returned **0 done, 1 skipped, 0 failed** without adding an HTTP attempt. The guard and evaluator PIDs were absent and the evaluator lock could be acquired when checked; the snapshot is in `process-status.json`. The native worker was still active preparing this PR at that timestamp; its final settlement is reported separately through Orca.
 
-## Resume only after owner continuation approval
+## Resume command (owner approval now recorded in CONTINUATION.md)
 
 On the original Ubuntu checkout, the retained store is `whowhen-pro/iam7-glm5/results`. It contains the one completed empty response. The following is the precise ID-resuming command for the remaining 1,443 IDs, **conditional on a new owner decision relayed by Home**:
 
@@ -52,9 +52,9 @@ IAM7_RUN_ROOT="$PWD/whowhen-pro/iam7-glm5" \
   .venv/bin/python whowhen_pro/iam7/execution/guarded-run.py
 ```
 
-Do not execute it while the hold remains. Do not use `--no-resume`, delete the completed result, change provider/model/settings, or add credits. The launcher loads the existing HF cached credential only into process memory and pins the HF router. The exclusive lock permits one loop; the guard stops on 401/402/403. The launcher now includes an explicit approval environment gate added for publication after the probe; that gate was not present during the historical first request. Any future continuation also needs renewed projection monitoring; this guard does not impose a monetary cap. Reconcile errors separately before any further retry because the upstream runner skips error placeholders as well as successful IDs.
+The historical hold has been superseded by the recorded USD 50 total authorization and Home capacity grant. Do not use `--no-resume`, delete the completed result, change provider/model/settings, or add credits. The launcher loads the existing HF cached credential only into process memory and pins the HF router. The exclusive lock permits one loop; the durable budget gate now stops on any uncertain response, transport failure or unaffordable request. The launcher now includes an explicit approval environment gate added for publication after the probe; that gate was not present during the historical first request. The revised guard imposes the authorized USD 50 cumulative cap before every HTTP attempt; see CONTINUATION.md for conservative bounds and restart accounting. Reconcile errors separately before any further retry because the upstream runner skips error placeholders as well as successful IDs.
 
-A fresh clone can reproduce the offline checks but lacks the original private resume store. To transfer execution, first transfer or reconstruct the single completed result from this checkpoint and verify its ID/score/usage; never start a blank paid output store for the full cohort.
+A fresh clone can reproduce the offline checks but lacks the original private resume store. To transfer execution, first transfer the complete retained result store and durable budget ledger, verify IDs/scores/usage and reconcile every settled or uncertain attempt; never start a blank paid output store for the full cohort.
 
 IAM-6's 1,070/1,444 result and the paper's reported GLM-5 67.4% Table 5 value are context for the intended future comparison. This one unparseable response cannot support a comparative accuracy conclusion. The original paper's sample IDs were not released.
 

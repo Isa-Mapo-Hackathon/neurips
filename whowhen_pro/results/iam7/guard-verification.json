@@ -1,0 +1,25 @@
+{
+  "regression_before_fix": {
+    "tests": 2,
+    "failures": 7,
+    "reason": "Missing store and CLI overrides reached credential boundary"
+  },
+  "after_fix": {
+    "tests": 16,
+    "failures": 0,
+    "provider_requests": 0
+  },
+  "coverage": [
+    "retained HTTP success remains wrong and is skipped",
+    "missing store/record, duplicate and altered record rejected",
+    "CLI overrides rejected before credential access",
+    "original USD 0.0331324 included",
+    "conservative reservation committed before HTTP send",
+    "unknown/transient/transport failures retain bound and stop retries",
+    "restart preserves uncertain liability and blocks all further requests",
+    "settled IDs cannot be rebilled",
+    "unaffordable request denied before send",
+    "deleted ledger cannot reset budget",
+    "real pinned evaluator coordinator with mock HTTP boundary saves only next ordered ID"
+  ]
+}

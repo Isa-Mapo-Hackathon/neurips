@@ -5,9 +5,13 @@
   "route": "https://router.huggingface.co/v1",
   "scope": "1444 frozen IAM-6 text IDs, All-at-Once",
   "account": "existing project HF account",
-  "numeric_cap": null,
-  "limits": "Existing account limits; no account changes or new credits; pause on material upward projected-cost change, billing failure or different route",
+  "numeric_cap": 50,
+  "limits": "USD 50 cumulative including original charge; existing account only; no new credits; conservative durable reservations before every HTTP attempt; stop on uncertain or unaffordable attempt",
   "baseline_usage_estimate_usd": 9.141515,
-  "status": "blocked_owner_spending_decision",
-  "hold_source": "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89"
+  "status": "continuation_authorized_up_to_50_usd_total",
+  "hold_source": "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89",
+  "original_charge_usd": 0.0331324,
+  "remaining_at_authorization_usd": 49.9668676,
+  "continuation_source": "Owner approval relayed by Home item 87 event e600; coordinator msg_ce33422c69ad",
+  "capacity_grant": "Explicit Home reservation relayed by coordinator msg_d7ab365e754b"
 }
