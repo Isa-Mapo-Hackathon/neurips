@@ -74,15 +74,17 @@ class Ledger:
                 'attempts': len(rows),
                 'entries': [dict(zip(['id', 'trace_id', 'state', 'bound_nusd', 'charge_nusd', 'audit'], r)) for r in rows]}
 
-    def reserve(self, trace_id):
+    def reserve(self, trace_id, active_tickets=()):
         with self.connect() as conn:
             conn.execute('BEGIN IMMEDIATE')
-            rows = conn.execute('SELECT trace_id,state,bound,charge FROM attempts').fetchall()
+            rows = conn.execute('SELECT trace_id,state,bound,charge,id FROM attempts').fetchall()
             if any(row[0] == trace_id for row in rows):
                 raise BudgetStop('Completed or attempted ID cannot be rebilled: ' + trace_id)
-            if any(row[1] != 'settled' for row in rows):
+            # Only this live transport's known in-flight tickets may overlap.
+            # A fresh process has no such tickets, so crashes still fail closed.
+            if any(row[1] != 'settled' and row[4] not in active_tickets for row in rows):
                 raise BudgetStop('Outstanding or uncertain charge blocks further requests')
-            spent = sum(row[3] or 0 for row in rows)
+            spent = sum((row[3] or 0) if row[1] == 'settled' else row[2] for row in rows)
             if spent + CHARGE_BOUND > CEILING:
                 raise BudgetStop('Budget stop: conservative next-request bound exceeds remaining total')
             audit = json.dumps({'reserved_at': datetime.datetime.now(datetime.timezone.utc).isoformat()})

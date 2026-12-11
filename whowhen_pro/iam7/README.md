@@ -1,3 +1,5 @@
+> Current execution update: owner e638 cleared continuation under the USD 50 cumulative local-ledger ceiling, and Home subsequently authorized bounded concurrency in the same evaluator. See [CONCURRENCY.md](CONCURRENCY.md). The counts and suspension narrative below describe the preserved historical eight-response snapshot; final publication is pending. Historical provider billing remains provisional.
+
 # IAM-7: GLM-5 partial evidence — paused for re-review
 
 **4/8 observed exact-step matches (50%); 1,436 of 1,444 IDs remain missing.** Paid inference is suspended by Home pending Doug's re-review of the execution guards. This is a partial checkpoint for [issue #8](https://github.com/Isa-Mapo-Hackathon/neurips/issues/8), not a completed evaluation or a comparative model result. Do not merge it as a completed benchmark.

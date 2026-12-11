@@ -15,10 +15,17 @@ class GuardedTransport:
         self.ledger = ledger
         self.prompt_map = prompt_map
         self.lock = threading.Lock()
+        self.active = set()
+        self.stopped = False
+        self.max_observed_inflight = 0
 
     def send(self, client, request, original, *args, **kwargs):
-        with self.lock:
+        try:
             return self._send(client, request, original, *args, **kwargs)
+        except BaseException:
+            with self.lock:
+                self.stopped = True
+            raise
 
     def _send(self, client, request, original, *args, **kwargs):
         if request.method != 'POST' or str(request.url) != 'https://router.huggingface.co/v1/chat/completions':
@@ -34,12 +41,19 @@ class GuardedTransport:
             raise BudgetStop('Prompt outside frozen cohort; no request sent')
         if (self.root / 'PAID_INFERENCE_SUSPENDED').exists():
             raise BudgetStop('Paid admission suspended by Home; no request sent')
-        ticket = self.ledger.reserve(trace_id)  # Commits FULL-synchronous reservation BEFORE send.
+        with self.lock:
+            if self.stopped or len(self.active) >= 8:
+                raise BudgetStop('Admission stopped or eight-request concurrency ceiling reached')
+            ticket = self.ledger.reserve(trace_id, self.active)
+            self.active.add(ticket)
+            inflight = len(self.active)
+            self.max_observed_inflight = max(self.max_observed_inflight, inflight)
         entry = {'time': datetime.datetime.now(datetime.timezone.utc).isoformat(),
                  'ledger_attempt': ticket, 'trace_id': trace_id, 'prompt_sha256': digest,
                  'sdk_retry_count': request.headers.get('x-stainless-retry-count'),
                  'model': payload['model'], 'temperature': payload['temperature'],
-                 'max_tokens': payload['max_tokens'], 'path': request.url.path}
+                 'max_tokens': payload['max_tokens'], 'path': request.url.path,
+                 'inflight_at_admission': inflight}
         try:
             kwargs['follow_redirects'] = False
             entry['follow_redirects'] = False
@@ -73,10 +87,16 @@ class GuardedTransport:
             entry['exception_type'] = type(exc).__name__
             raise BudgetStop('Interrupted or invalid response; reservation retained') from exc
         finally:
-            with (self.root / 'http-attempts.jsonl').open('a') as f:
-                f.write(json.dumps(entry) + '\n')
-                f.flush()
-                os.fsync(f.fileno())
+            with self.lock:
+                # Mark uncertainty before releasing its active ticket; no new admission
+                # can treat a failed request as an ordinary in-flight reservation.
+                if next(e for e in self.ledger.snapshot()['entries'] if e['id'] == ticket)['state'] != 'settled':
+                    self.stopped = True
+                with (self.root / 'http-attempts.jsonl').open('a') as f:
+                    f.write(json.dumps(entry) + '\n')
+                    f.flush()
+                    os.fsync(f.fileno())
+                self.active.remove(ticket)
 
     def install(self):
         import httpx

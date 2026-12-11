@@ -1,3 +1,5 @@
+> Current execution update: owner e638 cleared continuation under the USD 50 cumulative local-ledger ceiling, and Home subsequently authorized bounded concurrency in the same evaluator. See [CONCURRENCY.md](CONCURRENCY.md). The counts and suspension narrative below describe the preserved historical eight-response snapshot; final publication is pending. Historical provider billing remains provisional.
+
 # Continuation controls — paid admission currently suspended
 
 The owner approved **USD 50 total**, including the original **USD 0.0331324**, leaving at most **USD 49.9668676** at authorization. Home then explicitly granted IAM-7 capacity to this same WSL worker. No credits or account changes are authorized. Home subsequently suspended all paid admission pending Doug re-review; the budget authorization does not override that suspension. Eight responses are now saved/scored, and 1436 IDs remain missing.

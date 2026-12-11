@@ -1,0 +1,56 @@
+test_budget_boundary_race_never_admits_more_than_two (test_concurrency.ConcurrencyTests.test_budget_boundary_race_never_admits_more_than_two) ... FAIL
+test_duplicate_id_race_sends_once_and_restart_does_not_rebill (test_concurrency.ConcurrencyTests.test_duplicate_id_race_sends_once_and_restart_does_not_rebill) ... ok
+test_eight_requests_overlap_and_all_reservations_precede_http (test_concurrency.ConcurrencyTests.test_eight_requests_overlap_and_all_reservations_precede_http) ... FAIL
+test_parallel_redirect_is_not_followed_and_keeps_liability (test_concurrency.ConcurrencyTests.test_parallel_redirect_is_not_followed_and_keeps_liability) ... FAIL
+test_uncertain_parallel_call_drains_success_and_blocks_restart (test_concurrency.ConcurrencyTests.test_uncertain_parallel_call_drains_success_and_blocks_restart) ... FAIL
+
+======================================================================
+FAIL: test_budget_boundary_race_never_admits_more_than_two (test_concurrency.ConcurrencyTests.test_budget_boundary_race_never_admits_more_than_two)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_concurrency.py", line 76, in test_budget_boundary_race_never_admits_more_than_two
+    self.assertEqual(len(self.sends), 2)
+AssertionError: 8 != 2
+
+======================================================================
+FAIL: test_eight_requests_overlap_and_all_reservations_precede_http (test_concurrency.ConcurrencyTests.test_eight_requests_overlap_and_all_reservations_precede_http)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_concurrency.py", line 57, in test_eight_requests_overlap_and_all_reservations_precede_http
+    self.assertEqual(outcomes, [200]*8)
+AssertionError: Lists differ: ['Interrupted or invalid response; reserva[423 chars]sts'] != [200, 200, 200, 200, 200, 200, 200, 200]
+
+First differing element 0:
+'Interrupted or invalid response; reservation retained'
+200
+
++ [200, 200, 200, 200, 200, 200, 200, 200]
+- ['Interrupted or invalid response; reservation retained',
+-  'Outstanding or uncertain charge blocks further requests',
+-  'Outstanding or uncertain charge blocks further requests',
+-  'Outstanding or uncertain charge blocks further requests',
+-  'Outstanding or uncertain charge blocks further requests',
+-  'Outstanding or uncertain charge blocks further requests',
+-  'Outstanding or uncertain charge blocks further requests',
+-  'Outstanding or uncertain charge blocks further requests']
+
+======================================================================
+FAIL: test_parallel_redirect_is_not_followed_and_keeps_liability (test_concurrency.ConcurrencyTests.test_parallel_redirect_is_not_followed_and_keeps_liability)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_concurrency.py", line 117, in test_parallel_redirect_is_not_followed_and_keeps_liability
+    self.assertEqual(outcomes.count(200), 1)
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_uncertain_parallel_call_drains_success_and_blocks_restart (test_concurrency.ConcurrencyTests.test_uncertain_parallel_call_drains_success_and_blocks_restart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_concurrency.py", line 100, in test_uncertain_parallel_call_drains_success_and_blocks_restart
+    self.assertEqual(outcomes.count(200), 1)
+AssertionError: 0 != 1
+
+----------------------------------------------------------------------
+Ran 5 tests in 9.912s
+
+FAILED (failures=4)
