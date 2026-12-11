@@ -1,8 +1,12 @@
 """Exercise real HTTP client plumbing with an in-memory transport, never network."""
 import hashlib
+import fcntl
 import json
 import sys
 import tempfile
+import threading
+from concurrent.futures import ThreadPoolExecutor
+from unittest.mock import patch
 import unittest
 from pathlib import Path
 import httpx
@@ -88,6 +92,41 @@ class TransportTests(unittest.TestCase):
         with self.assertRaises(BudgetStop): self.call()
         self.assertEqual(self.sends, 0)
         self.assertEqual(self.ledger.snapshot()['attempts'], 1)
+
+    def test_suspension_while_waiting_admission_mutex_prevents_reservation(self):
+        # Reproduce the reported race without sleeps: the caller has passed any
+        # pre-lock check, but cannot yet reserve or reach the HTTP boundary.
+        underlying = threading.Lock()
+        waiting = threading.Event()
+        class ObservedLock:
+            def __enter__(self):
+                waiting.set()
+                underlying.acquire()
+            def __exit__(self, *args): underlying.release()
+        self.guard.lock = ObservedLock()
+        underlying.acquire()
+        with ThreadPoolExecutor(max_workers=1) as pool:
+            future = pool.submit(self.call)
+            try:
+                self.assertTrue(waiting.wait(timeout=3))
+                self.assertEqual(self.ledger.snapshot()['attempts'],1)
+                (self.root/'PAID_INFERENCE_SUSPENDED').write_text('Home hold while queued')
+            finally:
+                underlying.release()
+            with self.assertRaises(BudgetStop): future.result(timeout=3)
+        self.assertEqual(self.ledger.snapshot()['attempts'],1)
+        self.assertEqual(self.sends,0)
+
+    def test_reservation_holds_same_external_pause_lock(self):
+        reserve = self.ledger.reserve
+        def checked_reserve(*args,**kwargs):
+            with (self.root/'admission.lock').open('a') as other:
+                with self.assertRaises(BlockingIOError):
+                    fcntl.flock(other,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            return reserve(*args,**kwargs)
+        with patch.object(self.ledger,'reserve',side_effect=checked_reserve): self.call()
+        self.assertEqual(self.sends,1)
+        self.assertEqual(self.ledger.snapshot()['reserved_nusd'],0)
 
 
 if __name__ == '__main__': unittest.main()

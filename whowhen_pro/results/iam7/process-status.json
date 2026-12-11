@@ -1,6 +1,6 @@
 {
   "recorded_evaluator_process_exists": false,
   "exclusive_evaluator_lock_available": true,
-  "paid_http_attempts": 8,
+  "paid_http_attempts": 380,
   "native_worker": "active publishing stopped-run evidence"
 }

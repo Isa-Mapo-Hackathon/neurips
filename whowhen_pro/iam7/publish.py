@@ -88,7 +88,8 @@ def publish(root):
             'raw_response_file_sha256': {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (root / 'responses').glob('*.json')},
             'retained_fields_compared_to_original': True}
         write('publication.json', original)
-        for name in ['continuation-first.log', 'continuation-full.log']:
+        for name in ['continuation-first.log', 'continuation-full.log',
+                     'continuation-cleared-e638.log', 'continuation-concurrent.log']:
             path = root / name
             if path.exists():
                 text = path.read_text().replace(str(root.resolve()), '<RUN_ROOT>').replace(str(REPO), '<REPO>')
@@ -96,6 +97,12 @@ def publish(root):
                 text = re.sub(r'\x1b\[[0-9;]*m', '', text)
                 assert str(Path.home()) + '/' not in text
                 (LOGS / name).write_text(text)
+        for name in ['concurrency-windows.jsonl', 'concurrency-selection.json',
+                     'concurrency-switch-verified.json', 'first-parallel-checkpoint.json',
+                     'admission-hold-reconciliation.json']:
+            path = root / name
+            if path.exists():
+                (EVIDENCE / name).write_bytes(path.read_bytes())
         meta = json.loads((root / 'active-process.json').read_text())
         write('process-status.json', {'recorded_evaluator_process_exists': Path('/proc', str(meta['evaluator_pid'])).exists(),
                                       'exclusive_evaluator_lock_available': True,

@@ -9,12 +9,22 @@
   "limits": "USD 50 cumulative including original charge; existing account only; no new credits; conservative durable reservations before every HTTP attempt; stop on uncertain or unaffordable attempt",
   "baseline_usage_estimate_usd": 9.141515,
   "status": "paid_inference_suspended_pending_doug_rereview",
-  "hold_source": "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89",
+  "hold_source": "Home hold msg_5fc447bc5147",
   "original_charge_usd": 0.0331324,
   "remaining_at_authorization_usd": 49.9668676,
   "continuation_source": "Owner approval relayed by Home item 87 event e600; coordinator msg_ce33422c69ad",
   "capacity_grant": "Explicit Home reservation relayed by coordinator msg_d7ab365e754b",
-  "suspension_source": "Home relayed through coordinator msg_130ab4b539df",
-  "current_actual_spend_usd": 0.1801496,
-  "current_outstanding_liability_usd": 0
+  "suspension_source": "Home hold msg_5fc447bc5147",
+  "current_actual_spend_usd": 5.7019458,
+  "current_outstanding_liability_usd": 0,
+  "current_status": "paused_pending_explicit_home_rereview_clearance",
+  "owner_paid_clearance_event": "e638",
+  "concurrency_authorization_message": "msg_cc7b4847f07d",
+  "active_hold_message": "msg_5fc447bc5147",
+  "local_ledger_ceiling_usd": 50,
+  "historical_provider_billing": "provisional",
+  "historical_suspension_sources": [
+    "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89",
+    "Home relayed through coordinator msg_130ab4b539df"
+  ]
 }

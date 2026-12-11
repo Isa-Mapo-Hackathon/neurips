@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 import threading
-from budget import BudgetStop, CONTEXT_LIMIT, MAX_OUTPUT, durable_write
+from budget import BudgetStop, CONTEXT_LIMIT, MAX_OUTPUT, durable_write, admission_boundary
 
 
 class GuardedTransport:
@@ -39,15 +39,16 @@ class GuardedTransport:
         trace_id = self.prompt_map.get(digest)
         if not trace_id:
             raise BudgetStop('Prompt outside frozen cohort; no request sent')
-        if (self.root / 'PAID_INFERENCE_SUSPENDED').exists():
-            raise BudgetStop('Paid admission suspended by Home; no request sent')
         with self.lock:
             if self.stopped or len(self.active) >= 8:
                 raise BudgetStop('Admission stopped or eight-request concurrency ceiling reached')
-            ticket = self.ledger.reserve(trace_id, self.active)
-            self.active.add(ticket)
-            inflight = len(self.active)
-            self.max_observed_inflight = max(self.max_observed_inflight, inflight)
+            with admission_boundary(self.root):
+                if (self.root / 'PAID_INFERENCE_SUSPENDED').exists():
+                    raise BudgetStop('Paid admission suspended by Home; no request sent')
+                ticket = self.ledger.reserve(trace_id, self.active)
+                self.active.add(ticket)
+                inflight = len(self.active)
+                self.max_observed_inflight = max(self.max_observed_inflight, inflight)
         entry = {'time': datetime.datetime.now(datetime.timezone.utc).isoformat(),
                  'ledger_attempt': ticket, 'trace_id': trace_id, 'prompt_sha256': digest,
                  'sdk_retry_count': request.headers.get('x-stainless-retry-count'),

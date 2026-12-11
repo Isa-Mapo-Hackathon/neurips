@@ -2,9 +2,11 @@
 import sys
 import tempfile
 import unittest
+import fcntl
+from unittest.mock import patch
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'execution'))
-from budget import Ledger, BudgetStop, CHARGE_BOUND, CEILING
+from budget import Ledger, BudgetStop, CHARGE_BOUND, CEILING, durable_write, suspend_admission
 
 
 class BudgetTests(unittest.TestCase):
@@ -56,6 +58,16 @@ class BudgetTests(unittest.TestCase):
         self.ledger.reserve('new-id')
         (self.root / 'budget.sqlite3').unlink()
         with self.assertRaises(BudgetStop): Ledger(self.root, bootstrap=True)
+
+    def test_external_pause_holds_admission_lock_through_durable_marker_write(self):
+        def checked_write(path, content):
+            with (self.root/'admission.lock').open('a') as other:
+                with self.assertRaises(BlockingIOError):
+                    fcntl.flock(other,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            durable_write(path,content)
+        with patch('budget.durable_write',side_effect=checked_write):
+            suspend_admission(self.root,'Home hold')
+        self.assertEqual((self.root/'PAID_INFERENCE_SUSPENDED').read_text(),'Home hold\n')
 
 
 if __name__ == '__main__': unittest.main()

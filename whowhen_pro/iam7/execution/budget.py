@@ -1,5 +1,7 @@
 """Fail-closed, durable accounting in integer nanodollars before each HTTP send."""
 import datetime
+from contextlib import contextmanager
+import fcntl
 import hashlib
 import json
 import os
@@ -33,6 +35,21 @@ def durable_write(path, content):
         os.fsync(fd)
     finally:
         os.close(fd)
+
+
+@contextmanager
+def admission_boundary(root):
+    """Serialize durable reservation and external pause activation across processes."""
+    with (Path(root) / 'admission.lock').open('a') as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
+def suspend_admission(root, reason):
+    # Once this returns, every later reservation sees the durable marker.
+    # Reservations committed before this boundary are admitted and may drain.
+    with admission_boundary(root):
+        durable_write(Path(root) / 'PAID_INFERENCE_SUSPENDED', (reason + '\n').encode())
 
 
 class Ledger:
