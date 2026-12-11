@@ -1,0 +1,16 @@
+{
+  "raw_result_sha256": "88d460ff3e31ebb13d72c44eb09187d0842c5abe1a32f926c4db3a39e171ca92",
+  "raw_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "original_http_log_sha256": "80c2be8d1767a1208f78371009c042411b5a4bcecb7b03caf2131c2b30f357a4",
+  "retained_fields_compared_to_original": true,
+  "raw_response_characters": 0,
+  "excluded_fields": [
+    "raw_output",
+    "prediction.reason",
+    "ground_truth explanatory fields"
+  ],
+  "originals_unchanged": true,
+  "source_iam6_pr_head": "10151450651dcfe1b4032353850ab516de853819",
+  "python": "3.11.15",
+  "paid_inference_requests": 1
+}

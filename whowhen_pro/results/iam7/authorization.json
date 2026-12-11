@@ -1,0 +1,13 @@
+{
+  "source": "Orca coordinator msg_b272b64e3235",
+  "model": "zai-org/GLM-5",
+  "wire_model": "zai-org/GLM-5:amazon-bedrock",
+  "route": "https://router.huggingface.co/v1",
+  "scope": "1444 frozen IAM-6 text IDs, All-at-Once",
+  "account": "existing project HF account",
+  "numeric_cap": null,
+  "limits": "Existing account limits; no account changes or new credits; pause on material upward projected-cost change, billing failure or different route",
+  "baseline_usage_estimate_usd": 9.141515,
+  "status": "blocked_owner_spending_decision",
+  "hold_source": "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89"
+}

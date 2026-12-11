@@ -1,0 +1,26 @@
+{
+  "status": "offline_preflight_passed",
+  "iam6_pr_head": "10151450651dcfe1b4032353850ab516de853819",
+  "count": 1444,
+  "first_trace_id": "gpqa_debate_0067",
+  "frozen_sha256": "fc2036111305c6ec471fa2bc6f526edcc8338e727ab6688d6f425d448cf3177f",
+  "ordered_ids_sha256": "4b8b4bbd21ea2e04b458727a44b6f450a6667598dcbbd0881c2b14b4820b07be",
+  "prompt_map_sha256": "de0da5417d17189ba3bc5aff5af473e9f9a4bad13eaace2714d470b4f63b4837",
+  "all_1444_prompts_identical_to_iam6": true,
+  "installed_source_hashes_verified": 22,
+  "credential_available": true,
+  "wire_model": "zai-org/GLM-5:amazon-bedrock",
+  "harness_model": "openai/zai-org/GLM-5:amazon-bedrock",
+  "temperature": 0,
+  "max_tokens": 8192,
+  "reasoning_effort_override": null,
+  "baseline_usage_projected_usd": 9.141515,
+  "max_prompt_wire_bytes": 90112,
+  "authorization": "Home clarification via Orca msg_b272b64e3235: existing account limits; no separate numeric cap; pause for material upward projected cost, billing failure or route change",
+  "context_check": {
+    "largest_serialized_prompt_utf8_bytes": 90112,
+    "context_limit": 202752,
+    "reserved_output_tokens": 8192,
+    "note": "Byte-length bound is below context limit even with output reserve; exact GLM tokenizer counts were not measured offline."
+  }
+}
