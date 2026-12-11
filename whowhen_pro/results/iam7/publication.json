@@ -12,5 +12,27 @@
   "originals_unchanged": true,
   "source_iam6_pr_head": "10151450651dcfe1b4032353850ab516de853819",
   "python": "3.11.15",
-  "paid_inference_requests": 1
+  "paid_inference_requests": 1,
+  "continuation_publication": {
+    "published_count": 8,
+    "original_result_file_sha256": {
+      "dsqa.jsonl": "c7a0c20e624637bef14cc5e0ca2fa1bd794106a17bc1a64ba0c3eaaad7cc7116",
+      "tablebench.jsonl": "e7e57961e8b5e501d0a34935bce47dc7e1fca176e539d4fb6eb2b5e5ede0a801",
+      "kramabench.jsonl": "a89b488734c1501f7df821d898e282e28977a643da7691f61e26235e612cdc16",
+      "bigcodebench.jsonl": "0e012a169550b755f66261834c1f98c1070fa07a5c1a3a001936de9b7a3a44b5",
+      "livecodebench_pro.jsonl": "b418fdc163dc5a63f634c933ed3b9f7c98ebb0749cefd8f18a67c754870dbc3c",
+      "mmlu_pro.jsonl": "5d06533a9df43da439483ce6f9970c6a4e199e8941bc57b52235c79a6d5d5b58",
+      "gpqa.jsonl": "88d460ff3e31ebb13d72c44eb09187d0842c5abe1a32f926c4db3a39e171ca92"
+    },
+    "raw_response_file_sha256": {
+      "5.json": "89abe2401697a6095713f5c1655d4e5140d26413e1623f8b0a0cd960f4f4c517",
+      "4.json": "3f23b8de6abb6c1f0075fb7075314d258389cc78438139a8e0d6556e15cd0580",
+      "3.json": "836df38cab9f85eaea913aa746224a35ba862d059bbd896b61413249949840eb",
+      "6.json": "739e84d301f75b6e7beeb0aa18558686baea3488d9bfedae8c772b67a5b8b3a5",
+      "8.json": "9118fc92027b504bb34546826f70954c03e387176af648b6eea6e2a180d49754",
+      "7.json": "769a81daa869dcf0c7140c39ec5e80a655fdc95ad4685657b82bbc38852cbc0a",
+      "2.json": "ed3bf15c886d7ee644e7f7e498fe4c0cf9887e636989559869606487dcdffe2d"
+    },
+    "retained_fields_compared_to_original": true
+  }
 }

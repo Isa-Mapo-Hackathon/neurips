@@ -32,6 +32,8 @@ class GuardedTransport:
         trace_id = self.prompt_map.get(digest)
         if not trace_id:
             raise BudgetStop('Prompt outside frozen cohort; no request sent')
+        if (self.root / 'PAID_INFERENCE_SUSPENDED').exists():
+            raise BudgetStop('Paid admission suspended by Home; no request sent')
         ticket = self.ledger.reserve(trace_id)  # Commits FULL-synchronous reservation BEFORE send.
         entry = {'time': datetime.datetime.now(datetime.timezone.utc).isoformat(),
                  'ledger_attempt': ticket, 'trace_id': trace_id, 'prompt_sha256': digest,
@@ -39,9 +41,12 @@ class GuardedTransport:
                  'model': payload['model'], 'temperature': payload['temperature'],
                  'max_tokens': payload['max_tokens'], 'path': request.url.path}
         try:
+            kwargs['follow_redirects'] = False
+            entry['follow_redirects'] = False
             response = original(client, request, *args, **kwargs)
             entry['status'] = response.status_code
             raw = response.read()
+            entry['response_sha256'] = hashlib.sha256(raw).hexdigest()
             (self.root / 'responses').mkdir(exist_ok=True)
             durable_write(self.root / 'responses' / f'{ticket}.json', raw)
             if response.status_code != 200:

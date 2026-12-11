@@ -57,6 +57,8 @@ def run(root):
             raise BudgetStop('Outstanding/uncertain liability persists; continuation refused')
         if {e['trace_id'] for e in state['entries']} != set(records):
             raise BudgetStop('Settled HTTP responses and saved results differ; recover locally, never rebill')
+        from retention import validate_records
+        records, _ = validate_records(root, ledger)
         catalogue = json.load(urllib.request.urlopen('https://router.huggingface.co/v1/models', timeout=30))
         model = next(m for m in catalogue['data'] if m['id'] == 'zai-org/GLM-5')
         provider = next(p for p in model['providers'] if p['provider'] == 'amazon-bedrock')
@@ -100,6 +102,8 @@ def run(root):
             with store.path.open('rb') as f:
                 os.fsync(f.fileno())
             records[ref.trace_id] = record
+            # Reparse archived content and pin the durable saved-record digest before advancing.
+            records, _ = validate_records(root, ledger)
             count += 1
             progress(root, ledger, records, ids, 'running')
             print(json.dumps({'new_trace_id': ref.trace_id, 'score': record['score'], 'usage': record['usage']}), flush=True)

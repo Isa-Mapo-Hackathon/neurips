@@ -21,5 +21,20 @@
     "unaffordable request denied before send",
     "deleted ledger cannot reset budget",
     "real pinned evaluator coordinator with mock HTTP boundary saves only next ordered ID"
-  ]
+  ],
+  "rereview": {
+    "redirect_regression_before_fix": "302 followed by HTTP 200 reached two mock transport dispatches instead of stopping",
+    "later_record_regression_before_fix": "changed later prediction reached provider preflight",
+    "after_fix_tests": 18,
+    "after_fix_failures": 0,
+    "provider_requests": 0,
+    "coverage": [
+      "actual HTTP send forces follow_redirects=False even when caller/client enable it",
+      "302 produces exactly one mock transport dispatch; reservation retained and restart blocked",
+      "all later records checked against archived response, pinned parser/scorer and durable record digest before skip",
+      "changed prediction, timestamp and archived content rejected before provider preflight",
+      "crash between settlement and saving blocks replay; explicit offline archive recovery tested",
+      "Home suspension marker stops before reserve/send"
+    ]
+  }
 }

@@ -8,10 +8,13 @@
   "numeric_cap": 50,
   "limits": "USD 50 cumulative including original charge; existing account only; no new credits; conservative durable reservations before every HTTP attempt; stop on uncertain or unaffordable attempt",
   "baseline_usage_estimate_usd": 9.141515,
-  "status": "continuation_authorized_up_to_50_usd_total",
+  "status": "paid_inference_suspended_pending_doug_rereview",
   "hold_source": "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89",
   "original_charge_usd": 0.0331324,
   "remaining_at_authorization_usd": 49.9668676,
   "continuation_source": "Owner approval relayed by Home item 87 event e600; coordinator msg_ce33422c69ad",
-  "capacity_grant": "Explicit Home reservation relayed by coordinator msg_d7ab365e754b"
+  "capacity_grant": "Explicit Home reservation relayed by coordinator msg_d7ab365e754b",
+  "suspension_source": "Home relayed through coordinator msg_130ab4b539df",
+  "current_actual_spend_usd": 0.1801496,
+  "current_outstanding_liability_usd": 0
 }

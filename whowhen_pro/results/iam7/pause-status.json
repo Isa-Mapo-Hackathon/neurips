@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-11T04:34:01.649357+00:00",
+  "status": "paid_inference_suspended_pending_doug_rereview",
+  "process_exited": true,
+  "exclusive_lock_available": true,
+  "guarded_attempts": 8,
+  "transport_level_dispatch_count": null,
+  "transport_count_limitation": "Historical redirect dispatches were not instrumented",
+  "settlements": 8,
+  "scored_saved_count": 7,
+  "actual_spend_usd": 0.1801496,
+  "outstanding_liability_usd": 0.0,
+  "settled_unsaved_id": "kramabench_smolagents_0068",
+  "recovery_source": "responses/8.json"
+}

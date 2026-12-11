@@ -1,5 +1,6 @@
 """Fail-closed, durable accounting in integer nanodollars before each HTTP send."""
 import datetime
+import hashlib
 import json
 import os
 import sqlite3
@@ -51,6 +52,7 @@ class Ledger:
                               json.dumps({'historical': True, 'status': 200})))
             durable_write(marker, b'Never delete or reset the ledger; uncertain charges stay reserved.\n')
         with self.connect() as conn:
+            conn.execute('CREATE TABLE IF NOT EXISTS records (trace_id TEXT PRIMARY KEY, record_sha256 TEXT NOT NULL, response_sha256 TEXT)')
             if conn.execute('SELECT * FROM policy').fetchall() != [(CEILING, CHARGE_BOUND)]:
                 raise BudgetStop('Ledger policy mismatch')
             first = conn.execute('SELECT trace_id,state,charge FROM attempts WHERE id=1').fetchone()
@@ -98,3 +100,21 @@ class Ledger:
                 raise BudgetStop('Unreconciled charge or over-bound charge; reservation retained')
             conn.execute('UPDATE attempts SET state=?,charge=?,audit=? WHERE id=?',
                          ('settled', charge, json.dumps(audit), ticket))
+
+    def pin_record(self, trace_id, record, response_sha256):
+        digest = hashlib.sha256(json.dumps(record, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+        with self.connect() as conn:
+            conn.execute('BEGIN IMMEDIATE')
+            state = conn.execute('SELECT state FROM attempts WHERE trace_id=?', (trace_id,)).fetchone()
+            if state != ('settled',):
+                raise BudgetStop('Cannot pin an unsettled response')
+            old = conn.execute('SELECT record_sha256,response_sha256 FROM records WHERE trace_id=?', (trace_id,)).fetchone()
+            if old is not None and old != (digest, response_sha256):
+                raise BudgetStop('Saved result or archived response changed after durable validation: ' + trace_id)
+            conn.execute('INSERT OR IGNORE INTO records VALUES (?,?,?)', (trace_id, digest, response_sha256))
+        return digest
+
+    def record_digests(self):
+        with self.connect() as conn:
+            return [{'trace_id': r[0], 'record_sha256': r[1], 'response_sha256': r[2]}
+                    for r in conn.execute('SELECT trace_id,record_sha256,response_sha256 FROM records ORDER BY trace_id')]

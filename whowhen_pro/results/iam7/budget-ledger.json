@@ -1,0 +1,397 @@
+{
+  "ceiling_nusd": 50000000000,
+  "actual_nusd": 180149600,
+  "reserved_nusd": 0,
+  "attempts": 8,
+  "entries": [
+    {
+      "id": 1,
+      "trace_id": "gpqa_debate_0067",
+      "state": "settled",
+      "bound_nusd": 33132400,
+      "charge_nusd": 33132400,
+      "audit": {
+        "historical": true,
+        "status": 200
+      }
+    },
+    {
+      "id": 2,
+      "trace_id": "tablebench_smolagents_0866",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 8424400,
+      "audit": {
+        "time": "2026-12-11T04:28:33.550098+00:00",
+        "ledger_attempt": 2,
+        "trace_id": "tablebench_smolagents_0866",
+        "prompt_sha256": "6b280522e00f7f73f3ab74df1496d3705ab77f8c9d1706449b68e1048c2eb4f6",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963315-ksksNkg5VoGu69KmvMLe",
+        "usage": {
+          "prompt_tokens": 3826,
+          "completion_tokens": 1437,
+          "total_tokens": 5263,
+          "cost": 0.0084244,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0084244,
+            "upstream_inference_prompt_cost": 0.003826,
+            "upstream_inference_completions_cost": 0.0045984
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1307,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 3,
+      "trace_id": "livecodebench_pro_metagpt_0041",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 33217400,
+      "audit": {
+        "time": "2026-12-11T04:29:23.057688+00:00",
+        "ledger_attempt": 3,
+        "trace_id": "livecodebench_pro_metagpt_0041",
+        "prompt_sha256": "bb94e7d6cdd38e03c5dcfcbf2eb67229144e03facaa12707dacb35194782bbc1",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963366-H17H1MMPJZKN4aUsqmvm",
+        "usage": {
+          "prompt_tokens": 7003,
+          "completion_tokens": 8192,
+          "total_tokens": 15195,
+          "cost": 0.0332174,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0332174,
+            "upstream_inference_prompt_cost": 0.007003,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6016,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 4,
+      "trace_id": "bigcodebench_macnet_0021",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 26176600,
+      "audit": {
+        "time": "2026-12-11T04:30:25.173428+00:00",
+        "ledger_attempt": 4,
+        "trace_id": "bigcodebench_macnet_0021",
+        "prompt_sha256": "e2cb50c7ec53802038588f3dcc4e68f1e1061040a906660351bc2195bfb8f34c",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963427-aJiTuhLTE5nDpCRUrofL",
+        "usage": {
+          "prompt_tokens": 4151,
+          "completion_tokens": 6883,
+          "total_tokens": 11034,
+          "cost": 0.0261766,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0261766,
+            "upstream_inference_prompt_cost": 0.004151,
+            "upstream_inference_completions_cost": 0.0220256
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7836,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 5,
+      "trace_id": "dsqa_smolagents_0165",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 36650400,
+      "audit": {
+        "time": "2026-12-11T04:31:08.901737+00:00",
+        "ledger_attempt": 5,
+        "trace_id": "dsqa_smolagents_0165",
+        "prompt_sha256": "dbbad6978c4f5a2c3883e3f0b9b66e7f4182ce7e3728a707a3e6aa21bea5348b",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963472-A4qYKsHi4LH5PHT9k3LI",
+        "usage": {
+          "prompt_tokens": 10436,
+          "completion_tokens": 8192,
+          "total_tokens": 18628,
+          "cost": 0.0366504,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0366504,
+            "upstream_inference_prompt_cost": 0.010436,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8261,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 6,
+      "trace_id": "mmlu_pro_mathchat_0224",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 7523600,
+      "audit": {
+        "time": "2026-12-11T04:32:08.777190+00:00",
+        "ledger_attempt": 6,
+        "trace_id": "mmlu_pro_mathchat_0224",
+        "prompt_sha256": "5f0790f67063dba155fa2c222768c5118ad27664a594188c62b36196f38a404a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963530-vjVTvfuannCyMqS5OByO",
+        "usage": {
+          "prompt_tokens": 3722,
+          "completion_tokens": 1188,
+          "total_tokens": 4910,
+          "cost": 0.0075236,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0075236,
+            "upstream_inference_prompt_cost": 0.003722,
+            "upstream_inference_completions_cost": 0.0038016
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 999,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 7,
+      "trace_id": "mmlu_pro_mathchat_0016",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6048400,
+      "audit": {
+        "time": "2026-12-11T04:32:16.050922+00:00",
+        "ledger_attempt": 7,
+        "trace_id": "mmlu_pro_mathchat_0016",
+        "prompt_sha256": "e3845f5963d186e601c89ff3903a3d56e9b8dd7f69edd8f09b682e1a816b28c7",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963538-Wfs360kbCdOHkJvMn8pC",
+        "usage": {
+          "prompt_tokens": 3178,
+          "completion_tokens": 897,
+          "total_tokens": 4075,
+          "cost": 0.0060484,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0060484,
+            "upstream_inference_prompt_cost": 0.003178,
+            "upstream_inference_completions_cost": 0.0028704
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 773,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 8,
+      "trace_id": "kramabench_smolagents_0068",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 28976400,
+      "audit": {
+        "time": "2026-12-11T04:32:21.843758+00:00",
+        "ledger_attempt": 8,
+        "trace_id": "kramabench_smolagents_0068",
+        "prompt_sha256": "a5f63e23ea208a8ac81895118391abca5c2e44c5179865fbf0472092be56dbc8",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "status": 200,
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796963545-jZ6j7ITwq8XhYc5jvPsP",
+        "usage": {
+          "prompt_tokens": 2762,
+          "completion_tokens": 8192,
+          "total_tokens": 10954,
+          "cost": 0.0289764,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0289764,
+            "upstream_inference_prompt_cost": 0.002762,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9612,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    }
+  ],
+  "record_digests": [
+    {
+      "trace_id": "bigcodebench_macnet_0021",
+      "record_sha256": "4518e5c70b08669c497c7a7e320981a8f8042172aef5a355e9a821f1182d2bbd",
+      "response_sha256": "3f23b8de6abb6c1f0075fb7075314d258389cc78438139a8e0d6556e15cd0580"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0165",
+      "record_sha256": "f567c124d4afd4ec71c8b5d3bd2cf916ff666265fdb1b1e25b1c047116f6ee82",
+      "response_sha256": "89abe2401697a6095713f5c1655d4e5140d26413e1623f8b0a0cd960f4f4c517"
+    },
+    {
+      "trace_id": "gpqa_debate_0067",
+      "record_sha256": "c369074516a70161dc15e96fbf95aec55165564fe107f66867ce758aa67e71e5",
+      "response_sha256": null
+    },
+    {
+      "trace_id": "kramabench_smolagents_0068",
+      "record_sha256": "b73ab12be1a67baf25b82c919753e97cea97ca3e1397108e943cc7aa324352ca",
+      "response_sha256": "9118fc92027b504bb34546826f70954c03e387176af648b6eea6e2a180d49754"
+    },
+    {
+      "trace_id": "livecodebench_pro_metagpt_0041",
+      "record_sha256": "f92f493f16801073ab27e545230e3194d73d32075d1734e7b907aa779da3a9fe",
+      "response_sha256": "836df38cab9f85eaea913aa746224a35ba862d059bbd896b61413249949840eb"
+    },
+    {
+      "trace_id": "mmlu_pro_mathchat_0016",
+      "record_sha256": "4259dd78d8f3ae2fa240cf4ec6085512dfe90f096ba53c073e3df39cbc5a65b5",
+      "response_sha256": "769a81daa869dcf0c7140c39ec5e80a655fdc95ad4685657b82bbc38852cbc0a"
+    },
+    {
+      "trace_id": "mmlu_pro_mathchat_0224",
+      "record_sha256": "8218f54949b0dd631b2acc04ebdf7663093f81134dcb020de5afb469fa39c827",
+      "response_sha256": "739e84d301f75b6e7beeb0aa18558686baea3488d9bfedae8c772b67a5b8b3a5"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0866",
+      "record_sha256": "ef56208a35d65bce69bb65207b7dce666d58ccc6ef770bed963aa2a675f36501",
+      "response_sha256": "ed3bf15c886d7ee644e7f7e498fe4c0cf9887e636989559869606487dcdffe2d"
+    }
+  ]
+}

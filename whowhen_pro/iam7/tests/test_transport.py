@@ -69,5 +69,25 @@ class TransportTests(unittest.TestCase):
         with self.assertRaises(BudgetStop): Ledger(self.root).reserve('another-id')
         self.assertEqual(self.sends, 1)
 
+    def test_redirect_is_never_followed_and_blocks_restart(self):
+        def network(request):
+            self.sends += 1
+            if request.url.path == '/v1/chat/completions':
+                return httpx.Response(302, headers={'location': '/redirected'})
+            return httpx.Response(200, json=RESPONSE)
+        with httpx.Client(transport=httpx.MockTransport(network), follow_redirects=True) as client:
+            request = client.build_request('POST', 'https://router.huggingface.co/v1/chat/completions', json=PAYLOAD)
+            with self.assertRaises(BudgetStop):
+                self.guard.send(client, request, httpx.Client.send, follow_redirects=True)
+        self.assertEqual(self.sends, 1)
+        self.assertEqual(Ledger(self.root).snapshot()['reserved_nusd'], 228966400)
+        with self.assertRaises(BudgetStop): Ledger(self.root).reserve('later-id')
+
+    def test_home_suspension_stops_before_reservation_or_send(self):
+        (self.root / 'PAID_INFERENCE_SUSPENDED').write_text('Home hold')
+        with self.assertRaises(BudgetStop): self.call()
+        self.assertEqual(self.sends, 0)
+        self.assertEqual(self.ledger.snapshot()['attempts'], 1)
+
 
 if __name__ == '__main__': unittest.main()

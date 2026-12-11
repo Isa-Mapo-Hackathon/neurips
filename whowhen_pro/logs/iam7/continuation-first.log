@@ -1,0 +1,5 @@
+PASS: 1444 ordered IDs, frozen dataset, 22 source hashes and all prompt digests.
+{"updated_at": "2026-12-11T04:28:33.291243+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 1, "exact_step_numerator": 0, "missing_count": 1443, "actual_spend_usd": 0.0331324, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 1}
+{"updated_at": "2026-12-11T04:28:43.375848+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 2, "exact_step_numerator": 1, "missing_count": 1442, "actual_spend_usd": 0.0415568, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 2}
+{"new_trace_id": "tablebench_smolagents_0866", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 3826, "output_tokens": 1437, "total_tokens": 5263}}
+{"updated_at": "2026-12-11T04:28:43.384700+00:00", "status": "checkpoint_stop", "reason": null, "cohort_count": 1444, "completed_count": 2, "exact_step_numerator": 1, "missing_count": 1442, "actual_spend_usd": 0.0415568, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 2}

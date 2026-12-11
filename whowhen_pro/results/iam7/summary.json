@@ -1,23 +1,24 @@
 {
-  "status": "blocked_owner_spending_decision",
+  "status": "paused_pending_doug_rereview",
+  "stop_reason": "Home suspended further paid inference",
   "cohort_denominator": 1444,
   "observed_exact_step": {
-    "numerator": 0,
-    "denominator": 1,
-    "percentage": 0.0
+    "numerator": 4,
+    "denominator": 8,
+    "percentage": 50.0
   },
   "cohort_accuracy": null,
   "completed_ids": [
-    "gpqa_debate_0067"
-  ],
-  "missing_ids": [
+    "gpqa_debate_0067",
     "tablebench_smolagents_0866",
     "livecodebench_pro_metagpt_0041",
     "bigcodebench_macnet_0021",
     "dsqa_smolagents_0165",
     "mmlu_pro_mathchat_0224",
     "mmlu_pro_mathchat_0016",
-    "kramabench_smolagents_0068",
+    "kramabench_smolagents_0068"
+  ],
+  "missing_ids": [
     "dsqa_smolagents_0528",
     "math_mathchat_0300",
     "gaia_magentic-one_0147",
@@ -1456,129 +1457,209 @@
     "alfworld_alfagent_0090"
   ],
   "error_ids": [],
+  "unresolved_charge_ids": [],
   "duplicate_ids": [],
   "unexpected_ids": [],
   "unparseable_ids": [
-    "gpqa_debate_0067"
+    "gpqa_debate_0067",
+    "livecodebench_pro_metagpt_0041",
+    "dsqa_smolagents_0165",
+    "kramabench_smolagents_0068"
+  ],
+  "parser_warning_ids": [
+    "gpqa_debate_0067",
+    "livecodebench_pro_metagpt_0041",
+    "dsqa_smolagents_0165",
+    "kramabench_smolagents_0068"
   ],
   "usage": {
-    "input_tokens": 6918,
-    "output_tokens": 8192,
-    "total_tokens": 15110
+    "input_tokens": 41996,
+    "output_tokens": 43173,
+    "total_tokens": 85169
   },
-  "reported_response_cost_usd": 0.0331324,
+  "reported_response_cost_usd": 0.1801496,
+  "reserved_liability_usd": 0.0,
+  "ceiling_usd": 50,
+  "http_status_counts": {
+    "200": 8
+  },
+  "http_attempts": 8,
   "by_benchmark": {
     "gpqa": {
       "exact_step_numerator": 0,
       "observed_denominator": 1,
       "cohort_denominator": 31,
       "missing": 30,
-      "observed_percentage": 0.0
+      "errors": 0,
+      "observed_percentage": 0.0,
+      "input_tokens": 6918,
+      "output_tokens": 8192,
+      "reported_cost_usd": 0.0331324
     },
     "tablebench": {
-      "exact_step_numerator": 0,
-      "observed_denominator": 0,
+      "exact_step_numerator": 1,
+      "observed_denominator": 1,
       "cohort_denominator": 212,
-      "missing": 212,
-      "observed_percentage": null
+      "missing": 211,
+      "errors": 0,
+      "observed_percentage": 100.0,
+      "input_tokens": 3826,
+      "output_tokens": 1437,
+      "reported_cost_usd": 0.0084244
     },
     "livecodebench_pro": {
       "exact_step_numerator": 0,
-      "observed_denominator": 0,
+      "observed_denominator": 1,
       "cohort_denominator": 34,
-      "missing": 34,
-      "observed_percentage": null
+      "missing": 33,
+      "errors": 0,
+      "observed_percentage": 0.0,
+      "input_tokens": 7003,
+      "output_tokens": 8192,
+      "reported_cost_usd": 0.0332174
     },
     "bigcodebench": {
-      "exact_step_numerator": 0,
-      "observed_denominator": 0,
+      "exact_step_numerator": 1,
+      "observed_denominator": 1,
       "cohort_denominator": 44,
-      "missing": 44,
-      "observed_percentage": null
+      "missing": 43,
+      "errors": 0,
+      "observed_percentage": 100.0,
+      "input_tokens": 4151,
+      "output_tokens": 6883,
+      "reported_cost_usd": 0.0261766
     },
     "dsqa": {
       "exact_step_numerator": 0,
-      "observed_denominator": 0,
+      "observed_denominator": 1,
       "cohort_denominator": 192,
-      "missing": 192,
-      "observed_percentage": null
+      "missing": 191,
+      "errors": 0,
+      "observed_percentage": 0.0,
+      "input_tokens": 10436,
+      "output_tokens": 8192,
+      "reported_cost_usd": 0.0366504
     },
     "mmlu_pro": {
-      "exact_step_numerator": 0,
-      "observed_denominator": 0,
+      "exact_step_numerator": 2,
+      "observed_denominator": 2,
       "cohort_denominator": 84,
-      "missing": 84,
-      "observed_percentage": null
+      "missing": 82,
+      "errors": 0,
+      "observed_percentage": 100.0,
+      "input_tokens": 6900,
+      "output_tokens": 2085,
+      "reported_cost_usd": 0.013572
     },
     "kramabench": {
       "exact_step_numerator": 0,
-      "observed_denominator": 0,
+      "observed_denominator": 1,
       "cohort_denominator": 15,
-      "missing": 15,
-      "observed_percentage": null
+      "missing": 14,
+      "errors": 0,
+      "observed_percentage": 0.0,
+      "input_tokens": 2762,
+      "output_tokens": 8192,
+      "reported_cost_usd": 0.0289764
     },
     "math": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 104,
       "missing": 104,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "gaia": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 71,
       "missing": 71,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "scibench": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 119,
       "missing": 119,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "databench": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 184,
       "missing": 184,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "dabench": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 78,
       "missing": 78,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "simpleqa_verified": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 120,
       "missing": 120,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "alfworld": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 78,
       "missing": 78,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "dacode": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 71,
       "missing": 71,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     },
     "humaneval": {
       "exact_step_numerator": 0,
       "observed_denominator": 0,
       "cohort_denominator": 7,
       "missing": 7,
-      "observed_percentage": null
+      "errors": 0,
+      "observed_percentage": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reported_cost_usd": 0.0
     }
   }
 }

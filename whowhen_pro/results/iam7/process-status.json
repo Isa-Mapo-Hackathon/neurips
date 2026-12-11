@@ -1,8 +1,6 @@
 {
-  "checked_at": "2026-12-11T03:54:46.164027+00:00",
-  "recorded_guard_process_exists": false,
   "recorded_evaluator_process_exists": false,
   "exclusive_evaluator_lock_available": true,
-  "paid_http_attempts": 1,
-  "native_worker": "active preparing offline PR; worker_done will follow delivery"
+  "paid_http_attempts": 8,
+  "native_worker": "active publishing stopped-run evidence"
 }

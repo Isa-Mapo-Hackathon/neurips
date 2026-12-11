@@ -44,6 +44,8 @@ def main():
     args = sys.argv[1:]
     root = Path(os.environ.get('IAM7_RUN_ROOT', str(RUN_ROOT))).resolve()
     validate_store(root, args)
+    if (root / 'PAID_INFERENCE_SUSPENDED').exists():
+        raise SystemExit('Paid inference suspended until Home relays re-review approval')
     if root != RUN_ROOT.resolve():
         raise SystemExit('Run-root relocation rejected: durable budget history is pinned')
     if os.environ.get('IAM7_OWNER_CONTINUATION_APPROVED') != '1':

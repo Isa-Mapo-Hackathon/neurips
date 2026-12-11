@@ -1,0 +1,23 @@
+test_deleted_ledger_cannot_reset_budget (test_budget.BudgetTests.test_deleted_ledger_cannot_reset_budget) ... ok
+test_exact_ceiling_reservation_is_allowed (test_budget.BudgetTests.test_exact_ceiling_reservation_is_allowed) ... ok
+test_fails_before_unaffordable_request (test_budget.BudgetTests.test_fails_before_unaffordable_request) ... ok
+test_includes_original_charge (test_budget.BudgetTests.test_includes_original_charge) ... ok
+test_interrupted_attempt_stays_reserved_after_restart_and_blocks_retry (test_budget.BudgetTests.test_interrupted_attempt_stays_reserved_after_restart_and_blocks_retry) ... ok
+test_over_bound_settlement_remains_uncertain (test_budget.BudgetTests.test_over_bound_settlement_remains_uncertain) ... ok
+test_settled_success_cannot_be_rebilled (test_budget.BudgetTests.test_settled_success_cannot_be_rebilled) ... ok
+test_retained_miss_is_skipped_and_new_response_is_reserved_before_send (test_continue.ContinuationTests.test_retained_miss_is_skipped_and_new_response_is_reserved_before_send) ... ok
+test_missing_retained_store_stops_before_credentials (test_launch.LauncherRegression.test_missing_retained_store_stops_before_credentials) ... ok
+test_overrides_stop_before_credentials (test_launch.LauncherRegression.test_overrides_stop_before_credentials) ... ok
+test_retained_http_success_scored_wrong_is_accepted (test_launch.LauncherRegression.test_retained_http_success_scored_wrong_is_accepted) ... ok
+test_home_suspension_stops_before_reservation_or_send (test_transport.TransportTests.test_home_suspension_stops_before_reservation_or_send) ... ok
+test_http_failure_retains_charge_bound_and_blocks_sdk_retry (test_transport.TransportTests.test_http_failure_retains_charge_bound_and_blocks_sdk_retry) ... ok
+test_parameter_change_rejected_before_http (test_transport.TransportTests.test_parameter_change_rejected_before_http) ... ok
+test_redirect_is_never_followed_and_blocks_restart (test_transport.TransportTests.test_redirect_is_never_followed_and_blocks_restart) ... ok
+test_success_persists_raw_and_charge_and_prevents_rebilling (test_transport.TransportTests.test_success_persists_raw_and_charge_and_prevents_rebilling) ... ok
+test_transport_interruption_retains_reservation_across_restart (test_transport.TransportTests.test_transport_interruption_retains_reservation_across_restart) ... ok
+test_unknown_cost_never_releases_reserved_charge (test_transport.TransportTests.test_unknown_cost_never_releases_reserved_charge) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 9.504s
+
+OK

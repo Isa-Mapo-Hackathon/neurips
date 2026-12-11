@@ -1,6 +1,6 @@
-# Authorized continuation and guard verification
+# Continuation controls — paid admission currently suspended
 
-The owner approved **USD 50 total**, including the original **USD 0.0331324**, leaving at most **USD 49.9668676** at authorization. Home then explicitly granted IAM-7 capacity to this same WSL worker. No credits or account changes are authorized. This supersedes the initial cost hold; it does not imply the 1,444-ID evaluation is complete.
+The owner approved **USD 50 total**, including the original **USD 0.0331324**, leaving at most **USD 49.9668676** at authorization. Home then explicitly granted IAM-7 capacity to this same WSL worker. No credits or account changes are authorized. Home subsequently suspended all paid admission pending Doug re-review; the budget authorization does not override that suspension. Eight responses are now saved/scored, and 1436 IDs remain missing.
 
 Doug's retained-response finding is fixed in `execution/launch.py`. The launcher rejects every CLI override, checks the exact retained `gpqa_debate_0067` response bytes in the selected `results/openai_zai-org_GLM-5_amazon-bedrock/gpqa.jsonl`, and requires that its successful HTTP outcome still has no request error and a wrong exact-step score. Missing, changed or duplicated retained records fail before credential loading or provider requests. Run-root relocation is rejected to prevent accidentally starting a new accounting history. The single evaluator lock is held through preflight, all requests and result persistence.
 
@@ -23,9 +23,9 @@ The provider's first-response reasoning-token discrepancy remains preserved. Acc
 .venv/bin/python whowhen_pro/iam7/verify.py
 ```
 
-Sixteen offline tests pass, including an end-to-end coordinator test with the real pinned evaluator and an in-memory HTTP boundary. The tests verify reservation exists before the mocked send, the retained wrong ID is skipped, only the next ordered ID is saved, and the exact original bytes are preserved. The missing-store/override regression first failed seven cases at the credential boundary before the fix. See `../results/iam7/guard-verification.json` and `../logs/iam7/guard-tests.log`. Tests make no provider request; the end-to-end test requires the hash-pinned local release and otherwise reports a skip.
+Eighteen offline tests pass, including an end-to-end coordinator test with the real pinned evaluator and an in-memory HTTP boundary. The tests verify reservation exists before the mocked send, the retained wrong ID is skipped, only the next ordered ID is saved, and the exact original bytes are preserved. The missing-store/override regression first failed seven cases at the credential boundary before the fix. See `../results/iam7/guard-verification.json` and `../logs/iam7/guard-tests.log`. Tests make no provider request; the end-to-end test requires the hash-pinned local release and otherwise reports a skip.
 
-From the original checkout, with Home's reservation and owner approval in effect:
+Only after Home explicitly relays re-review approval and the suspension marker is cleared under that authority, from the original checkout:
 
 ```sh
 IAM7_OWNER_CONTINUATION_APPROVED=1 \
@@ -34,3 +34,22 @@ IAM7_RUN_ROOT="$PWD/whowhen-pro/iam7-glm5" \
 ```
 
 `IAM7_STOP_AFTER=1` may be added to stop after the first newly saved response for the required checkpoint; it changes only run length. It cannot override model, settings, cohort, output or resume behavior. `progress.json` reports completed/missing counts, actual spend and reserved liability after each saved response. Never delete/reset `budget.sqlite3`, `budget.initialized`, HTTP logs or retained results; never start a second evaluator.
+
+## Re-review fixes and verified pause
+
+Home's pause occurred with seven saved results and an eighth request in flight. SIGINT cancelled the serial coroutine, the already-running HTTP thread archived and settled the eighth response, then the process exited. The lock is available. Offline reconciliation recovered `kramabench_smolagents_0068` from its existing archive; all eight results were validated with the pinned parser/scorer. Actual spend is USD 0.1801496 and outstanding liability is zero. No ninth admission occurred. Historical exact transport-level redirect hops were not captured; eight guarded admissions and eight settlements are evidenced, without claiming a retroactive exact lower-level dispatch count.
+
+The actual `httpx.Client.send` invocation now forces `follow_redirects=False`, overriding both client defaults and caller kwargs. A 3xx is an uncertain attempt: its reservation stays durable and no retry/restart is allowed. The regression uses a redirect-enabled client and caller; it proves exactly one mock transport dispatch and a blocked restart.
+
+Before skipping any settled ID, archived response content is reparsed with the pinned parser and scored against the frozen ground truth. Model, framework, benchmark, protocol, usage, error state and the full saved prediction must match. A durable canonical saved-record digest also detects metadata changes. Future response hashes are part of the settled ledger audit; legacy archives are checked against preserved metadata and pinned during offline reconciliation. Missing or altered archives/results stop before credentials or provider preflight. A crash after settlement but before saving requires explicit offline recovery, never rebilling.
+
+The `PAID_INFERENCE_SUSPENDED` marker is checked by both launcher and transport gate before reservation/send. It remains present. Passing tests does not clear it or authorize paid continuation.
+
+Offline recovery performed here:
+
+```sh
+.venv/bin/python whowhen_pro/iam7/reconcile.py \
+  --run-root whowhen-pro/iam7-glm5 --recover-missing
+```
+
+This command makes no model request, acquires the evaluator lock, requires the suspension marker, verifies input/source hashes, preserves existing result bytes and reconciles ledger charges. It records an interrupted response's unknown duration as null rather than inventing one. Evidence: `pause-status.json`, `reconciliation.json`, `budget-ledger.json`, `rereview-tests.log` and `guard-verification.json`.
