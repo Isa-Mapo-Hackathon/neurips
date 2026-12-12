@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-12-12T03:21:19.465668+00:00",
+  "recorded_pid": 225805,
+  "recorded_pid_exists": false,
+  "exclusive_evaluator_lock_available": true,
+  "suspension_marker_present": true,
+  "durable_admissions": 452,
+  "settlements": 449,
+  "saved_scored": 449,
+  "exact_step_numerator": 291,
+  "unknown_outcome_count": 3,
+  "unattempted_count": 992,
+  "actual_nusd": 6743833400,
+  "reserved_nusd": 686899200,
+  "total_local_exposure_nusd": 7430732600,
+  "paid_restart_permitted": false,
+  "guard_runtime_head": "80cfee9802d97890d5071416fdd736ba1922e8c5"
+}

@@ -1,0 +1,55 @@
+{
+  "mode": "offline_archived_response_recovery",
+  "provider_requests": 0,
+  "recovered_ids": [
+    "kramabench_smolagents_0068"
+  ],
+  "validated_saved_count": 8,
+  "actual_spend_usd": 0.1801496,
+  "outstanding_liability_usd": 0.0,
+  "existing_saved_bytes_preserved": true,
+  "http_attempt_log_sha256_before_and_after": "b79e3a3f5960823aece73fb94ce1536478d6b22673a17355b79be47ebd60937d",
+  "record_digests": [
+    {
+      "trace_id": "bigcodebench_macnet_0021",
+      "record_sha256": "4518e5c70b08669c497c7a7e320981a8f8042172aef5a355e9a821f1182d2bbd",
+      "response_sha256": "3f23b8de6abb6c1f0075fb7075314d258389cc78438139a8e0d6556e15cd0580"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0165",
+      "record_sha256": "f567c124d4afd4ec71c8b5d3bd2cf916ff666265fdb1b1e25b1c047116f6ee82",
+      "response_sha256": "89abe2401697a6095713f5c1655d4e5140d26413e1623f8b0a0cd960f4f4c517"
+    },
+    {
+      "trace_id": "gpqa_debate_0067",
+      "record_sha256": "c369074516a70161dc15e96fbf95aec55165564fe107f66867ce758aa67e71e5",
+      "response_sha256": null
+    },
+    {
+      "trace_id": "kramabench_smolagents_0068",
+      "record_sha256": "b73ab12be1a67baf25b82c919753e97cea97ca3e1397108e943cc7aa324352ca",
+      "response_sha256": "9118fc92027b504bb34546826f70954c03e387176af648b6eea6e2a180d49754"
+    },
+    {
+      "trace_id": "livecodebench_pro_metagpt_0041",
+      "record_sha256": "f92f493f16801073ab27e545230e3194d73d32075d1734e7b907aa779da3a9fe",
+      "response_sha256": "836df38cab9f85eaea913aa746224a35ba862d059bbd896b61413249949840eb"
+    },
+    {
+      "trace_id": "mmlu_pro_mathchat_0016",
+      "record_sha256": "4259dd78d8f3ae2fa240cf4ec6085512dfe90f096ba53c073e3df39cbc5a65b5",
+      "response_sha256": "769a81daa869dcf0c7140c39ec5e80a655fdc95ad4685657b82bbc38852cbc0a"
+    },
+    {
+      "trace_id": "mmlu_pro_mathchat_0224",
+      "record_sha256": "8218f54949b0dd631b2acc04ebdf7663093f81134dcb020de5afb469fa39c827",
+      "response_sha256": "739e84d301f75b6e7beeb0aa18558686baea3488d9bfedae8c772b67a5b8b3a5"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0866",
+      "record_sha256": "ef56208a35d65bce69bb65207b7dce666d58ccc6ef770bed963aa2a675f36501",
+      "response_sha256": "ed3bf15c886d7ee644e7f7e498fe4c0cf9887e636989559869606487dcdffe2d"
+    }
+  ],
+  "recovered_duration_note": "Interrupted result duration is unavailable and recorded as null; timestamp uses archived request audit time"
+}

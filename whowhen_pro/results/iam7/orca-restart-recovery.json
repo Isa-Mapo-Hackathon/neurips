@@ -1,0 +1,26 @@
+{
+  "time": "2026-12-12T03:19:50.632446+00:00",
+  "mode": "offline_settled_archive_recovery_with_uncertain_siblings_preserved",
+  "provider_requests": 0,
+  "recovered_ids": [
+    "tablebench_smolagents_0528",
+    "simpleqa_verified_magentic-one_0399",
+    "dabench_smolagents_0207",
+    "databench_smolagents_0672",
+    "tablebench_smolagents_0711"
+  ],
+  "saved_count": 449,
+  "exact_step_numerator": 291,
+  "unresolved_ids": [
+    "dabench_smolagents_0034",
+    "dabench_smolagents_0188",
+    "databench_smolagents_0484"
+  ],
+  "unattempted_count": 992,
+  "actual_nusd": 6743833400,
+  "reserved_nusd": 686899200,
+  "accounting_unchanged": true,
+  "existing_result_bytes_preserved": true,
+  "http_log_sha256": "fc0024bdd9eb79807076a1e42106d8b5aa5713fca7c850225ab05acb06470730",
+  "duration_note": "Recovered duration is null; timestamp is archived request-audit time"
+}

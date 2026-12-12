@@ -1,0 +1,62 @@
+test_deleted_ledger_cannot_reset_budget (test_budget.BudgetTests.test_deleted_ledger_cannot_reset_budget) ... ok
+test_exact_ceiling_reservation_is_allowed (test_budget.BudgetTests.test_exact_ceiling_reservation_is_allowed) ... ok
+test_external_pause_holds_admission_lock_through_durable_marker_write (test_budget.BudgetTests.test_external_pause_holds_admission_lock_through_durable_marker_write) ... ok
+test_fails_before_unaffordable_request (test_budget.BudgetTests.test_fails_before_unaffordable_request) ... ok
+test_includes_original_charge (test_budget.BudgetTests.test_includes_original_charge) ... ok
+test_interrupted_attempt_stays_reserved_after_restart_and_blocks_retry (test_budget.BudgetTests.test_interrupted_attempt_stays_reserved_after_restart_and_blocks_retry) ... ok
+test_over_bound_settlement_remains_uncertain (test_budget.BudgetTests.test_over_bound_settlement_remains_uncertain) ... ok
+test_settled_success_cannot_be_rebilled (test_budget.BudgetTests.test_settled_success_cannot_be_rebilled) ... ok
+test_budget_boundary_race_never_admits_more_than_two (test_concurrency.ConcurrencyTests.test_budget_boundary_race_never_admits_more_than_two) ... ok
+test_duplicate_id_race_sends_once_and_restart_does_not_rebill (test_concurrency.ConcurrencyTests.test_duplicate_id_race_sends_once_and_restart_does_not_rebill) ... ok
+test_eight_requests_overlap_and_all_reservations_precede_http (test_concurrency.ConcurrencyTests.test_eight_requests_overlap_and_all_reservations_precede_http) ... ok
+test_ninth_request_cannot_exceed_eight_inflight (test_concurrency.ConcurrencyTests.test_ninth_request_cannot_exceed_eight_inflight) ... ok
+test_parallel_redirect_is_not_followed_and_keeps_liability (test_concurrency.ConcurrencyTests.test_parallel_redirect_is_not_followed_and_keeps_liability) ... ok
+test_uncertain_parallel_call_drains_success_and_blocks_restart (test_concurrency.ConcurrencyTests.test_uncertain_parallel_call_drains_success_and_blocks_restart) ... ok
+test_retained_miss_is_skipped_and_new_response_is_reserved_before_send (test_continue.ContinuationTests.test_retained_miss_is_skipped_and_new_response_is_reserved_before_send) ... <REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'device_code', 'user_code', 'verification_uri' on TypedDict class '_DeviceCode' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'access_token', 'error' on TypedDict class '_AccessTokenPoll' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'access_type_sku', 'chat_enabled', 'endpoints' on TypedDict class '_CopilotUserPayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'device_code', 'user_code', 'verification_uri', 'expires_in', 'interval' on TypedDict class '_DeviceCodePayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'access_token', 'error', 'error_description', 'interval' on TypedDict class '_AccessTokenPollPayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'login' on TypedDict class '_GithubUserPayload' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'api' on TypedDict class '_CopilotEndpointsPayload' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionRedactedThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'summary' on TypedDict class 'ChatCompletionReasoningItem' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionRedactedThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'summary' on TypedDict class 'ChatCompletionReasoningItem' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+ok
+test_missing_retained_store_stops_before_credentials (test_launch.LauncherRegression.test_missing_retained_store_stops_before_credentials) ... ok
+test_overrides_stop_before_credentials (test_launch.LauncherRegression.test_overrides_stop_before_credentials) ... ok
+test_retained_http_success_scored_wrong_is_accepted (test_launch.LauncherRegression.test_retained_http_success_scored_wrong_is_accepted) ... ok
+test_drain_saves_inflight_batch_without_admitting_next_batch (test_parallel_run.ParallelRunTests.test_drain_saves_inflight_batch_without_admitting_next_batch) ... ok
+test_parallel_results_persist_once_and_resume_skips_all_saved_ids (test_parallel_run.ParallelRunTests.test_parallel_results_persist_once_and_resume_skips_all_saved_ids) ... ok
+test_ramp_records_observed_overlap_and_selects_measured_throughput (test_parallel_run.ParallelRunTests.test_ramp_records_observed_overlap_and_selects_measured_throughput) ... ok
+test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch (test_parallel_run.ParallelRunTests.test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch) ... ok
+test_home_suspension_stops_before_reservation_or_send (test_transport.TransportTests.test_home_suspension_stops_before_reservation_or_send) ... ok
+test_http_failure_retains_charge_bound_and_blocks_sdk_retry (test_transport.TransportTests.test_http_failure_retains_charge_bound_and_blocks_sdk_retry) ... ok
+test_parameter_change_rejected_before_http (test_transport.TransportTests.test_parameter_change_rejected_before_http) ... ok
+test_redirect_is_never_followed_and_blocks_restart (test_transport.TransportTests.test_redirect_is_never_followed_and_blocks_restart) ... ok
+test_reservation_holds_same_external_pause_lock (test_transport.TransportTests.test_reservation_holds_same_external_pause_lock) ... ok
+test_success_persists_raw_and_charge_and_prevents_rebilling (test_transport.TransportTests.test_success_persists_raw_and_charge_and_prevents_rebilling) ... ok
+test_suspension_while_waiting_admission_mutex_prevents_reservation (test_transport.TransportTests.test_suspension_while_waiting_admission_mutex_prevents_reservation) ... ok
+test_transport_interruption_retains_reservation_across_restart (test_transport.TransportTests.test_transport_interruption_retains_reservation_across_restart) ... ok
+test_unknown_cost_never_releases_reserved_charge (test_transport.TransportTests.test_unknown_cost_never_releases_reserved_charge) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 19.874s
+
+OK

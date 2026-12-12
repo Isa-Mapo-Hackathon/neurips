@@ -1,0 +1,47 @@
+[
+  {
+    "trace_id": "dabench_smolagents_0034",
+    "ledger_attempt": 448,
+    "reserved_at": "2026-12-11T08:06:35.505425+00:00",
+    "bound_nusd": 228966400,
+    "prompt_sha256": "0b049d3e5ceb6a20ac217d2baf3c161cc0f8bc0ed928a6dc26a23f2c861742ee",
+    "model": "zai-org/GLM-5:amazon-bedrock",
+    "route": "https://router.huggingface.co/v1/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "reasoning": "unchanged default",
+    "response_archive_exists": false,
+    "provider_dispatch_and_response_outcome": "unknown after process interruption",
+    "request_metadata_basis": "durable admission ID plus frozen prompt map and reviewed fixed request contract; no response or charge invented"
+  },
+  {
+    "trace_id": "dabench_smolagents_0188",
+    "ledger_attempt": 449,
+    "reserved_at": "2026-12-11T08:06:35.511161+00:00",
+    "bound_nusd": 228966400,
+    "prompt_sha256": "89708f976a6461818c0f0512919c6c9d7b997f0a700eaf3ecdeb9417d3201561",
+    "model": "zai-org/GLM-5:amazon-bedrock",
+    "route": "https://router.huggingface.co/v1/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "reasoning": "unchanged default",
+    "response_archive_exists": false,
+    "provider_dispatch_and_response_outcome": "unknown after process interruption",
+    "request_metadata_basis": "durable admission ID plus frozen prompt map and reviewed fixed request contract; no response or charge invented"
+  },
+  {
+    "trace_id": "databench_smolagents_0484",
+    "ledger_attempt": 450,
+    "reserved_at": "2026-12-11T08:06:35.516844+00:00",
+    "bound_nusd": 228966400,
+    "prompt_sha256": "41e1ec22eee4db9ddc458f4534d13b7998ae84a727dc8028ce1e61bb6b3606bd",
+    "model": "zai-org/GLM-5:amazon-bedrock",
+    "route": "https://router.huggingface.co/v1/chat/completions",
+    "temperature": 0.0,
+    "max_tokens": 8192,
+    "reasoning": "unchanged default",
+    "response_archive_exists": false,
+    "provider_dispatch_and_response_outcome": "unknown after process interruption",
+    "request_metadata_basis": "durable admission ID plus frozen prompt map and reviewed fixed request contract; no response or charge invented"
+  }
+]

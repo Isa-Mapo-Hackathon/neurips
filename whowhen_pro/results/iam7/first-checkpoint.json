@@ -1,0 +1,30 @@
+{
+  "trace_id": "gpqa_debate_0067",
+  "wire_model": "zai-org/GLM-5:amazon-bedrock",
+  "response_model": "z-ai/glm-5",
+  "provider": "amazon-bedrock",
+  "http_status": 200,
+  "scoreability": "empty output; unparseable; counts as wrong",
+  "raw_output_characters": 0,
+  "score": {
+    "agent": false,
+    "step": false,
+    "mode": false
+  },
+  "exact_step_numerator": 0,
+  "denominator": 1,
+  "usage": {
+    "input_tokens": 6918,
+    "output_tokens": 8192,
+    "total_tokens": 15110
+  },
+  "reported_cost_usd": 0.0331324,
+  "naive_projected_cost_usd": 47.8431856,
+  "baseline_usage_projected_cost_usd": 9.141515,
+  "finish_reason": "length",
+  "action": "paused before second request: material projected cost increase",
+  "completed_responses": 1,
+  "missing_ids": 1443,
+  "error_ids": [],
+  "resume": "keep this successful response even though unparseable; do not rebill its ID"
+}

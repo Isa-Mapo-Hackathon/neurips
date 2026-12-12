@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-11T07:44:24.259430+00:00",
+  "pid": 194547,
+  "process_exited": true,
+  "exclusive_lock_available": true,
+  "suspension_marker_present": true,
+  "admissions": 380,
+  "http_attempt_records": 380,
+  "settlements": 380,
+  "saved": 380,
+  "exact_step_numerator": 250,
+  "missing": 1064,
+  "error_ids": [],
+  "actual_nusd": 5701945800,
+  "reserved_nusd": 0,
+  "concurrent_saved": 16,
+  "concurrent_elapsed_seconds": 166.2376221599916,
+  "observed_max_inflight": 2,
+  "historical_provider_billing": "provisional",
+  "concurrent_saved_per_minute": 5.774866047326339
+}

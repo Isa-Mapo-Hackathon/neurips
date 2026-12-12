@@ -1,0 +1,46 @@
+PASS: 1444 ordered IDs, frozen dataset, 22 source hashes and all prompt digests.
+{"updated_at": "2026-12-11T04:29:22.787125+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 2, "exact_step_numerator": 1, "missing_count": 1442, "actual_spend_usd": 0.0415568, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 2}
+{"updated_at": "2026-12-11T04:30:25.150030+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 3, "exact_step_numerator": 1, "missing_count": 1441, "actual_spend_usd": 0.0747742, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 3}
+{"new_trace_id": "livecodebench_pro_metagpt_0041", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 7003, "output_tokens": 8192, "total_tokens": 15195}}
+{"updated_at": "2026-12-11T04:31:08.883859+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 4, "exact_step_numerator": 2, "missing_count": 1440, "actual_spend_usd": 0.1009508, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 4}
+{"new_trace_id": "bigcodebench_macnet_0021", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 4151, "output_tokens": 6883, "total_tokens": 11034}}
+{"updated_at": "2026-12-11T04:32:08.760088+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 5, "exact_step_numerator": 2, "missing_count": 1439, "actual_spend_usd": 0.1376012, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 5}
+{"new_trace_id": "dsqa_smolagents_0165", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 10436, "output_tokens": 8192, "total_tokens": 18628}}
+{"updated_at": "2026-12-11T04:32:16.015147+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 6, "exact_step_numerator": 3, "missing_count": 1438, "actual_spend_usd": 0.1451248, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 6}
+{"new_trace_id": "mmlu_pro_mathchat_0224", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 3722, "output_tokens": 1188, "total_tokens": 4910}}
+{"updated_at": "2026-12-11T04:32:21.825454+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 7, "exact_step_numerator": 4, "missing_count": 1437, "actual_spend_usd": 0.1511732, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 7}
+{"new_trace_id": "mmlu_pro_mathchat_0016", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3178, "output_tokens": 897, "total_tokens": 4075}}
+Traceback (most recent call last):
+  File "<PYTHON>/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<PYTHON>/continue_run.py", line 91, in evaluate
+    return await evaluate_one(sem=asyncio.Semaphore(1), model=MODEL, data_root=root / 'frozen',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>/run.py", line 378, in evaluate_one
+    raw, usage = await asyncio.to_thread(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<PYTHON>/guarded-run.py", line 5, in <module>
+    main()
+  File "<PYTHON>/launch.py", line 59, in main
+    run(root)
+  File "<PYTHON>/continue_run.py", line 94, in run
+    record = asyncio.run(evaluate())
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "<PYTHON>/runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt

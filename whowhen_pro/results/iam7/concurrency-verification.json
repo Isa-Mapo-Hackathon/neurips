@@ -1,0 +1,15 @@
+{
+  "authorization_message": "msg_cc7b4847f07d",
+  "owner_paid_clearance": "e638",
+  "offline_tests": 28,
+  "passed": true,
+  "red_transport_failures": 4,
+  "red_coordinator_failures": 1,
+  "red_coordinator_exit_errors": 1,
+  "model_requests_in_tests": 0,
+  "maximum_inflight": 8,
+  "ledger_ceiling_nusd": 50000000000,
+  "bound_per_request_nusd": 228966400,
+  "external_billing_finality": "provisional",
+  "test_command": ".venv/bin/python -m unittest discover -s whowhen_pro/iam7/tests -v"
+}

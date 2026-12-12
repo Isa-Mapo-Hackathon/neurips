@@ -1,0 +1,153 @@
+test_parallel_results_persist_once_and_resume_skips_all_saved_ids (test_parallel_run.ParallelRunTests.test_parallel_results_persist_once_and_resume_skips_all_saved_ids) ... <REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'device_code', 'user_code', 'verification_uri' on TypedDict class '_DeviceCode' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'access_token', 'error' on TypedDict class '_AccessTokenPoll' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'access_type_sku', 'chat_enabled', 'endpoints' on TypedDict class '_CopilotUserPayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'device_code', 'user_code', 'verification_uri', 'expires_in', 'interval' on TypedDict class '_DeviceCodePayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Items 'access_token', 'error', 'error_description', 'interval' on TypedDict class '_AccessTokenPollPayload' are using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'login' on TypedDict class '_GithubUserPayload' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'api' on TypedDict class '_CopilotEndpointsPayload' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionRedactedThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'summary' on TypedDict class 'ChatCompletionReasoningItem' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'index' on TypedDict class 'ChatCompletionRedactedThinkingBlock' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+<REPO>/.venv/lib/python3.11/site-packages/pydantic/_internal/_generate_schema.py:1574: UserWarning: Item 'summary' on TypedDict class 'ChatCompletionReasoningItem' is using the `ReadOnly` qualifier. Pydantic will not protect items from any mutation on dictionary instances.
+  warnings.warn(
+ERROR
+test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch (test_parallel_run.ParallelRunTests.test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch) ... FAIL
+
+======================================================================
+ERROR: test_parallel_results_persist_once_and_resume_skips_all_saved_ids (test_parallel_run.ParallelRunTests.test_parallel_results_persist_once_and_resume_skips_all_saved_ids)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/execution/transport.py", line 60, in _send
+    response = original(client, request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/whowhen_pro/iam7/tests/test_parallel_run.py", line 50, in fake_send
+    if ordinal <= 2: self.barrier.wait(timeout=5)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/threading.py", line 697, in wait
+    self._wait(timeout)
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/threading.py", line 735, in _wait
+    raise BrokenBarrierError
+threading.BrokenBarrierError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/execution/continue_run.py", line 96, in run
+    record = asyncio.run(evaluate())
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/asyncio/base_events.py", line 654, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<REPO>/whowhen_pro/iam7/execution/continue_run.py", line 93, in evaluate
+    return await evaluate_one(sem=asyncio.Semaphore(1), model=MODEL, data_root=root / 'frozen',
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/whowhen_eval/run.py", line 378, in evaluate_one
+    raw, usage = await asyncio.to_thread(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/asyncio/threads.py", line 25, in to_thread
+    return await loop.run_in_executor(None, func_call)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>/.local/share/uv/python/cpython-3.11.15-linux-x86_64-gnu/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/whowhen_eval/llm.py", line 74, in generate
+    response = litellm.completion(
+               ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/chat_completions/dispatch.py", line 119, in completion
+    return _DISPATCH.run(
+           ^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/rust_bridge/dispatch.py", line 72, in run
+    return python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/utils.py", line 2484, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/main.py", line 6788, in completion
+    response = _complete_custom_openai(_dispatch_ctx)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/main.py", line 3075, in _complete_custom_openai
+    response = openai_chat_completions.completion(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 921, in completion
+    ) = self.make_sync_openai_chat_completion_request(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/litellm_core_utils/logging_utils.py", line 431, in sync_wrapper
+    result: Final = func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/litellm/llms/openai/openai.py", line 663, in make_sync_openai_chat_completion_request
+    openai_client.post(
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1479, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1188, in request
+    response = self._send_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/_client.py", line 211, in _send_request
+    return sync_send_request(self, request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/lib/_client_auth.py", line 328, in sync_send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/_client.py", line 197, in _send_with_auth_retry
+    return sync_send_with_auth_retry(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/lib/_client_auth.py", line 313, in sync_send_with_auth_retry
+    response = super(_owner, self)._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/.venv/lib/python3.11/site-packages/openai/_base_client.py", line 1109, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/whowhen_pro/iam7/execution/transport.py", line 106, in send
+    return guard.send(client, request, original, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/whowhen_pro/iam7/execution/transport.py", line 24, in send
+    return self._send(client, request, original, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<REPO>/whowhen_pro/iam7/execution/transport.py", line 88, in _send
+    raise BudgetStop('Interrupted or invalid response; reservation retained') from exc
+budget.BudgetStop: Interrupted or invalid response; reservation retained
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_parallel_run.py", line 63, in test_parallel_results_persist_once_and_resume_skips_all_saved_ids
+    self.invoke(4)
+  File "<REPO>/whowhen_pro/iam7/tests/test_parallel_run.py", line 60, in invoke
+    run(self.root)
+  File "<REPO>/whowhen_pro/iam7/execution/continue_run.py", line 120, in run
+    raise SystemExit(3)
+SystemExit: 3
+
+======================================================================
+FAIL: test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch (test_parallel_run.ParallelRunTests.test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_parallel_run.py", line 92, in test_uncertain_batch_still_saves_success_and_does_not_admit_next_batch
+    self.assertEqual(set(self.seen),set(ids[1:3]))
+AssertionError: Items in the second set but not the first:
+'livecodebench_pro_metagpt_0041'
+
+----------------------------------------------------------------------
+Ran 2 tests in 11.863s
+
+FAILED (failures=1, errors=1)

@@ -1,0 +1,32 @@
+{
+  "measurement": "last 48 serial saved traces before concurrency preparation ends",
+  "start": {
+    "updated_at": "2026-12-11T07:19:01.065800+00:00",
+    "status": "running",
+    "reason": null,
+    "cohort_count": 1444,
+    "completed_count": 314,
+    "exact_step_numerator": 206,
+    "missing_count": 1130,
+    "actual_spend_usd": 4.7847888,
+    "reserved_liability_usd": 0.0,
+    "ceiling_usd": 50,
+    "attempts": 314
+  },
+  "end": {
+    "updated_at": "2026-12-11T07:38:16.970512+00:00",
+    "status": "running",
+    "reason": null,
+    "cohort_count": 1444,
+    "completed_count": 362,
+    "exact_step_numerator": 236,
+    "missing_count": 1082,
+    "actual_spend_usd": 5.47339,
+    "reserved_liability_usd": 0.0,
+    "ceiling_usd": 50,
+    "attempts": 362
+  },
+  "saved": 48,
+  "elapsed_seconds": 1155.904712,
+  "saved_per_minute": 2.4915548575080124
+}

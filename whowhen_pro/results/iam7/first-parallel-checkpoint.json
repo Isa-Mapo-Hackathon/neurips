@@ -1,0 +1,43 @@
+{
+  "time": "2026-12-11T07:42:25.016875+00:00",
+  "guard_head": "ca71f929dc4400e773c516f7c9819c24575f58aa",
+  "provider_route": "https://router.huggingface.co/v1",
+  "request_model": "zai-org/GLM-5:amazon-bedrock",
+  "response_model": "z-ai/glm-5",
+  "first_parallel_window": {
+    "time": "2026-12-11T07:41:08.815822+00:00",
+    "configured_concurrency": 2,
+    "observed_max_inflight": 2,
+    "batch_ids": [
+      "databench_smolagents_0547",
+      "tablebench_smolagents_0235"
+    ],
+    "saved": 2,
+    "elapsed_seconds": 22.361918677997892,
+    "saved_per_minute": 5.366265825752651,
+    "actual_nusd": 5549786800,
+    "reserved_nusd": 0,
+    "failures": []
+  },
+  "serial_baseline_saved_per_minute": 2.4915548575080124,
+  "progress": {
+    "updated_at": "2026-12-11T07:41:25.672472+00:00",
+    "status": "running",
+    "reason": null,
+    "cohort_count": 1444,
+    "completed_count": 368,
+    "exact_step_numerator": 240,
+    "missing_count": 1076,
+    "actual_spend_usd": 5.5710098,
+    "reserved_liability_usd": 0.0,
+    "ceiling_usd": 50,
+    "attempts": 368
+  },
+  "actual_nusd": 5577181200,
+  "reserved_nusd": 228966400,
+  "live_reserved_count": 1,
+  "process": {
+    "evaluator_pid": 194547,
+    "single_process": true
+  }
+}

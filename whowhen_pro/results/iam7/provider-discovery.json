@@ -1,0 +1,64 @@
+{
+  "retrieved_at": "2026-12-11T03:50:21.149319+00:00",
+  "router": {
+    "id": "zai-org/GLM-5",
+    "object": "model",
+    "created": 1770785746,
+    "owned_by": "zai-org",
+    "architecture": {
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ]
+    },
+    "reasoning": {
+      "mandatory": false,
+      "default_enabled": true
+    },
+    "providers": [
+      {
+        "provider": "amazon-bedrock",
+        "status": "live",
+        "context_length": 202752,
+        "is_free": false,
+        "supports_tools": true,
+        "supports_structured_output": false,
+        "first_token_latency_ms": 622,
+        "throughput": 99,
+        "is_model_author": false,
+        "provider_name": "Amazon Bedrock",
+        "uptime_last_day_percent": 97.82157676348547,
+        "max_completion_tokens": 131072,
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "tools",
+          "tool_choice",
+          "seed"
+        ],
+        "pricing": {
+          "input": 1,
+          "output": 3.2
+        }
+      }
+    ]
+  },
+  "hub": {
+    "_id": "698c0bd27f65d407e253418c",
+    "id": "zai-org/GLM-5",
+    "inferenceProviderMapping": {
+      "amazon-bedrock": {
+        "status": "live",
+        "providerId": "z-ai/glm-5",
+        "task": "conversational",
+        "isModelAuthor": false
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+test_home_suspension_stops_before_reservation_or_send (test_transport.TransportTests.test_home_suspension_stops_before_reservation_or_send) ... ok
+test_http_failure_retains_charge_bound_and_blocks_sdk_retry (test_transport.TransportTests.test_http_failure_retains_charge_bound_and_blocks_sdk_retry) ... ok
+test_parameter_change_rejected_before_http (test_transport.TransportTests.test_parameter_change_rejected_before_http) ... ok
+test_redirect_is_never_followed_and_blocks_restart (test_transport.TransportTests.test_redirect_is_never_followed_and_blocks_restart) ... ok
+test_success_persists_raw_and_charge_and_prevents_rebilling (test_transport.TransportTests.test_success_persists_raw_and_charge_and_prevents_rebilling) ... ok
+test_suspension_while_waiting_admission_mutex_prevents_reservation (test_transport.TransportTests.test_suspension_while_waiting_admission_mutex_prevents_reservation) ... FAIL
+test_transport_interruption_retains_reservation_across_restart (test_transport.TransportTests.test_transport_interruption_retains_reservation_across_restart) ... ok
+test_unknown_cost_never_releases_reserved_charge (test_transport.TransportTests.test_unknown_cost_never_releases_reserved_charge) ... ok
+
+======================================================================
+FAIL: test_suspension_while_waiting_admission_mutex_prevents_reservation (test_transport.TransportTests.test_suspension_while_waiting_admission_mutex_prevents_reservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<REPO>/whowhen_pro/iam7/tests/test_transport.py", line 114, in test_suspension_while_waiting_admission_mutex_prevents_reservation
+    with self.assertRaises(BudgetStop): future.result(timeout=3)
+AssertionError: BudgetStop not raised
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.515s
+
+FAILED (failures=1)

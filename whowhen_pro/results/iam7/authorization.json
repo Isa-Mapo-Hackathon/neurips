@@ -1,0 +1,31 @@
+{
+  "source": "Orca coordinator msg_b272b64e3235",
+  "model": "zai-org/GLM-5",
+  "wire_model": "zai-org/GLM-5:amazon-bedrock",
+  "route": "https://router.huggingface.co/v1",
+  "scope": "1444 frozen IAM-6 text IDs, All-at-Once",
+  "account": "existing project HF account",
+  "numeric_cap": 50,
+  "limits": "USD 50 cumulative including original charge; existing account only; no new credits; conservative durable reservations before every HTTP attempt; stop on uncertain or unaffordable attempt",
+  "baseline_usage_estimate_usd": 9.141515,
+  "status": "blocked_uncertain_after_orca_restart",
+  "hold_source": "Orca restart interruption; coordinator msg_6bd8146081ca",
+  "original_charge_usd": 0.0331324,
+  "remaining_at_authorization_usd": 49.9668676,
+  "continuation_source": "Owner approval relayed by Home item 87 event e600; coordinator msg_ce33422c69ad",
+  "capacity_grant": "Explicit Home reservation relayed by coordinator msg_d7ab365e754b",
+  "suspension_source": "Synchronized reviewed pause command after verified evaluator exit",
+  "current_actual_spend_usd": 6.7438334,
+  "current_outstanding_liability_usd": 0.6868992,
+  "current_status": "awaiting_home_direction_no_paid_dispatch",
+  "owner_paid_clearance_event": "e638",
+  "concurrency_authorization_message": "msg_cc7b4847f07d",
+  "active_hold_message": "msg_6bd8146081ca",
+  "local_ledger_ceiling_usd": 50,
+  "historical_provider_billing": "provisional",
+  "historical_suspension_sources": [
+    "Orca coordinator msg_ef49f03fdbf6 and msg_09c27f140b89",
+    "Home relayed through coordinator msg_130ab4b539df"
+  ],
+  "latest_clearance_message": "msg_bfd1313d6458"
+}

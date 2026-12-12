@@ -1,0 +1,8 @@
+{
+  "recorded_evaluator_process_exists": false,
+  "exclusive_evaluator_lock_available": true,
+  "durable_admissions": 452,
+  "completed_http_audit_records": 449,
+  "suspension_marker_present": true,
+  "native_worker": "publishing stopped-run evidence"
+}

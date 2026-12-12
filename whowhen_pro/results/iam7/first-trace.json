@@ -1,0 +1,38 @@
+{
+  "protocol": "all_at_once",
+  "model": "openai/zai-org/GLM-5:amazon-bedrock",
+  "trace_id": "gpqa_debate_0067",
+  "framework": "debate",
+  "benchmark": "gpqa",
+  "modality": "text",
+  "error_mode": "R.2",
+  "trace_path": "data/text.jsonl",
+  "timestamp": "2026-12-11T03:50:39+00:00",
+  "score": {
+    "agent": false,
+    "step": false,
+    "mode": false
+  },
+  "usage": {
+    "input_tokens": 6918,
+    "output_tokens": 8192,
+    "total_tokens": 15110
+  },
+  "duration_s": 54.588,
+  "error": null,
+  "prediction": {
+    "agent_name": null,
+    "step_coord": null,
+    "error_mode": null,
+    "parse_warnings": [
+      "empty response"
+    ]
+  },
+  "ground_truth": {
+    "agents": [
+      "agent_2"
+    ],
+    "round": 0,
+    "mode": "R.2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "hold_message": "msg_5fc447bc5147",
+  "status": "paused_pending_explicit_home_rereview_clearance",
+  "regression": "hold admission mutex; queue caller without reservation; activate suspension; release mutex; assert zero reservation and zero HTTP dispatch",
+  "red": "one deterministic failure: BudgetStop not raised; old guard dispatched",
+  "green": {
+    "tests": 31,
+    "passed": true,
+    "paid_test_requests": 0
+  },
+  "admission_boundary": "durable committed reservation",
+  "synchronization": "thread admission mutex plus shared cross-process admission.lock around suspension check and reservation; external pause holds same file lock through durable marker write",
+  "pause_command": ".venv/bin/python whowhen_pro/iam7/execution/pause.py",
+  "drain_evidence": "admission-hold-reconciliation.json"
+}

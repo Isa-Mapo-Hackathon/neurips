@@ -1,0 +1,9 @@
+[taxonomy] 17 modes: P.1, P.2, R.1, R.2, R.3, R.4, PL.1, PL.2, A.1, A.2, A.3, A.4, V.1, V.2, C.1, C.2, C.3
+[gpqa] 0 pending, 1 skipped (already on disk) -> <RUN_ROOT>/results/openai_zai-org_GLM-5_amazon-bedrock/gpqa.jsonl
+
+=== run summary ===
+  benchmarks: 1
+  done:       0
+  skipped:    1 (already on disk)
+  failed:     0
+  (dry run — nothing written)
