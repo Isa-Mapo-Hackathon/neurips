@@ -64,6 +64,7 @@ def publish(root):
             benchmarks[b] = {'exact_step_numerator': matches, 'observed_denominator': len(group),
                              'cohort_denominator': n, 'missing': sum(source_rows[t]['benchmark'] == b for t in missing),
                              'errors': sum(source_rows[t]['benchmark'] == b for t in errors),
+                             'unknown_outcomes': sum(source_rows[t]['benchmark'] == b for t in unresolved),
                              'observed_percentage': 100 * matches / len(group) if group else None,
                              'input_tokens': sum(r['usage']['input_tokens'] for r in group),
                              'output_tokens': sum(r['usage']['output_tokens'] for r in group),
@@ -73,6 +74,9 @@ def publish(root):
                    'cohort_accuracy': 100 * exact / 1444 if len(cleaned) == 1444 else None,
                    'completed_ids': [t for t in ids if t in rows], 'missing_ids': [t for t in ids if t in missing],
                    'error_ids': [t for t in ids if t in errors], 'unresolved_charge_ids': [t for t in ids if t in unresolved],
+                   'unknown_outcome_ids': [t for t in ids if t in unresolved],
+                   'known_request_error_ids': [t for t in ids if t in errors - unresolved],
+                   'error_ids_note': 'Compatibility bucket for attempted IDs without scored records; unknown outcomes are not scored misses',
                    'duplicate_ids': [], 'unexpected_ids': [],
                    'unparseable_ids': [r['trace_id'] for r in cleaned if r['prediction']['step_coord'] is None],
                    'parser_warning_ids': [r['trace_id'] for r in cleaned if r['prediction']['parse_warnings']],
@@ -80,7 +84,10 @@ def publish(root):
                    'reported_response_cost_usd': ledger['actual_nusd'] / 1e9,
                    'reserved_liability_usd': ledger['reserved_nusd'] / 1e9, 'ceiling_usd': 50,
                    'http_status_counts': dict(Counter(str(a.get('status', 'transport_error')) for a in attempts)),
-                   'http_attempts': len(attempts), 'by_benchmark': benchmarks}
+                   'http_attempts': len(attempts), 'http_attempts_note': 'Completed HTTP audit records; interrupted admissions may have no audit record',
+                   'durable_admissions': ledger['attempts'],
+                   'settlements': sum(e['state'] == 'settled' for e in ledger['entries']),
+                   'by_benchmark': benchmarks}
         write('summary.json', summary)
         original = json.loads((EVIDENCE / 'publication.json').read_text())
         original['continuation_publication'] = {'published_count': len(cleaned),
@@ -89,7 +96,8 @@ def publish(root):
             'retained_fields_compared_to_original': True}
         write('publication.json', original)
         for name in ['continuation-first.log', 'continuation-full.log',
-                     'continuation-cleared-e638.log', 'continuation-concurrent.log']:
+                     'continuation-cleared-e638.log', 'continuation-concurrent.log',
+                     'continuation-reviewed-parallel.log']:
             path = root / name
             if path.exists():
                 text = path.read_text().replace(str(root.resolve()), '<RUN_ROOT>').replace(str(REPO), '<REPO>')
@@ -99,14 +107,20 @@ def publish(root):
                 (LOGS / name).write_text(text)
         for name in ['concurrency-windows.jsonl', 'concurrency-selection.json',
                      'concurrency-switch-verified.json', 'first-parallel-checkpoint.json',
-                     'admission-hold-reconciliation.json']:
+                     'admission-hold-reconciliation.json', 'clearance-reviewed-parallel.json',
+                     'reviewed-parallel-restart.json', 'reviewed-parallel-checkpoint.json',
+                     'reviewed-parallel-ramp.json', 'orca-restart-interruption.json',
+                     'orca-restart-recovery.json']:
             path = root / name
             if path.exists():
                 (EVIDENCE / name).write_bytes(path.read_bytes())
         meta = json.loads((root / 'active-process.json').read_text())
         write('process-status.json', {'recorded_evaluator_process_exists': Path('/proc', str(meta['evaluator_pid'])).exists(),
                                       'exclusive_evaluator_lock_available': True,
-                                      'paid_http_attempts': len(attempts), 'native_worker': 'active publishing stopped-run evidence'})
+                                      'durable_admissions': ledger['attempts'],
+                                      'completed_http_audit_records': len(attempts),
+                                      'suspension_marker_present': (root / 'PAID_INFERENCE_SUSPENDED').exists(),
+                                      'native_worker': 'publishing stopped-run evidence'})
         print(json.dumps({k: v for k, v in summary.items() if k not in ['completed_ids','missing_ids','error_ids','unresolved_charge_ids','unparseable_ids','parser_warning_ids','by_benchmark']}))
 
 

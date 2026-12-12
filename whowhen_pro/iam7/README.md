@@ -1,42 +1,53 @@
-# IAM-7: GLM-5 partial evidence — paused for admission-race re-review
+# IAM-7: GLM-5 partial evidence — blocked after Orca restart
 
-**250/380 observed exact-step matches (65.7895%); 1,064 of 1,444 IDs remain missing.** Home has suspended paid dispatch pending Doug's review of the admission-race fix. This is a partial checkpoint for [issue #8](https://github.com/Isa-Mapo-Hackathon/neurips/issues/8), not a completed model comparison. Do not merge as a completed evaluation.
+**291/449 observed exact-step matches (64.8107%).** The frozen 1,444-ID cohort partitions into **449 scored responses, three unknown outcomes, and 992 unattempted IDs**. Unknown outcomes are not scored wrong. This is partial evidence for [issue #8](https://github.com/Isa-Mapo-Hackathon/neurips/issues/8), not a completed model comparison.
 
-The native WSL evaluator exited after a clean drain. All 380 unique admissions have an HTTP 200 response, a settled charge and a saved/scored record. There are no duplicate, unexpected or request-error IDs and no outstanding liability. Every retained record was validated against archived responses and the pinned scorer without new inference. The original empty response `gpqa_debate_0067` remains a scored miss and was never rebilled. The historical eighth response recovered offline retains its explicit null duration.
+Orca restarted while the reviewed evaluator was running. Its recorded PID 225805 is absent and the exclusive evaluator lock is available. The synchronized suspension marker is set. No replacement evaluator, provider request, paid probe or replay was made after restart. Home direction is pending for three admitted requests with no archived response; the unchanged fail-closed guard prohibits continuation with their outstanding liabilities.
 
-## Counts and usage
+## Reconciliation and usage
 
-The partial cohort used **1,607,053 input + 1,279,654 output = 2,886,707 tokens**, with **USD 5.7019458** recorded locally including all original charges. The cumulative local ceiling remains USD 50, and reserved liability is zero. Historical provider billing attribution/finality remains provisional; these figures are not a finalized invoice. The active Home hold overrides unused budget.
+There are **452 unique durable admissions**, **449 settled responses**, and **449 saved/scored records**. The HTTP audit contains 449 completed HTTP 200 records; the other three admissions have unknown dispatch/response outcomes. Five settled archives were reparsed and scored offline after interruption, without changing existing saved bytes, archives, HTTP logs or charges. Recovered durations are null rather than invented. There are no duplicate or unexpected IDs and no known HTTP-error responses.
 
-| Benchmark | Exact / observed | Frozen cohort | Missing | Errors |
+Known responses used **1,907,379 input + 1,511,392 output = 3,418,771 tokens**. The local ledger records **USD 6.7438334 settled + USD 0.6868992 reserved = USD 7.4307326 total exposure**, under the unchanged inclusive USD 50 ceiling. All three reservations remain intact. Historical provider billing attribution/finality remains provisional; this is not a finalized invoice or the usage of unknown responses.
+
+| Benchmark | Exact / scored | Frozen cohort | Unattempted | Unknown outcomes |
 |---|---:|---:|---:|---:|
 | gpqa | 5/7 | 31 | 24 | 0 |
-| tablebench | 50/61 | 212 | 151 | 0 |
-| livecodebench_pro | 1/7 | 34 | 27 | 0 |
-| bigcodebench | 7/13 | 44 | 31 | 0 |
-| dsqa | 30/50 | 192 | 142 | 0 |
-| mmlu_pro | 13/18 | 84 | 66 | 0 |
-| kramabench | 0/4 | 15 | 11 | 0 |
-| math | 18/24 | 104 | 80 | 0 |
-| gaia | 9/13 | 71 | 58 | 0 |
-| scibench | 23/34 | 119 | 85 | 0 |
-| databench | 39/46 | 184 | 138 | 0 |
-| dabench | 17/28 | 78 | 50 | 0 |
-| simpleqa_verified | 26/38 | 120 | 82 | 0 |
-| alfworld | 10/19 | 78 | 59 | 0 |
-| dacode | 1/17 | 71 | 54 | 0 |
-| humaneval | 1/1 | 7 | 6 | 0 |
+| tablebench | 60/71 | 212 | 141 | 0 |
+| livecodebench_pro | 1/8 | 34 | 26 | 0 |
+| bigcodebench | 8/15 | 44 | 29 | 0 |
+| dsqa | 40/65 | 192 | 127 | 0 |
+| mmlu_pro | 14/22 | 84 | 62 | 0 |
+| kramabench | 0/5 | 15 | 10 | 0 |
+| math | 19/27 | 104 | 77 | 0 |
+| gaia | 10/18 | 71 | 53 | 0 |
+| scibench | 24/38 | 119 | 81 | 0 |
+| databench | 47/55 | 184 | 128 | 1 |
+| dabench | 19/32 | 78 | 44 | 2 |
+| simpleqa_verified | 28/40 | 120 | 80 | 0 |
+| alfworld | 12/22 | 78 | 56 | 0 |
+| dacode | 2/22 | 71 | 49 | 0 |
+| humaneval | 2/2 | 7 | 5 | 0 |
 
-## Protocol and provenance
+## Precise blocker
 
-The request remains exactly `zai-org/GLM-5:amazon-bedrock` through `https://router.huggingface.co/v1`; responses identify `z-ai/glm-5`. All-at-Once prompts, ordered frozen 1,444 IDs, taxonomy and parser/scorer source hashes match IAM-6 PR #3. Temperature is 0, output cap is 8,192, and reasoning uses the original default. `prepare.py`, the retained manifests, `prompt-map.json` and source hashes reproduce these checks. No model/provider substitution or extra paid test cohort was used.
+The unresolved IDs are `dabench_smolagents_0034`, `dabench_smolagents_0188`, and `databench_smolagents_0484`. Each retains a USD 0.2289664 reservation. There is no local response archive from which to recover its model answer or actual charge. Their admission timestamps, frozen prompt hashes, fixed request contract and explicit unknown status are preserved in `uncertain-calls.json`; no credentials are published. No outcome or charge is inferred from the process interruption.
 
-The published predictions omit raw response prose and prediction reasons. Original local raw responses/results are preserved; `publication.json` includes their hashes, and `budget-ledger.json` includes canonical saved-record and response digests. `verify.py` independently rescores the sanitized predictions, reconciles the ordered cohort partition, usage and local budget, and checks all published file hashes. Missing IDs are distinct from error/uncertain IDs; empty or unparseable successful responses remain scored misses.
+The reviewed launcher will not release liabilities, retry these IDs or skip them as successes. Completing the cohort requires explicit Home direction addressing these missing outcomes. No paid restart is currently permitted. The summary's legacy `error_ids` compatibility bucket contains these three attempted-but-unscored IDs; `unknown_outcome_ids` distinguishes them, and `known_request_error_ids` is empty. `missing_ids` contains only the 992 unattempted IDs.
 
-## Concurrency and current hold
+## Protocol, recovery and verification
 
-The serial baseline was 48 saves in 1,155.9047 seconds (**2.4916/min**). The parallel continuation saved 16 remaining IDs in 166.2376 seconds (**5.7749/min**) with **two actually overlapping requests**. No width-4 or width-8 paid batch ran before Home's hold. Different cohort windows have different trace difficulty, so this is an operational throughput observation, not a controlled speed benchmark. Per-window evidence is in `concurrency-windows.jsonl`.
+The route remains exactly `zai-org/GLM-5:amazon-bedrock` through HF `https://router.huggingface.co/v1`, returning `z-ai/glm-5`. The frozen ordered 1,444 IDs, All-at-Once prompt hashes, taxonomy and pinned parser/scorer match IAM-6 PR #3. Temperature 0, output cap 8,192 and default reasoning remain unchanged. The reviewed runtime head is `80cfee9802d97890d5071416fdd736ba1922e8c5`; this evidence update does not change its admission or inference code. IAM-6 data is preserved.
 
-Doug identified a caller that passed an early suspension check before waiting on the admission mutex. The fix checks suspension inside the admission critical section immediately before committing the reservation. External pause and reservation now share a file lock, making committed reservation the admission boundary. Admitted calls may drain; later callers cannot reserve. The deterministic regression failed before the fix and passes afterward; all **31 offline tests** pass. See [CONTINUATION.md](CONTINUATION.md), [CONCURRENCY.md](CONCURRENCY.md), `admission-race-verification.json` and the sanitized red/green logs.
+`recover-orca-restart.py` records the offline recovery procedure: hold suspension and exclusive evaluator lock, validate existing records, use the reviewed `expected_record` parser/scorer/archive checks for settled entries, append only missing settled results and pin their digests, and assert identical charge accounting and preserved existing bytes. It never filters uncertainty out of the live guard or starts inference. The five recovered IDs and limitations are recorded in `orca-restart-recovery.json`; the earlier historical archive recovery is also preserved.
 
-All paid dispatch remains paused until explicit Home re-review clearance. There is no serial fallback or second evaluator. The remaining 1,064 IDs can only resume through the same locked launcher after clearance and full retained-record checks; completed responses must never be rebilled. Final cohort results and comparison remain outstanding.
+Published predictions omit raw response prose and prediction reasons. Original local responses/results remain intact and hashed in `publication.json`; canonical record and response digests are in `budget-ledger.json`. `verify.py` independently checks hashes, rescoring, ordered cohort partition, admissions, settlements, unknown outcomes, usage and the local budget. `interruption-handoff.json` records verified process/lock/hold state.
+
+The reviewed ramp measured 16 ordinary remaining IDs at each width: 2.5015 saves/min at two, 3.9063 at four, and 6.9850 at eight, with actual overlap matching each width and no throttling/errors in those windows. The serial baseline was 2.4916/min over 48 IDs. Width eight was selected before interruption. Different ordered trace windows limit speed comparisons. See `reviewed-parallel-ramp.json` and `concurrency-windows.jsonl`.
+
+Validation commands:
+
+```sh
+.venv/bin/python -m unittest discover -s whowhen_pro/iam7/tests -v
+.venv/bin/python whowhen_pro/iam7/verify.py
+```

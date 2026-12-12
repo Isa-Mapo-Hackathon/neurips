@@ -1,4 +1,4 @@
-> Current state: Home hold msg_5fc447bc5147 is active. The evaluator drained at 380 saved IDs; no paid restart is allowed pending explicit clearance. The admission-race fix and synchronized pause boundary are described in [CONTINUATION.md](CONTINUATION.md). Only width 2 ran before the hold.
+> Current state: the reviewed width-eight evaluator was interrupted by Orca restart. It is stopped with three unresolved reservations; paid continuation remains blocked pending explicit Home direction. See [README.md](README.md). The historical hold narrative below predates the cleared restart.
 
 # Bounded concurrency continuation
 

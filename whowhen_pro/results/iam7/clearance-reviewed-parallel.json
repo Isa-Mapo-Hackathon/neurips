@@ -1,0 +1,17 @@
+{
+  "clearance_message": "msg_bfd1313d6458",
+  "owner_paid_clearance": "e638",
+  "reviewed_head": "80cfee9802d97890d5071416fdd736ba1922e8c5",
+  "time": "2026-12-11T07:50:03.353868+00:00",
+  "prior_pid": 194547,
+  "prior_process_exited": true,
+  "exclusive_evaluator_lock_verified": true,
+  "retained_records_validated": 380,
+  "remaining_ids": 1064,
+  "actual_nusd": 5701945800,
+  "reserved_nusd": 0,
+  "local_ceiling_nusd": 50000000000,
+  "historical_provider_billing": "provisional",
+  "fresh_home_reservation": true,
+  "previous_suspension": "Home hold msg_5fc447bc5147; no paid restart until explicit re-review clearance\n"
+}

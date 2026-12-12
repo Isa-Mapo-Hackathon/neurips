@@ -1,0 +1,22 @@
+{
+  "pid": 225805,
+  "exclusive_lock_held": true,
+  "reviewed_head": "80cfee9802d97890d5071416fdd736ba1922e8c5",
+  "retained_skip_count": 380,
+  "actual_nusd": 5701945800,
+  "reserved_nusd": 457932800,
+  "active_reservations": 2,
+  "progress": {
+    "updated_at": "2026-12-11T07:50:11.079186+00:00",
+    "status": "running",
+    "reason": null,
+    "cohort_count": 1444,
+    "completed_count": 380,
+    "exact_step_numerator": 250,
+    "missing_count": 1064,
+    "actual_spend_usd": 5.7019458,
+    "reserved_liability_usd": 0.0,
+    "ceiling_usd": 50,
+    "attempts": 380
+  }
+}

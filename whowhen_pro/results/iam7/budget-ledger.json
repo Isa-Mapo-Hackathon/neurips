@@ -1,8 +1,8 @@
 {
   "ceiling_nusd": 50000000000,
-  "actual_nusd": 5701945800,
-  "reserved_nusd": 0,
-  "attempts": 380,
+  "actual_nusd": 6743833400,
+  "reserved_nusd": 686899200,
+  "attempts": 452,
   "entries": [
     {
       "id": 1,
@@ -18966,6 +18966,3555 @@
         ],
         "system_fingerprint": null
       }
+    },
+    {
+      "id": 381,
+      "trace_id": "math_debate_0107",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 37468400,
+      "audit": {
+        "time": "2026-12-11T07:50:11.362844+00:00",
+        "ledger_attempt": 381,
+        "trace_id": "math_debate_0107",
+        "prompt_sha256": "729131cb379b7196b84ce79d3a7b7ccdbd7baf5cde18700957738a3d2780fba7",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "40673730b071e6f33ca0d0453bc5a8d031116675f396376aa70588ed3b88f414",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975414-yJYg9SPPQo9Q866FLkev",
+        "usage": {
+          "prompt_tokens": 11254,
+          "completion_tokens": 8192,
+          "total_tokens": 19446,
+          "cost": 0.0374684,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0374684,
+            "upstream_inference_prompt_cost": 0.011254,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5883,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 382,
+      "trace_id": "gaia_magentic-one_0265",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29439400,
+      "audit": {
+        "time": "2026-12-11T07:50:11.368048+00:00",
+        "ledger_attempt": 382,
+        "trace_id": "gaia_magentic-one_0265",
+        "prompt_sha256": "a7adc9bfb020f4d5d105a68df4751eba1ac1858b7cacb1ddf804ef0e889fdee7",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "8e99536ddf47a171bec5a5eada8624ce4c777583f223cb281dce593eff3a412d",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975414-OFU2t2Y5UIpYTMsyTk59",
+        "usage": {
+          "prompt_tokens": 3225,
+          "completion_tokens": 8192,
+          "total_tokens": 11417,
+          "cost": 0.0294394,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0294394,
+            "upstream_inference_prompt_cost": 0.003225,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7295,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 383,
+      "trace_id": "scibench_debate_0127",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 33734400,
+      "audit": {
+        "time": "2026-12-11T07:51:30.631580+00:00",
+        "ledger_attempt": 383,
+        "trace_id": "scibench_debate_0127",
+        "prompt_sha256": "e5ccc68d2ed7638655671eff7c37304a8228ac05750b1d39f96cd4c3433236e5",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "eadec238120ed60dac36d40bd8a81cda4fd94c6d247ae714f50a20ffd59d4f18",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975490-y6ycg6whZ9KZWueLYa8q",
+        "usage": {
+          "prompt_tokens": 7520,
+          "completion_tokens": 8192,
+          "total_tokens": 15712,
+          "cost": 0.0337344,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0337344,
+            "upstream_inference_prompt_cost": 0.00752,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5091,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 384,
+      "trace_id": "databench_smolagents_0322",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3536200,
+      "audit": {
+        "time": "2026-12-11T07:51:30.648670+00:00",
+        "ledger_attempt": 384,
+        "trace_id": "databench_smolagents_0322",
+        "prompt_sha256": "21a66aa0f0c95e066b46e648c38da50eccc7e7603e3a31d450eb5cd2ebbaba38",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "aeba421b785ae643bb672e7e566a1797a610e76b67603312953248bba3d69b04",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975491-S5h7CAOGG2Nbh5dtCc5d",
+        "usage": {
+          "prompt_tokens": 2077,
+          "completion_tokens": 456,
+          "total_tokens": 2533,
+          "cost": 0.0035362,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0035362,
+            "upstream_inference_prompt_cost": 0.002077,
+            "upstream_inference_completions_cost": 0.0014592
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 427,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 385,
+      "trace_id": "databench_smolagents_0564",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 2915400,
+      "audit": {
+        "time": "2026-12-11T07:52:34.613522+00:00",
+        "ledger_attempt": 385,
+        "trace_id": "databench_smolagents_0564",
+        "prompt_sha256": "64ccd216c4c1dbf11820dcb0d7194a8cceec5e631937795269e96f8ba275429a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "d19a575aaa18326d2440e1925c06d2d3c8e251b2fb07e562f8171589ae3c6c7a",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975557-ETAR2fwccdQTdFSFgVul",
+        "usage": {
+          "prompt_tokens": 2029,
+          "completion_tokens": 277,
+          "total_tokens": 2306,
+          "cost": 0.0029154,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0029154,
+            "upstream_inference_prompt_cost": 0.002029,
+            "upstream_inference_completions_cost": 0.0008864
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 239,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 386,
+      "trace_id": "gaia_magentic-one_0290",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29245400,
+      "audit": {
+        "time": "2026-12-11T07:52:34.618984+00:00",
+        "ledger_attempt": 386,
+        "trace_id": "gaia_magentic-one_0290",
+        "prompt_sha256": "e29c2b307858536400ae781f30c705bd65dcd71ef80dfb54cb00aa182abfda85",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "6f5b9a29724719dc1a2015157dd45412a35f5fa051d47f6d5d0288716fff6c34",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975557-fbB13XH2T95Uzvr8f4iu",
+        "usage": {
+          "prompt_tokens": 3031,
+          "completion_tokens": 8192,
+          "total_tokens": 11223,
+          "cost": 0.0292454,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0292454,
+            "upstream_inference_prompt_cost": 0.003031,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8671,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 387,
+      "trace_id": "tablebench_smolagents_0775",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 4953600,
+      "audit": {
+        "time": "2026-12-11T07:53:28.657158+00:00",
+        "ledger_attempt": 387,
+        "trace_id": "tablebench_smolagents_0775",
+        "prompt_sha256": "d22d2771184845685ececc0b8882bacc820ddee196cc13595fd66f3eaa80cda6",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "6f3712e6dbfe419ae1932ed6c1bd5bdf6e263653e33e47fa279cf5c1a429f360",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975610-F15LHrcIZmfJeKYb89Z5",
+        "usage": {
+          "prompt_tokens": 2112,
+          "completion_tokens": 888,
+          "total_tokens": 3000,
+          "cost": 0.0049536,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0049536,
+            "upstream_inference_prompt_cost": 0.002112,
+            "upstream_inference_completions_cost": 0.0028416
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 868,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 388,
+      "trace_id": "tablebench_smolagents_0835",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 4834600,
+      "audit": {
+        "time": "2026-12-11T07:53:28.686067+00:00",
+        "ledger_attempt": 388,
+        "trace_id": "tablebench_smolagents_0835",
+        "prompt_sha256": "4075291f043daa549eb09e5b13d1e2845a5a8479a48859d05da53491c23c03c4",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "faa9cb8f50a82c313af14e28cc53bb40e74557e4a550e87859bbd068cdbc74d0",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975610-ST8RHbybbTBDssEuCtQ9",
+        "usage": {
+          "prompt_tokens": 2329,
+          "completion_tokens": 783,
+          "total_tokens": 3112,
+          "cost": 0.0048346,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0048346,
+            "upstream_inference_prompt_cost": 0.002329,
+            "upstream_inference_completions_cost": 0.0025056
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 801,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 389,
+      "trace_id": "alfworld_alfagent_0073",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5867200,
+      "audit": {
+        "time": "2026-12-11T07:53:37.195681+00:00",
+        "ledger_attempt": 389,
+        "trace_id": "alfworld_alfagent_0073",
+        "prompt_sha256": "5dee03810553814d78ac466c5eae39128de0dac0546fbed66ab050ac04e8af34",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "e9d6c7eeaefedf2a331f0c3b22612093fe92a9a15100bf1eb33965ccf7edd9d1",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975619-3AGFO9m8CoJrmcxigsph",
+        "usage": {
+          "prompt_tokens": 3304,
+          "completion_tokens": 801,
+          "total_tokens": 4105,
+          "cost": 0.0058672,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0058672,
+            "upstream_inference_prompt_cost": 0.003304,
+            "upstream_inference_completions_cost": 0.0025632
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 731,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 390,
+      "trace_id": "dacode_smolagents_0302",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 27403600,
+      "audit": {
+        "time": "2026-12-11T07:53:37.201446+00:00",
+        "ledger_attempt": 390,
+        "trace_id": "dacode_smolagents_0302",
+        "prompt_sha256": "b1048b52226c3865badc1bfd11936cbd6be2250b4253e8b37e522a742d51abd2",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "c6ebd012e7526bb87e059000b4473680bdda48b0870549d5fea26ff07b3ad64c",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975619-birndxgaFB4QPwymqiaj",
+        "usage": {
+          "prompt_tokens": 4210,
+          "completion_tokens": 7248,
+          "total_tokens": 11458,
+          "cost": 0.0274036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0274036,
+            "upstream_inference_prompt_cost": 0.00421,
+            "upstream_inference_completions_cost": 0.0231936
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7782,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 391,
+      "trace_id": "databench_smolagents_0099",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 28863400,
+      "audit": {
+        "time": "2026-12-11T07:54:35.761738+00:00",
+        "ledger_attempt": 391,
+        "trace_id": "databench_smolagents_0099",
+        "prompt_sha256": "c63b28ccf565ffb1f5587f748fafa9a3162ec9dd13892837db213d10c7e71aa6",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "8a0aa492b2bbd10a469f150188a2263f51d4abbb2e1d5666acccaafa619def00",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975676-HwQB4d6YtFURojguIkwq",
+        "usage": {
+          "prompt_tokens": 2649,
+          "completion_tokens": 8192,
+          "total_tokens": 10841,
+          "cost": 0.0288634,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0288634,
+            "upstream_inference_prompt_cost": 0.002649,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 10170,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 392,
+      "trace_id": "dsqa_smolagents_0267",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 10634800,
+      "audit": {
+        "time": "2026-12-11T07:54:35.767396+00:00",
+        "ledger_attempt": 392,
+        "trace_id": "dsqa_smolagents_0267",
+        "prompt_sha256": "9fe3e73b7831f956cfb129c4f4b9ade0ccdee553cb0d967cc04296aa80c3cda2",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "3f7519ad20be6ebf99f8e34b960a9ed8d9a7869251dd77873ba97a69357914f5",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975676-UbntABVIzWnalmQIFlOj",
+        "usage": {
+          "prompt_tokens": 7470,
+          "completion_tokens": 989,
+          "total_tokens": 8459,
+          "cost": 0.0106348,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0106348,
+            "upstream_inference_prompt_cost": 0.00747,
+            "upstream_inference_completions_cost": 0.0031648
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 992,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 393,
+      "trace_id": "dsqa_smolagents_0775",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 10537400,
+      "audit": {
+        "time": "2026-12-11T07:55:45.446938+00:00",
+        "ledger_attempt": 393,
+        "trace_id": "dsqa_smolagents_0775",
+        "prompt_sha256": "4f17f1baeda63ce766e36a788832c2432500e87d2d5ac9787e4e2531341bcf77",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "ffa4ed683f6178e94f986801f3e7b15c73eb1f8fea22b7fc00f665b47aa0c1c0",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975746-Zo2NgZafPacSXiH3gzJ0",
+        "usage": {
+          "prompt_tokens": 6275,
+          "completion_tokens": 1332,
+          "total_tokens": 7607,
+          "cost": 0.0105374,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0105374,
+            "upstream_inference_prompt_cost": 0.006275,
+            "upstream_inference_completions_cost": 0.0042624
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1323,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 394,
+      "trace_id": "dsqa_smolagents_0808",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 36172400,
+      "audit": {
+        "time": "2026-12-11T07:55:45.452237+00:00",
+        "ledger_attempt": 394,
+        "trace_id": "dsqa_smolagents_0808",
+        "prompt_sha256": "a365941e53f83dac0b93a9372fd7e3955808784a7ee6436df88543ca460e3992",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "5153bd80934f216a83af56f2e9fe8a495a087e8f374e402f6535f25fe0551b2c",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975746-RmJsALfTsWWyAg39N2Xc",
+        "usage": {
+          "prompt_tokens": 9958,
+          "completion_tokens": 8192,
+          "total_tokens": 18150,
+          "cost": 0.0361724,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0361724,
+            "upstream_inference_prompt_cost": 0.009958,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8366,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 395,
+      "trace_id": "gaia_magentic-one_0222",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 9043400,
+      "audit": {
+        "time": "2026-12-11T07:56:59.645598+00:00",
+        "ledger_attempt": 395,
+        "trace_id": "gaia_magentic-one_0222",
+        "prompt_sha256": "21c029713a93c6133b70101937df13d7a07bd191addd8587805260b392132ba2",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "a632ee960cb8917a42a8d11dec08a217135ca89104661a5dbcc0547e071278de",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975820-yunZC7oqcMdB4jgJRu06",
+        "usage": {
+          "prompt_tokens": 3261,
+          "completion_tokens": 1807,
+          "total_tokens": 5068,
+          "cost": 0.0090434,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0090434,
+            "upstream_inference_prompt_cost": 0.003261,
+            "upstream_inference_completions_cost": 0.0057824
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1863,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 396,
+      "trace_id": "dabench_smolagents_0262",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 8489600,
+      "audit": {
+        "time": "2026-12-11T07:56:59.650990+00:00",
+        "ledger_attempt": 396,
+        "trace_id": "dabench_smolagents_0262",
+        "prompt_sha256": "397ce834f54c39064099228a6f84e7638b971d0230709fca0bdf97313b35499f",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "5aecddee324f64e1323713544ae2733c7f27f794fda4d1f52fe713f7aec573c6",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975821-kiaMhxzEqF0CGXqZA2xG",
+        "usage": {
+          "prompt_tokens": 6064,
+          "completion_tokens": 758,
+          "total_tokens": 6822,
+          "cost": 0.0084896,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0084896,
+            "upstream_inference_prompt_cost": 0.006064,
+            "upstream_inference_completions_cost": 0.0024256
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 770,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 397,
+      "trace_id": "dsqa_smolagents_0814",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6878800,
+      "audit": {
+        "time": "2026-12-11T07:57:13.973629+00:00",
+        "ledger_attempt": 397,
+        "trace_id": "dsqa_smolagents_0814",
+        "prompt_sha256": "8be48f5ef86a326326bc7fd232c8f67700a338df607c8b0279c984b8bbd508ca",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "47d8d2e998eae57bdce05f5fd88975b74588824e45196a4921d4ceba8f4b200b",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975836-CjA1Go8LfZ4nWL9Dqa8c",
+        "usage": {
+          "prompt_tokens": 3074,
+          "completion_tokens": 1189,
+          "total_tokens": 4263,
+          "cost": 0.0068788,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0068788,
+            "upstream_inference_prompt_cost": 0.003074,
+            "upstream_inference_completions_cost": 0.0038048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1254,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 398,
+      "trace_id": "tablebench_smolagents_0722",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3978200,
+      "audit": {
+        "time": "2026-12-11T07:57:13.978826+00:00",
+        "ledger_attempt": 398,
+        "trace_id": "tablebench_smolagents_0722",
+        "prompt_sha256": "4de9b4aab62c17f27571aba917fa436da5d7ddc4143a50e9fbacda54b20bf4bf",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "761e33df46c79c94b983109cc5d965167b0283f6ced8e45782f13c8ac9924d71",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975836-3XcIbxPvvU9szVClBmt3",
+        "usage": {
+          "prompt_tokens": 2039,
+          "completion_tokens": 606,
+          "total_tokens": 2645,
+          "cost": 0.0039782,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0039782,
+            "upstream_inference_prompt_cost": 0.002039,
+            "upstream_inference_completions_cost": 0.0019392
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 593,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 399,
+      "trace_id": "alfworld_alfagent_0293",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29910400,
+      "audit": {
+        "time": "2026-12-11T07:57:13.983659+00:00",
+        "ledger_attempt": 399,
+        "trace_id": "alfworld_alfagent_0293",
+        "prompt_sha256": "ead9174f0bbedb8e59db6e339758ba0fa4a1232ee33849a019fab380f368103d",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "1059d5cf578c773aaea560182bce4c66c2410da573f6bc08cdf96af38c115418",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975837-nh0IrL2wzGQsIvNd07jq",
+        "usage": {
+          "prompt_tokens": 3696,
+          "completion_tokens": 8192,
+          "total_tokens": 11888,
+          "cost": 0.0299104,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0299104,
+            "upstream_inference_prompt_cost": 0.003696,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9002,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 400,
+      "trace_id": "bigcodebench_macnet_0027",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 30711400,
+      "audit": {
+        "time": "2026-12-11T07:57:13.990235+00:00",
+        "ledger_attempt": 400,
+        "trace_id": "bigcodebench_macnet_0027",
+        "prompt_sha256": "cc16beb4e531c2829781ebf06d608777a3f41c6423e2af334c02810d0005fa8f",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "7648282edcb12cb2e2c74a567eee1b03e489992e5ff18f654c7dd31161fc25b0",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975836-ZPfA4c5aJqSc24Adfcku",
+        "usage": {
+          "prompt_tokens": 4497,
+          "completion_tokens": 8192,
+          "total_tokens": 12689,
+          "cost": 0.0307114,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0307114,
+            "upstream_inference_prompt_cost": 0.004497,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8810,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 401,
+      "trace_id": "dsqa_smolagents_0252",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 32337400,
+      "audit": {
+        "time": "2026-12-11T07:58:27.388358+00:00",
+        "ledger_attempt": 401,
+        "trace_id": "dsqa_smolagents_0252",
+        "prompt_sha256": "52617ef21d99b7fee0773edc51e8d499863e5a9109d80dc7d6cf9b33b745868d",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "1c7cc9c976ddaf2c265f4a87171b88c56557dd701ba9379dc4c6b51da283aadc",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975910-FRFvUAmESXdxT5LUXeC9",
+        "usage": {
+          "prompt_tokens": 6123,
+          "completion_tokens": 8192,
+          "total_tokens": 14315,
+          "cost": 0.0323374,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0323374,
+            "upstream_inference_prompt_cost": 0.006123,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9093,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 402,
+      "trace_id": "databench_smolagents_0204",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3784800,
+      "audit": {
+        "time": "2026-12-11T07:58:27.393740+00:00",
+        "ledger_attempt": 402,
+        "trace_id": "databench_smolagents_0204",
+        "prompt_sha256": "036d400cde7ec6143ae760b26c08e199ff7b8186a73ef19f858c26a8308bfb52",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "142b26844f5094cc1a5ef3872eb226c697fe1d9e775bba0dbb92feadab3f5850",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975910-dd34rMLsocosngkOXcaK",
+        "usage": {
+          "prompt_tokens": 2028,
+          "completion_tokens": 549,
+          "total_tokens": 2577,
+          "cost": 0.0037848,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0037848,
+            "upstream_inference_prompt_cost": 0.002028,
+            "upstream_inference_completions_cost": 0.0017568
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 481,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 403,
+      "trace_id": "tablebench_smolagents_0902",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3581400,
+      "audit": {
+        "time": "2026-12-11T07:58:27.398401+00:00",
+        "ledger_attempt": 403,
+        "trace_id": "tablebench_smolagents_0902",
+        "prompt_sha256": "f1fa78b6160b31659178e11bf0687473043c5fc920cc0a4c1461d1361be07bc2",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "03f744095667d02fe26c65d44e8d5d18aa0e63aef7f4ab3b7c5cdc291ed95a95",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975910-WKXO0ripY8zUeNn9MvUS",
+        "usage": {
+          "prompt_tokens": 2215,
+          "completion_tokens": 427,
+          "total_tokens": 2642,
+          "cost": 0.0035814,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0035814,
+            "upstream_inference_prompt_cost": 0.002215,
+            "upstream_inference_completions_cost": 0.0013664
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 396,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 404,
+      "trace_id": "databench_smolagents_0086",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3339400,
+      "audit": {
+        "time": "2026-12-11T07:58:27.403461+00:00",
+        "ledger_attempt": 404,
+        "trace_id": "databench_smolagents_0086",
+        "prompt_sha256": "037574c81ad710265d0bd57041174c5106a2a348cf28ad75d492ff33bb4a623a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "14b4fbbd1876a87fe7944240c1254a0695ea138c60a077f19085332d78b30cd9",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975910-NrTPyzt6aA3JhcLbCYbw",
+        "usage": {
+          "prompt_tokens": 2085,
+          "completion_tokens": 392,
+          "total_tokens": 2477,
+          "cost": 0.0033394,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0033394,
+            "upstream_inference_prompt_cost": 0.002085,
+            "upstream_inference_completions_cost": 0.0012544
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 360,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 405,
+      "trace_id": "dsqa_smolagents_0415",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6644800,
+      "audit": {
+        "time": "2026-12-11T07:59:24.404126+00:00",
+        "ledger_attempt": 405,
+        "trace_id": "dsqa_smolagents_0415",
+        "prompt_sha256": "7ed5704635d085be040f27cd85887e74a33ea64b011a6f58359d3689984d86f7",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "1b371283f35177c86ad50c5983f0be72cd4911b3574f817de229121c3ae35e64",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975966-QCQI9eN8kiUtVKSdBJF1",
+        "usage": {
+          "prompt_tokens": 2824,
+          "completion_tokens": 1194,
+          "total_tokens": 4018,
+          "cost": 0.0066448,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0066448,
+            "upstream_inference_prompt_cost": 0.002824,
+            "upstream_inference_completions_cost": 0.0038208
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1295,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 406,
+      "trace_id": "gaia_magentic-one_0170",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 31460400,
+      "audit": {
+        "time": "2026-12-11T07:59:24.423589+00:00",
+        "ledger_attempt": 406,
+        "trace_id": "gaia_magentic-one_0170",
+        "prompt_sha256": "2db618facba70b1771aad50bb19df626491e6775262ef161aea96d756b56299a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "516593cccdf4645abdbfec47711fe881c9d95a5fd4a1dfadf95c971d03a0b4b2",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975966-bFT7jNk6jVLvKwfs6ogS",
+        "usage": {
+          "prompt_tokens": 5246,
+          "completion_tokens": 8192,
+          "total_tokens": 13438,
+          "cost": 0.0314604,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0314604,
+            "upstream_inference_prompt_cost": 0.005246,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6169,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 407,
+      "trace_id": "humaneval_macnet_0003",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 7178400,
+      "audit": {
+        "time": "2026-12-11T07:59:24.447986+00:00",
+        "ledger_attempt": 407,
+        "trace_id": "humaneval_macnet_0003",
+        "prompt_sha256": "4d36d3210da89e0199abe49ca991141a5f595fa2547bd385b6c68e2340744f03",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "e820ff2e23c8d2bbad7f3cc0e69cd9d427315669f2c0d1527b18490c52d55a25",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975966-Bn7F1g8w3vEfdpKkIhRX",
+        "usage": {
+          "prompt_tokens": 3204,
+          "completion_tokens": 1242,
+          "total_tokens": 4446,
+          "cost": 0.0071784,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0071784,
+            "upstream_inference_prompt_cost": 0.003204,
+            "upstream_inference_completions_cost": 0.0039744
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1117,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 408,
+      "trace_id": "tablebench_smolagents_0598",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 8426600,
+      "audit": {
+        "time": "2026-12-11T07:59:24.471696+00:00",
+        "ledger_attempt": 408,
+        "trace_id": "tablebench_smolagents_0598",
+        "prompt_sha256": "b787747db4e242d8664dec0e6ec8ee50e1f41ca6644aaed1197c6c2fd4e6adf5",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "2a0848305fd57103cf578f95bf27e60714d5e78d4d4a0e84b5679cf74495a30a",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796975966-YLidn01r40rvOOOcddtu",
+        "usage": {
+          "prompt_tokens": 2865,
+          "completion_tokens": 1738,
+          "total_tokens": 4603,
+          "cost": 0.0084266,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0084266,
+            "upstream_inference_prompt_cost": 0.002865,
+            "upstream_inference_completions_cost": 0.0055616
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1875,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 409,
+      "trace_id": "dacode_smolagents_0230",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29464400,
+      "audit": {
+        "time": "2026-12-11T08:00:41.919408+00:00",
+        "ledger_attempt": 409,
+        "trace_id": "dacode_smolagents_0230",
+        "prompt_sha256": "ad8e7c4c0577a1211008b637dfb39b6a1083f03972d12678d47ebb696a67410f",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "f3be499831dc75f3a45fe5e8ca8ff104b663b1961d558866be498ada66fea64d",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976044-nPuEnlLkRY3Gu2194DI8",
+        "usage": {
+          "prompt_tokens": 3250,
+          "completion_tokens": 8192,
+          "total_tokens": 11442,
+          "cost": 0.0294644,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0294644,
+            "upstream_inference_prompt_cost": 0.00325,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9108,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 410,
+      "trace_id": "dsqa_smolagents_0447",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 9817800,
+      "audit": {
+        "time": "2026-12-11T08:00:41.924929+00:00",
+        "ledger_attempt": 410,
+        "trace_id": "dsqa_smolagents_0447",
+        "prompt_sha256": "12c42c7aaa142bc29754efdf99e007340eee5069f5995a23681a24c4a41b79f7",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "62f74d8ce4c0154d74d2f3d038b5d742908a42c78dbe86b44b52c565242100c5",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976044-cXSkKaiOECNQwF5x9rpr",
+        "usage": {
+          "prompt_tokens": 5421,
+          "completion_tokens": 1374,
+          "total_tokens": 6795,
+          "cost": 0.0098178,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0098178,
+            "upstream_inference_prompt_cost": 0.005421,
+            "upstream_inference_completions_cost": 0.0043968
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1447,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 411,
+      "trace_id": "mmlu_pro_debate_0008",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 37408400,
+      "audit": {
+        "time": "2026-12-11T08:00:41.930102+00:00",
+        "ledger_attempt": 411,
+        "trace_id": "mmlu_pro_debate_0008",
+        "prompt_sha256": "4897cd4e2727ef7e1d55e399ed3754de9495913aa5cacfdd5f630de2d7ed083f",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "9d6222fd9f945afb074c8c375d3f0154a59823737c36529b71924cbd714a6910",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976044-g6j18fJiR8gfEnX5uaPE",
+        "usage": {
+          "prompt_tokens": 11194,
+          "completion_tokens": 8192,
+          "total_tokens": 19386,
+          "cost": 0.0374084,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0374084,
+            "upstream_inference_prompt_cost": 0.011194,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6282,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 412,
+      "trace_id": "dacode_smolagents_0109",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 11451000,
+      "audit": {
+        "time": "2026-12-11T08:00:41.934747+00:00",
+        "ledger_attempt": 412,
+        "trace_id": "dacode_smolagents_0109",
+        "prompt_sha256": "c6e04e826c4ac0670f2798a879ed78f7acd9e174dabe2dac17e127bfe9e8822a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "707307850b8ccbf6e76061ff8f435e7f1d67b6a1c1923227af6a45b26f4f6d03",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976044-IjPU97LjHS3NeYMOhMjH",
+        "usage": {
+          "prompt_tokens": 4763,
+          "completion_tokens": 2090,
+          "total_tokens": 6853,
+          "cost": 0.011451,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.011451,
+            "upstream_inference_prompt_cost": 0.004763,
+            "upstream_inference_completions_cost": 0.006688
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2299,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 413,
+      "trace_id": "dsqa_smolagents_0007",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 22856200,
+      "audit": {
+        "time": "2026-12-11T08:01:46.338468+00:00",
+        "ledger_attempt": 413,
+        "trace_id": "dsqa_smolagents_0007",
+        "prompt_sha256": "6c99c7567d2e337446e5ed9d875562c65805d8635180035213c89104a1fd4d79",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "31e61b16c7c321f95b5f4cceacf64864dfb162c6f6f91f8cc6b7e1dc8071c958",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976107-JjQrLVHUEl9ecA34hpXG",
+        "usage": {
+          "prompt_tokens": 6357,
+          "completion_tokens": 5156,
+          "total_tokens": 11513,
+          "cost": 0.0228562,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0228562,
+            "upstream_inference_prompt_cost": 0.006357,
+            "upstream_inference_completions_cost": 0.0164992
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5737,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 414,
+      "trace_id": "bigcodebench_macnet_0085",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29493400,
+      "audit": {
+        "time": "2026-12-11T08:01:46.344247+00:00",
+        "ledger_attempt": 414,
+        "trace_id": "bigcodebench_macnet_0085",
+        "prompt_sha256": "850a31746ee2f2271d939db8edd60929b99b11b97a666e4e3d3aa58acafc1929",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "be69a7ac108788f6e6ee3e93d271d98c37efa083b09c1f9942d7e8b229c8d5c4",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976107-ljzZNZI2ilJGdFMyEqGT",
+        "usage": {
+          "prompt_tokens": 4287,
+          "completion_tokens": 7877,
+          "total_tokens": 12164,
+          "cost": 0.0294934,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0294934,
+            "upstream_inference_prompt_cost": 0.004287,
+            "upstream_inference_completions_cost": 0.0252064
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7528,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 415,
+      "trace_id": "databench_smolagents_0333",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 4948800,
+      "audit": {
+        "time": "2026-12-11T08:01:46.349887+00:00",
+        "ledger_attempt": 415,
+        "trace_id": "databench_smolagents_0333",
+        "prompt_sha256": "cb123fc783934685b50041dfbba2373202a53b4080eeacb0dfc11f5d35d8073e",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "756104d20e0350ba2cdea4342aa563319a97b69518faa3697ea68fe939fb94a0",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976108-CpNdkSI48R9SsjnNnr82",
+        "usage": {
+          "prompt_tokens": 2040,
+          "completion_tokens": 909,
+          "total_tokens": 2949,
+          "cost": 0.0049488,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0049488,
+            "upstream_inference_prompt_cost": 0.00204,
+            "upstream_inference_completions_cost": 0.0029088
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 963,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 416,
+      "trace_id": "scibench_debate_0005",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 31276400,
+      "audit": {
+        "time": "2026-12-11T08:01:46.354380+00:00",
+        "ledger_attempt": 416,
+        "trace_id": "scibench_debate_0005",
+        "prompt_sha256": "50e2ec932e99c681b6c141651fedbce312640248c8c99d00f69ffa4bfa17ef4f",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "d9310014d0a58677048d732943b4d9c58f79a1bf49554f6ac4ed8ee1fadd1b35",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976107-AWbpA2ZGdWsgM9w5ndmp",
+        "usage": {
+          "prompt_tokens": 5062,
+          "completion_tokens": 8192,
+          "total_tokens": 13254,
+          "cost": 0.0312764,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0312764,
+            "upstream_inference_prompt_cost": 0.005062,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9140,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 417,
+      "trace_id": "dabench_smolagents_0075",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5479400,
+      "audit": {
+        "time": "2026-12-11T08:01:46.360832+00:00",
+        "ledger_attempt": 417,
+        "trace_id": "dabench_smolagents_0075",
+        "prompt_sha256": "ab8c24d82d3d4f1f28ebf55edd718b248ffee0f8f1e4b120afca114c6d290067",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 5,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "72c7612873d5379858192aed4f5f4b6ce92c9eb9e6ed5f51e66bdcae9d6d0040",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976108-Zw64kbSwamg8HWkSqM0C",
+        "usage": {
+          "prompt_tokens": 3137,
+          "completion_tokens": 732,
+          "total_tokens": 3869,
+          "cost": 0.0054794,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0054794,
+            "upstream_inference_prompt_cost": 0.003137,
+            "upstream_inference_completions_cost": 0.0023424
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 718,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 418,
+      "trace_id": "dsqa_smolagents_0523",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5756600,
+      "audit": {
+        "time": "2026-12-11T08:01:46.366502+00:00",
+        "ledger_attempt": 418,
+        "trace_id": "dsqa_smolagents_0523",
+        "prompt_sha256": "6b23639667f1bb7fc280c43732e236d266ec671d63619f6242c4793bd73e10f6",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 6,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "136748b8bfd61c42a529052aa730b4ee9e465665a4478ffeb0ebe8e2843c2fb7",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976108-3M5SDDmdaCQRr2hXWTiO",
+        "usage": {
+          "prompt_tokens": 2867,
+          "completion_tokens": 903,
+          "total_tokens": 3770,
+          "cost": 0.0057566,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0057566,
+            "upstream_inference_prompt_cost": 0.002867,
+            "upstream_inference_completions_cost": 0.0028896
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 888,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 419,
+      "trace_id": "kramabench_smolagents_0053",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 14144000,
+      "audit": {
+        "time": "2026-12-11T08:01:46.372071+00:00",
+        "ledger_attempt": 419,
+        "trace_id": "kramabench_smolagents_0053",
+        "prompt_sha256": "ab70616e563c0264d7637315fee9ec4be2bc25b6ac6d99061801f0fe66ad34a6",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 7,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "003f665c8fe98160e7ce016f88c070703ab08e4c69858dc6e40cdaa7ba0ff3ab",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976107-g0hANes8aHZDMjOp135B",
+        "usage": {
+          "prompt_tokens": 5808,
+          "completion_tokens": 2605,
+          "total_tokens": 8413,
+          "cost": 0.014144,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.014144,
+            "upstream_inference_prompt_cost": 0.005808,
+            "upstream_inference_completions_cost": 0.008336
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2743,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 420,
+      "trace_id": "dsqa_smolagents_0566",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 20048800,
+      "audit": {
+        "time": "2026-12-11T08:01:46.376874+00:00",
+        "ledger_attempt": 420,
+        "trace_id": "dsqa_smolagents_0566",
+        "prompt_sha256": "8f269289701cffd57547f7794da7863a8f7d40a9998aece8172945a779736d68",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 8,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "7912cb80393b271a9fc5564c7e3f5a1432ed3d0452f3adc552078dbb3c50012b",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976108-GnygRyBluQtpzj185TXr",
+        "usage": {
+          "prompt_tokens": 12756,
+          "completion_tokens": 2279,
+          "total_tokens": 15035,
+          "cost": 0.0200488,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0200488,
+            "upstream_inference_prompt_cost": 0.012756,
+            "upstream_inference_completions_cost": 0.0072928
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2528,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 421,
+      "trace_id": "dsqa_smolagents_0735",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 33913400,
+      "audit": {
+        "time": "2026-12-11T08:03:01.829009+00:00",
+        "ledger_attempt": 421,
+        "trace_id": "dsqa_smolagents_0735",
+        "prompt_sha256": "05c8069cd45493369582ae9927597d04776faf812f635a51041fc988b332900a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "3e3a99eb9adf212c7da41ed71ecb8c8038ae5bb6329885e181e2ba47f5064ef0",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976183-9m3qTW97xowACBiWDOQF",
+        "usage": {
+          "prompt_tokens": 7699,
+          "completion_tokens": 8192,
+          "total_tokens": 15891,
+          "cost": 0.0339134,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0339134,
+            "upstream_inference_prompt_cost": 0.007699,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 9521,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 422,
+      "trace_id": "dsqa_smolagents_0495",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5047400,
+      "audit": {
+        "time": "2026-12-11T08:03:01.834882+00:00",
+        "ledger_attempt": 422,
+        "trace_id": "dsqa_smolagents_0495",
+        "prompt_sha256": "fb5e85b8fd028fe689719833ecc24a7d194e69c9db3c395c52c1370804015da8",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "7f0f30d4065f09518662a513207bc141e3b3cf323e0bdb0d51262b29580421d3",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976184-g5OLGTtwNedBODLefGHu",
+        "usage": {
+          "prompt_tokens": 3249,
+          "completion_tokens": 562,
+          "total_tokens": 3811,
+          "cost": 0.0050474,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0050474,
+            "upstream_inference_prompt_cost": 0.003249,
+            "upstream_inference_completions_cost": 0.0017984
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 514,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 423,
+      "trace_id": "dacode_smolagents_0058",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 30703600,
+      "audit": {
+        "time": "2026-12-11T08:03:01.839775+00:00",
+        "ledger_attempt": 423,
+        "trace_id": "dacode_smolagents_0058",
+        "prompt_sha256": "abcc3c01858ca81b21da1838ed44b69be3d3b3e0a413685a0990d1bdbff2c45b",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "85029782ed34dc09c18196f528333459d653e9e9fd66318103b6332c8ca1d71d",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976184-pMc3iD87XjjUNgRphocH",
+        "usage": {
+          "prompt_tokens": 9606,
+          "completion_tokens": 6593,
+          "total_tokens": 16199,
+          "cost": 0.0307036,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0307036,
+            "upstream_inference_prompt_cost": 0.009606,
+            "upstream_inference_completions_cost": 0.0210976
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7313,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 424,
+      "trace_id": "dabench_smolagents_0309",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29196400,
+      "audit": {
+        "time": "2026-12-11T08:03:01.844909+00:00",
+        "ledger_attempt": 424,
+        "trace_id": "dabench_smolagents_0309",
+        "prompt_sha256": "03ded6f4aadabe74098cf204aad905e19e4ba0e037f113da03c2fbf520429a68",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "0fc0e804b2bdacb0d41db614d0e183c2ef1e5d95196cdef097cf4b1cf8bcd10e",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976184-WzHL5cUZ9KfPkALxd7Qh",
+        "usage": {
+          "prompt_tokens": 2982,
+          "completion_tokens": 8192,
+          "total_tokens": 11174,
+          "cost": 0.0291964,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0291964,
+            "upstream_inference_prompt_cost": 0.002982,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8984,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 425,
+      "trace_id": "scibench_mathchat_0061",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 8058200,
+      "audit": {
+        "time": "2026-12-11T08:03:01.850390+00:00",
+        "ledger_attempt": 425,
+        "trace_id": "scibench_mathchat_0061",
+        "prompt_sha256": "6bb65b158ca7136b39622f4fa6afc78abb2b7c37da8dc21f6533bc8a9c7525c0",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 5,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "501536cdb9be69327005170cb10acb8945141068f7b4581dda324f79ae7a7a6a",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976184-Rf3YPHbyRo9cufXGrMuo",
+        "usage": {
+          "prompt_tokens": 3367,
+          "completion_tokens": 1466,
+          "total_tokens": 4833,
+          "cost": 0.0080582,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0080582,
+            "upstream_inference_prompt_cost": 0.003367,
+            "upstream_inference_completions_cost": 0.0046912
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1409,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 426,
+      "trace_id": "mmlu_pro_debate_0033",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 33437400,
+      "audit": {
+        "time": "2026-12-11T08:03:01.854941+00:00",
+        "ledger_attempt": 426,
+        "trace_id": "mmlu_pro_debate_0033",
+        "prompt_sha256": "4f969ed2ceff72745b23b8368a32bdae5d8622cd14afe9db890dc00a5eaf1e1a",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 6,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "32ae2f90dc44b255c4b532cef7e55e7b977b44f4dcacea6281a42a5bd434fa09",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976184-LCV0p9Txe2upe3q6H0t2",
+        "usage": {
+          "prompt_tokens": 7223,
+          "completion_tokens": 8192,
+          "total_tokens": 15415,
+          "cost": 0.0334374,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0334374,
+            "upstream_inference_prompt_cost": 0.007223,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7157,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 427,
+      "trace_id": "math_mathchat_0279",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 7802800,
+      "audit": {
+        "time": "2026-12-11T08:03:01.860666+00:00",
+        "ledger_attempt": 427,
+        "trace_id": "math_mathchat_0279",
+        "prompt_sha256": "2463b97127b31ba8572e736aae2cf768ffdfe6301daaba14306dd00d67487cdd",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 7,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "8722a19cd9606d2f050643c7ad4a6998fa36a57d1791f456afa7008edd749893",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976183-0SYsz15gPVQDIScIxVXW",
+        "usage": {
+          "prompt_tokens": 2670,
+          "completion_tokens": 1604,
+          "total_tokens": 4274,
+          "cost": 0.0078028,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0078028,
+            "upstream_inference_prompt_cost": 0.00267,
+            "upstream_inference_completions_cost": 0.0051328
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1349,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 428,
+      "trace_id": "livecodebench_pro_macnet_0066",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 31344400,
+      "audit": {
+        "time": "2026-12-11T08:03:01.865551+00:00",
+        "ledger_attempt": 428,
+        "trace_id": "livecodebench_pro_macnet_0066",
+        "prompt_sha256": "ec8473b1e51fb11b56e20f6eaef45b0f60015f916409a5e192ed3cb27c3c9777",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 8,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "0209762bc8e35fe5aa1bcfb5099a9c41de712e8f0cf173170c437a243f35276a",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976184-ZK61hAYccbI84Zhjb3ap",
+        "usage": {
+          "prompt_tokens": 5130,
+          "completion_tokens": 8192,
+          "total_tokens": 13322,
+          "cost": 0.0313444,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0313444,
+            "upstream_inference_prompt_cost": 0.00513,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7705,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 429,
+      "trace_id": "dsqa_smolagents_0805",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 7394600,
+      "audit": {
+        "time": "2026-12-11T08:04:17.512458+00:00",
+        "ledger_attempt": 429,
+        "trace_id": "dsqa_smolagents_0805",
+        "prompt_sha256": "0b0af15f06f6d0bd29606966de0b0d95c2ad63b061fd93004df39d10b04a4d31",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "10ad22aed64ea8146083364868c649f996c8211afe0828753c2a88aaf149d4fd",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-3yBiPKtXWj901bik0uxA",
+        "usage": {
+          "prompt_tokens": 4729,
+          "completion_tokens": 833,
+          "total_tokens": 5562,
+          "cost": 0.0073946,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0073946,
+            "upstream_inference_prompt_cost": 0.004729,
+            "upstream_inference_completions_cost": 0.0026656
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 781,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 430,
+      "trace_id": "dacode_smolagents_0186",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6930600,
+      "audit": {
+        "time": "2026-12-11T08:04:17.517477+00:00",
+        "ledger_attempt": 430,
+        "trace_id": "dacode_smolagents_0186",
+        "prompt_sha256": "d6bbde0c3b0a54c015b3c8939fd9cf4b93442ce5f28244b24948b95a5e7b1a3f",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "51c11814844f9d3607a48f1cb566a312f4ac87893c9b10fe1184b5143a726e0f",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-NAsO9HpFWK3VmO0TIQOj",
+        "usage": {
+          "prompt_tokens": 3209,
+          "completion_tokens": 1163,
+          "total_tokens": 4372,
+          "cost": 0.0069306,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0069306,
+            "upstream_inference_prompt_cost": 0.003209,
+            "upstream_inference_completions_cost": 0.0037216
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1060,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 431,
+      "trace_id": "mmlu_pro_debate_0016",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 11090800,
+      "audit": {
+        "time": "2026-12-11T08:04:17.522318+00:00",
+        "ledger_attempt": 431,
+        "trace_id": "mmlu_pro_debate_0016",
+        "prompt_sha256": "c2f51fecbd93406797d5ec5c99e33b11e8f264496073b420cc8473af560b3c87",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "c19f6f5d2b8dc49a028c7e688952c0749707663374b247fffc2373522aeea2a6",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-ZobC5UYHswsOUXyfZGL7",
+        "usage": {
+          "prompt_tokens": 4598,
+          "completion_tokens": 2029,
+          "total_tokens": 6627,
+          "cost": 0.0110908,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0110908,
+            "upstream_inference_prompt_cost": 0.004598,
+            "upstream_inference_completions_cost": 0.0064928
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1923,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 432,
+      "trace_id": "tablebench_smolagents_0738",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 4503400,
+      "audit": {
+        "time": "2026-12-11T08:04:17.526856+00:00",
+        "ledger_attempt": 432,
+        "trace_id": "tablebench_smolagents_0738",
+        "prompt_sha256": "d2c660e705d927106b87173807fd2cb2d787bdede809dfac11844349ecaa9a47",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "2df4126b2dead3d96b2ab8fa686c59779f498c28517f90ec09eb7ab76b3f2f24",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-PZ5jlRhXRoVtGwCj7ma0",
+        "usage": {
+          "prompt_tokens": 2577,
+          "completion_tokens": 602,
+          "total_tokens": 3179,
+          "cost": 0.0045034,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0045034,
+            "upstream_inference_prompt_cost": 0.002577,
+            "upstream_inference_completions_cost": 0.0019264
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 526,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 433,
+      "trace_id": "tablebench_smolagents_0388",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6643400,
+      "audit": {
+        "time": "2026-12-11T08:04:17.532558+00:00",
+        "ledger_attempt": 433,
+        "trace_id": "tablebench_smolagents_0388",
+        "prompt_sha256": "94fb88489802d75b816deaed91c90fc58149ccd35adbce865feb41fd53e473bb",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 5,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "00280dc7ee2d377d56c487a9bf52924717d058d84112e9509e04bb4358161660",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-2fI5lzMj1nSGbKggGinO",
+        "usage": {
+          "prompt_tokens": 2685,
+          "completion_tokens": 1237,
+          "total_tokens": 3922,
+          "cost": 0.0066434,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0066434,
+            "upstream_inference_prompt_cost": 0.002685,
+            "upstream_inference_completions_cost": 0.0039584
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1067,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 434,
+      "trace_id": "mmlu_pro_mathchat_0113",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5893400,
+      "audit": {
+        "time": "2026-12-11T08:04:17.537548+00:00",
+        "ledger_attempt": 434,
+        "trace_id": "mmlu_pro_mathchat_0113",
+        "prompt_sha256": "da4c1de46e7012b9863c526f9ecef4b8fba6f4432558b66cce6de78081f55c77",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 6,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "0a7cd012c5c5c6960fdb7a7009d70fbdc51a58c1538c4641bf74b55f2955896f",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-xbLhzhgpU5AjTsDTajBA",
+        "usage": {
+          "prompt_tokens": 2831,
+          "completion_tokens": 957,
+          "total_tokens": 3788,
+          "cost": 0.0058934,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0058934,
+            "upstream_inference_prompt_cost": 0.002831,
+            "upstream_inference_completions_cost": 0.0030624
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 914,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 435,
+      "trace_id": "math_debate_0034",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 37293400,
+      "audit": {
+        "time": "2026-12-11T08:04:17.542637+00:00",
+        "ledger_attempt": 435,
+        "trace_id": "math_debate_0034",
+        "prompt_sha256": "ad5842a26a8fd68ef1286e93827ee46d9447e0191d6399914ef0a4ad236a5d19",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 7,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "dd50df1b247154508e13636f68d7bd5459c9ddb493ac0cf65175cdb7399c6878",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-ZRDcRNsuCfgVjKUFXgPP",
+        "usage": {
+          "prompt_tokens": 11079,
+          "completion_tokens": 8192,
+          "total_tokens": 19271,
+          "cost": 0.0372934,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0372934,
+            "upstream_inference_prompt_cost": 0.011079,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 6325,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 436,
+      "trace_id": "gaia_magentic-one_0029",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 10333000,
+      "audit": {
+        "time": "2026-12-11T08:04:17.547402+00:00",
+        "ledger_attempt": 436,
+        "trace_id": "gaia_magentic-one_0029",
+        "prompt_sha256": "f812666f794090288a2076b34274c5921121fbd85fe08ac7db811df91d503963",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 8,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "b66ebaa89e129715d4996236404fa189f52199cb637fb00b9b3bb98673feb308",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976260-cjiaMXArE6sanzby3XcS",
+        "usage": {
+          "prompt_tokens": 4877,
+          "completion_tokens": 1705,
+          "total_tokens": 6582,
+          "cost": 0.010333,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.010333,
+            "upstream_inference_prompt_cost": 0.004877,
+            "upstream_inference_completions_cost": 0.005456
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1691,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 437,
+      "trace_id": "alfworld_alfagent_0310",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6052400,
+      "audit": {
+        "time": "2026-12-11T08:05:19.494033+00:00",
+        "ledger_attempt": 437,
+        "trace_id": "alfworld_alfagent_0310",
+        "prompt_sha256": "b1aa1a56036d8b82bb0e82d5eb889a0b7be464f22914aaf189f52d4de64390c0",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "d5e4d098a722ff1b833601e53920c3ae969d94562396fd3969ff4f7bae756531",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976320-ru5DkgN1NmPDO8QwRr7s",
+        "usage": {
+          "prompt_tokens": 3806,
+          "completion_tokens": 702,
+          "total_tokens": 4508,
+          "cost": 0.0060524,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0060524,
+            "upstream_inference_prompt_cost": 0.003806,
+            "upstream_inference_completions_cost": 0.0022464
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 646,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 438,
+      "trace_id": "dsqa_smolagents_0517",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 8611400,
+      "audit": {
+        "time": "2026-12-11T08:05:19.522791+00:00",
+        "ledger_attempt": 438,
+        "trace_id": "dsqa_smolagents_0517",
+        "prompt_sha256": "3b2fc0de30b1090d39058777d15307c818209c4312d3a8162d4433fb34cccc1d",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "dddfc40dabc637e199d616aa7fa9dd9fd36497f013b6fd19c2d0cd879f7c6ebc",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-L0ewEtPe6O0xihmGCqgj",
+        "usage": {
+          "prompt_tokens": 5405,
+          "completion_tokens": 1002,
+          "total_tokens": 6407,
+          "cost": 0.0086114,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 4288,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0086114,
+            "upstream_inference_prompt_cost": 0.005405,
+            "upstream_inference_completions_cost": 0.0032064
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 986,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 439,
+      "trace_id": "tablebench_smolagents_0285",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5500200,
+      "audit": {
+        "time": "2026-12-11T08:05:19.543429+00:00",
+        "ledger_attempt": 439,
+        "trace_id": "tablebench_smolagents_0285",
+        "prompt_sha256": "82ee0bfe854740bf84ffe428c469d76c71ab4b0bc6e4e9b9b057a84c5cd6f527",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "e5aaebb581deb9bc3144d15180a485a9040e2bbfcc085c0b293c2a080e013779",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-422UPGVXzP9UqVQtxTaR",
+        "usage": {
+          "prompt_tokens": 2697,
+          "completion_tokens": 876,
+          "total_tokens": 3573,
+          "cost": 0.0055002,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0055002,
+            "upstream_inference_prompt_cost": 0.002697,
+            "upstream_inference_completions_cost": 0.0028032
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 853,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 440,
+      "trace_id": "databench_smolagents_0137",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 4796400,
+      "audit": {
+        "time": "2026-12-11T08:05:19.597602+00:00",
+        "ledger_attempt": 440,
+        "trace_id": "databench_smolagents_0137",
+        "prompt_sha256": "414687a3bb2c87ce3235deff19e36d3846f57d6a89c544b84ead362e5dfe7e48",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 4,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "e6f8f5a5d59f598ed278c4e909977d205c375ecf4a2877e7f863994db0fba6d0",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-m6zwun5oxm08DKizhW3m",
+        "usage": {
+          "prompt_tokens": 2214,
+          "completion_tokens": 807,
+          "total_tokens": 3021,
+          "cost": 0.0047964,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0047964,
+            "upstream_inference_prompt_cost": 0.002214,
+            "upstream_inference_completions_cost": 0.0025824
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 762,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 441,
+      "trace_id": "databench_smolagents_0226",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 7066000,
+      "audit": {
+        "time": "2026-12-11T08:05:19.626824+00:00",
+        "ledger_attempt": 441,
+        "trace_id": "databench_smolagents_0226",
+        "prompt_sha256": "3ef2a02440c01c3019b82123088074c32c90f6bda5a7ed11f0a6b8cf05911176",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 5,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "1ae82add2e53080db215c28f4e34b351bca477f92f6cc2500b8ec1236c5f3f09",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-F0env762uM06O9Ooio2V",
+        "usage": {
+          "prompt_tokens": 2362,
+          "completion_tokens": 1470,
+          "total_tokens": 3832,
+          "cost": 0.007066,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.007066,
+            "upstream_inference_prompt_cost": 0.002362,
+            "upstream_inference_completions_cost": 0.004704
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1525,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 442,
+      "trace_id": "simpleqa_verified_magentic-one_0300",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 4409400,
+      "audit": {
+        "time": "2026-12-11T08:05:19.648039+00:00",
+        "ledger_attempt": 442,
+        "trace_id": "simpleqa_verified_magentic-one_0300",
+        "prompt_sha256": "bfc1080b8621d0087f074c5fbcdd753416401e8f3ceb52d519a42534a0dc8b24",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 6,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "edc6ac5eeccb5e9a3dcfb23c6c8b98f49e21d85cf248b02a2f182749e7de3a8b",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-ptv1xSuO5e3CNB74lSjt",
+        "usage": {
+          "prompt_tokens": 2595,
+          "completion_tokens": 567,
+          "total_tokens": 3162,
+          "cost": 0.0044094,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0044094,
+            "upstream_inference_prompt_cost": 0.002595,
+            "upstream_inference_completions_cost": 0.0018144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 531,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 443,
+      "trace_id": "scibench_mathchat_0091",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 29361400,
+      "audit": {
+        "time": "2026-12-11T08:05:19.671418+00:00",
+        "ledger_attempt": 443,
+        "trace_id": "scibench_mathchat_0091",
+        "prompt_sha256": "f19c6a3ec1d0250c28cbc99c8acc66c4b1285aeb1f378677e15df136a1f55acb",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 7,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "2006d3457f2b6005344270967160e339304cce691aa4d3a27ed88376254ec20e",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-Axwhgwja0e25NblQJCC8",
+        "usage": {
+          "prompt_tokens": 3147,
+          "completion_tokens": 8192,
+          "total_tokens": 11339,
+          "cost": 0.0293614,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0293614,
+            "upstream_inference_prompt_cost": 0.003147,
+            "upstream_inference_completions_cost": 0.0262144
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8249,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "length"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 444,
+      "trace_id": "dsqa_smolagents_0788",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6048200,
+      "audit": {
+        "time": "2026-12-11T08:05:19.691994+00:00",
+        "ledger_attempt": 444,
+        "trace_id": "dsqa_smolagents_0788",
+        "prompt_sha256": "ea9aba8cb5537c28a1a7995c03e0f9558436dd77723623005f3a7eb98e96bff6",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 8,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "bfb4da0dc79a9f7276bf31a712e4ad3094dc00a7fce8eb47a7371292ea38e60a",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976321-Mk68sL33yD9rtaFf9F2K",
+        "usage": {
+          "prompt_tokens": 3277,
+          "completion_tokens": 866,
+          "total_tokens": 4143,
+          "cost": 0.0060482,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0060482,
+            "upstream_inference_prompt_cost": 0.003277,
+            "upstream_inference_completions_cost": 0.0027712
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 981,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 445,
+      "trace_id": "tablebench_smolagents_0528",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6246200,
+      "audit": {
+        "time": "2026-12-11T08:06:35.494825+00:00",
+        "ledger_attempt": 445,
+        "trace_id": "tablebench_smolagents_0528",
+        "prompt_sha256": "ce29a5b11ab8417b3a59fbbc89494abcf0346070e7e35ad54b268d5ce5b01d57",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 1,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "7327e0aed9cf8214807dbf6dd9da9c95ce8be38209840fbab828124067e85e2b",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976397-3q8nq62fOtJ3GAavbkdD",
+        "usage": {
+          "prompt_tokens": 3459,
+          "completion_tokens": 871,
+          "total_tokens": 4330,
+          "cost": 0.0062462,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0062462,
+            "upstream_inference_prompt_cost": 0.003459,
+            "upstream_inference_completions_cost": 0.0027872
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 872,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 446,
+      "trace_id": "simpleqa_verified_magentic-one_0399",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5680000,
+      "audit": {
+        "time": "2026-12-11T08:06:35.499512+00:00",
+        "ledger_attempt": 446,
+        "trace_id": "simpleqa_verified_magentic-one_0399",
+        "prompt_sha256": "98bca97be82b86f6acf4c24cfbea99e5b5f5229a4cecd0066321251b2feff25b",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 2,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "0400843995b47ec0e92e00cb5746a29934dc7961a9f43d5be76b0230676c848a",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976397-L6pkNn4dUDQvDEcDhX03",
+        "usage": {
+          "prompt_tokens": 2960,
+          "completion_tokens": 850,
+          "total_tokens": 3810,
+          "cost": 0.00568,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.00568,
+            "upstream_inference_prompt_cost": 0.00296,
+            "upstream_inference_completions_cost": 0.00272
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 793,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 447,
+      "trace_id": "dabench_smolagents_0207",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5111000,
+      "audit": {
+        "time": "2026-12-11T08:06:35.504791+00:00",
+        "ledger_attempt": 447,
+        "trace_id": "dabench_smolagents_0207",
+        "prompt_sha256": "7a9c48292ec8b7923db6bdf213e3f224b64f6ae84805ae306c8111e6be9dac8e",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 3,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "dfbc16e5cf1db1270729d0fb2f235f2770cc79f6228c6bea5d35ec99b5c3f19f",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976397-Ekkjyr6tXxI9mMwZNbAF",
+        "usage": {
+          "prompt_tokens": 2167,
+          "completion_tokens": 920,
+          "total_tokens": 3087,
+          "cost": 0.005111,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.005111,
+            "upstream_inference_prompt_cost": 0.002167,
+            "upstream_inference_completions_cost": 0.002944
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 905,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 448,
+      "trace_id": "dabench_smolagents_0034",
+      "state": "reserved",
+      "bound_nusd": 228966400,
+      "charge_nusd": null,
+      "audit": {
+        "reserved_at": "2026-12-11T08:06:35.505425+00:00"
+      }
+    },
+    {
+      "id": 449,
+      "trace_id": "dabench_smolagents_0188",
+      "state": "reserved",
+      "bound_nusd": 228966400,
+      "charge_nusd": null,
+      "audit": {
+        "reserved_at": "2026-12-11T08:06:35.511161+00:00"
+      }
+    },
+    {
+      "id": 450,
+      "trace_id": "databench_smolagents_0484",
+      "state": "reserved",
+      "bound_nusd": 228966400,
+      "charge_nusd": null,
+      "audit": {
+        "reserved_at": "2026-12-11T08:06:35.516844+00:00"
+      }
+    },
+    {
+      "id": 451,
+      "trace_id": "databench_smolagents_0672",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6020200,
+      "audit": {
+        "time": "2026-12-11T08:06:35.526615+00:00",
+        "ledger_attempt": 451,
+        "trace_id": "databench_smolagents_0672",
+        "prompt_sha256": "b00fcd40e8c495baf5b875689c2e446a35009860036c2c73a88c92e405f81cfe",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 7,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "c87edef0b913c079d988b968286fcf2945bab1edddd14226ecf265e59cc4ef77",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976397-z6TcLZ6OgLMDtrDvaSDB",
+        "usage": {
+          "prompt_tokens": 2049,
+          "completion_tokens": 1241,
+          "total_tokens": 3290,
+          "cost": 0.0060202,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0060202,
+            "upstream_inference_prompt_cost": 0.002049,
+            "upstream_inference_completions_cost": 0.0039712
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1415,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
+    },
+    {
+      "id": 452,
+      "trace_id": "tablebench_smolagents_0711",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3882200,
+      "audit": {
+        "time": "2026-12-11T08:06:35.531420+00:00",
+        "ledger_attempt": 452,
+        "trace_id": "tablebench_smolagents_0711",
+        "prompt_sha256": "7dca817bc398110114f0029b573970f9b8347be1c836b18e3263352500ec1bbb",
+        "sdk_retry_count": "0",
+        "model": "zai-org/GLM-5:amazon-bedrock",
+        "temperature": 0.0,
+        "max_tokens": 8192,
+        "path": "/v1/chat/completions",
+        "inflight_at_admission": 8,
+        "follow_redirects": false,
+        "status": 200,
+        "response_sha256": "885130087ce568b8674732548d9678a75b036fb063581dc837a3ba6a1115b58f",
+        "response_model": "z-ai/glm-5",
+        "response_id": "gen-1796976397-SOdj4bsjy8AFUHJtZh6b",
+        "usage": {
+          "prompt_tokens": 2071,
+          "completion_tokens": 566,
+          "total_tokens": 2637,
+          "cost": 0.0038822,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 1472,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0.0038822,
+            "upstream_inference_prompt_cost": 0.002071,
+            "upstream_inference_completions_cost": 0.0018112
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 546,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "finish_reasons": [
+          "stop"
+        ],
+        "system_fingerprint": null
+      }
     }
   ],
   "record_digests": [
@@ -18993,6 +22542,11 @@
       "trace_id": "alfworld_alfagent_0028",
       "record_sha256": "1949df64a098ddd4e375a18f01ceeaf1c33041a9ed7ba07a681b60404737b3a1",
       "response_sha256": "6e171046b9f288d9ca62c185dfc0e66d20069455ff2aa8c8c3c04ffbc6e94985"
+    },
+    {
+      "trace_id": "alfworld_alfagent_0073",
+      "record_sha256": "39f3789c33cc08467afd34f093097fab23f0ea6bc04e34d9d9f8e8ba0fde1d67",
+      "response_sha256": "e9d6c7eeaefedf2a331f0c3b22612093fe92a9a15100bf1eb33965ccf7edd9d1"
     },
     {
       "trace_id": "alfworld_alfagent_0102",
@@ -19060,9 +22614,19 @@
       "response_sha256": "9aee28ce90ed22b445ae509c6943e0fa88be3fc50eee7ad836e986265ca7cbdc"
     },
     {
+      "trace_id": "alfworld_alfagent_0293",
+      "record_sha256": "3384e83125cef7a8c63ab887bfc3fdcb8c767301c3804330e83e633a5b1baa64",
+      "response_sha256": "1059d5cf578c773aaea560182bce4c66c2410da573f6bc08cdf96af38c115418"
+    },
+    {
       "trace_id": "alfworld_alfagent_0299",
       "record_sha256": "1bbe26cf0ff60462f1feb5f255d5aa032bd710d9c38fb4b4b2ddba4e62ec017e",
       "response_sha256": "5cbfa8efa5c97482d3da736b0f49d7b394374ec0a16481fcab7da97928ef77a2"
+    },
+    {
+      "trace_id": "alfworld_alfagent_0310",
+      "record_sha256": "96395562b9d6b2b441d4d93ceb3490b51a854576e815b677c2dd8589cb9a5a3a",
+      "response_sha256": "d5e4d098a722ff1b833601e53920c3ae969d94562396fd3969ff4f7bae756531"
     },
     {
       "trace_id": "bigcodebench_macnet_0006",
@@ -19090,6 +22654,11 @@
       "response_sha256": "2d994213cbe08e2b92723d100d0d4858997106c6f1db13dd03065384dd61e8ba"
     },
     {
+      "trace_id": "bigcodebench_macnet_0027",
+      "record_sha256": "c9d9a572c5ce5f96d2550b26ed1d6c4a26a24ff40218f8f2f54eaaf1fb3e05e3",
+      "response_sha256": "7648282edcb12cb2e2c74a567eee1b03e489992e5ff18f654c7dd31161fc25b0"
+    },
+    {
       "trace_id": "bigcodebench_macnet_0034",
       "record_sha256": "a754fcf082de56d19cb016dfb665411336e4b344e76368ad854bd76931de2bb3",
       "response_sha256": "0d21e43c02b1651904efb1b8c69c102cec7bdda49f9ab5a65cad027c1f9320d4"
@@ -19113,6 +22682,11 @@
       "trace_id": "bigcodebench_macnet_0073",
       "record_sha256": "781b95bfd548f46b45deb9754eab92ff28db33fb9fe817a2d0b14cc32c81c3f0",
       "response_sha256": "093b2a230f9813f420c4e14bcab57c17402f3038c21993a9356551045c8a390e"
+    },
+    {
+      "trace_id": "bigcodebench_macnet_0085",
+      "record_sha256": "0793b3b909cb90e6e93b81788a895d5cdaf3097e106b85df94ff66d8c7764c78",
+      "response_sha256": "be69a7ac108788f6e6ee3e93d271d98c37efa083b09c1f9942d7e8b229c8d5c4"
     },
     {
       "trace_id": "bigcodebench_macnet_0098",
@@ -19158,6 +22732,11 @@
       "trace_id": "dabench_smolagents_0068",
       "record_sha256": "fadc040c9139577dc3908dea5a83031ee227f7cd97ac0d74e62ddd66bf9c48a8",
       "response_sha256": "e39cf2dcd6ba5ff41cfc3b6e9e21688fe42d07285638908c12ed4efe869a7575"
+    },
+    {
+      "trace_id": "dabench_smolagents_0075",
+      "record_sha256": "af9d266f212c4853328efbab544a2a6305da37e54fb8bcec33322838932c7cd9",
+      "response_sha256": "72c7612873d5379858192aed4f5f4b6ce92c9eb9e6ed5f51e66bdcae9d6d0040"
     },
     {
       "trace_id": "dabench_smolagents_0084",
@@ -19210,6 +22789,11 @@
       "response_sha256": "86fd3879f278c8534f58c5b9fce3c7265c9e9ffcf7060a2933ade85d3add7b38"
     },
     {
+      "trace_id": "dabench_smolagents_0207",
+      "record_sha256": "ef63a62551bfb22853c68f2c72d4b2b061fd3e0f04966581379bd35c82fec484",
+      "response_sha256": "dfbc16e5cf1db1270729d0fb2f235f2770cc79f6228c6bea5d35ec99b5c3f19f"
+    },
+    {
       "trace_id": "dabench_smolagents_0230",
       "record_sha256": "b50c63e095ba0690312baaf144ab59cc12cc38302c717a5e49c3632d87acd259",
       "response_sha256": "94cd3913f8ed1aad98a12ae04c485d1fde660f7bcc275560f09b6042a2ba54df"
@@ -19235,6 +22819,11 @@
       "response_sha256": "0342d80afb95bc64f6642577dd40fa858d99dbe2d8196062c9694d8059530a4f"
     },
     {
+      "trace_id": "dabench_smolagents_0262",
+      "record_sha256": "cfbefdd64283c4c7265f0c5fb22faf7aca5919261a231d75e20f05bc105f8909",
+      "response_sha256": "5aecddee324f64e1323713544ae2733c7f27f794fda4d1f52fe713f7aec573c6"
+    },
+    {
       "trace_id": "dabench_smolagents_0271",
       "record_sha256": "a26a51539c1e364f2e7be01903eae4e35b7b6b01ab48b3a87d1c82694e4ed24b",
       "response_sha256": "acf1d55af238483686536cdb8048aa62a8b19d24ec410d0b0406d78a80226749"
@@ -19248,6 +22837,11 @@
       "trace_id": "dabench_smolagents_0304",
       "record_sha256": "0e62c09c9583665b91007f250a1e4499cd0fc2a040a2d7cf02af518ab8c56e03",
       "response_sha256": "841fc8fb632749847c73beb6ec80f68cac26e452889d4189d5e96c185779b9af"
+    },
+    {
+      "trace_id": "dabench_smolagents_0309",
+      "record_sha256": "4ab1dd6f64cf88794497d55de22f36fe62d5d4d10c13962f051a0dd369c17f96",
+      "response_sha256": "0fc0e804b2bdacb0d41db614d0e183c2ef1e5d95196cdef097cf4b1cf8bcd10e"
     },
     {
       "trace_id": "dabench_smolagents_0315",
@@ -19270,9 +22864,19 @@
       "response_sha256": "e0585e31f02cda138de744ff5d60d3424cec46c5b9a0512a58a3d376a5ba487b"
     },
     {
+      "trace_id": "dacode_smolagents_0058",
+      "record_sha256": "911e36287ae9102a318d9fcd729e495039b99e00042d43300439cf4123650198",
+      "response_sha256": "85029782ed34dc09c18196f528333459d653e9e9fd66318103b6332c8ca1d71d"
+    },
+    {
       "trace_id": "dacode_smolagents_0061",
       "record_sha256": "95fbf41505c7fb5f5cae3e7042023302709e8d0f7de90dd7014a23ff1a98a2b5",
       "response_sha256": "104522a56a0b6a3290909de906d9a3ef22fc3297cb47c7e8427b953e15a979ea"
+    },
+    {
+      "trace_id": "dacode_smolagents_0109",
+      "record_sha256": "c4f042fe34406630efe67b959f6876e09510893167bee586d4e3bc58b9e65508",
+      "response_sha256": "707307850b8ccbf6e76061ff8f435e7f1d67b6a1c1923227af6a45b26f4f6d03"
     },
     {
       "trace_id": "dacode_smolagents_0110",
@@ -19320,6 +22924,11 @@
       "response_sha256": "f5b162cc3a481c2662a5ff4cc683620c4eea3e7414ec624b77a0812c35e10b7e"
     },
     {
+      "trace_id": "dacode_smolagents_0186",
+      "record_sha256": "90694ea86a9e4359e651bbae2c30a0ce4237481d86ddc0b9fa53a295b43f4d84",
+      "response_sha256": "51c11814844f9d3607a48f1cb566a312f4ac87893c9b10fe1184b5143a726e0f"
+    },
+    {
       "trace_id": "dacode_smolagents_0187",
       "record_sha256": "49cabc9ea04c005e5a3bc6fb83e6cd17dddae3bce13fd838456818bdc5f92572",
       "response_sha256": "3aa7cfbd3789bcc6c57a07610a1675e63022d4658f03049133847bd65218ecd7"
@@ -19328,6 +22937,11 @@
       "trace_id": "dacode_smolagents_0190",
       "record_sha256": "d95f51747bf748669619afec0f32f4444aaa966671a18496f18bfcf101b3f64c",
       "response_sha256": "7756d63a25ca8e59af97fdfe2cb49b6be4c4297162a112866fcd59ea481cb676"
+    },
+    {
+      "trace_id": "dacode_smolagents_0230",
+      "record_sha256": "7e92bbeaddf3f15846f81271847b47d487250744175b8841ebc1f1092b493f80",
+      "response_sha256": "f3be499831dc75f3a45fe5e8ca8ff104b663b1961d558866be498ada66fea64d"
     },
     {
       "trace_id": "dacode_smolagents_0234",
@@ -19355,6 +22969,11 @@
       "response_sha256": "06a8bd0cb96e26e71efa87976e341c3839b9f5e3cc503e16bbbf3ee285e0a237"
     },
     {
+      "trace_id": "dacode_smolagents_0302",
+      "record_sha256": "3641f27401da57411036501e128f96bb4122938b7733ee1366c24f3583f5fbfa",
+      "response_sha256": "c6ebd012e7526bb87e059000b4473680bdda48b0870549d5fea26ff07b3ad64c"
+    },
+    {
       "trace_id": "databench_smolagents_0002",
       "record_sha256": "67d7cfa5b854a5d64c367d601cdac5e5b61b7342a258ded2214393c517b81d4c",
       "response_sha256": "c271a3ac221cce47352a46fb8461d295061b9585df299afd5997ef633b724739"
@@ -19380,9 +22999,19 @@
       "response_sha256": "0fd04aa4614bb18c94e07e55b479cfc5898d7ee22aaac191a13697c33d8395b0"
     },
     {
+      "trace_id": "databench_smolagents_0086",
+      "record_sha256": "a4489da38e18dc597660e75beb4e6da2c6815dec5a39495fc2ecf91e8771ee66",
+      "response_sha256": "14b4fbbd1876a87fe7944240c1254a0695ea138c60a077f19085332d78b30cd9"
+    },
+    {
       "trace_id": "databench_smolagents_0087",
       "record_sha256": "04fca956e14b8ab3857af8e9efadea3ce18c69642441c35f41210b3a61f4172b",
       "response_sha256": "5e817d5054d192b1a1924830a9a9aa89c736aad85c1f31c73c34923041759d96"
+    },
+    {
+      "trace_id": "databench_smolagents_0099",
+      "record_sha256": "7e792f1df3831f6a281c62ff52fb6fd6e8563b59ada2c2668297f7328a4766bc",
+      "response_sha256": "8a0aa492b2bbd10a469f150188a2263f51d4abbb2e1d5666acccaafa619def00"
     },
     {
       "trace_id": "databench_smolagents_0118",
@@ -19393,6 +23022,11 @@
       "trace_id": "databench_smolagents_0127",
       "record_sha256": "027845b2473f87654f66b9c41e829538bf4cf113f3f47f11e008950305f6a2ec",
       "response_sha256": "722a973dbb8f7d0e724b3c33fc1d93d3e6b344f3de63e5285312719a88f1111b"
+    },
+    {
+      "trace_id": "databench_smolagents_0137",
+      "record_sha256": "f7e4b52c71c90ef22c0498dd3cf44b03782027d25f761f6b6cd1ea3878299e7f",
+      "response_sha256": "e6f8f5a5d59f598ed278c4e909977d205c375ecf4a2877e7f863994db0fba6d0"
     },
     {
       "trace_id": "databench_smolagents_0153",
@@ -19415,9 +23049,19 @@
       "response_sha256": "9b91f3f9f679289fa4fe731450b838f6c3839b6da1a459754e70eedf95e0a1cc"
     },
     {
+      "trace_id": "databench_smolagents_0204",
+      "record_sha256": "ca05766bb019cd3064e0e44f9c0195cf2752ef0ec52ab7ce99f5a182d9d1bbc0",
+      "response_sha256": "142b26844f5094cc1a5ef3872eb226c697fe1d9e775bba0dbb92feadab3f5850"
+    },
+    {
       "trace_id": "databench_smolagents_0219",
       "record_sha256": "a1bc7b51c84c7e0d1d0c3d44bc065bfa8600fc9499981b15bd9d7c39a0ab5bc9",
       "response_sha256": "2e647f4ed5eea273deef3d88c32624cb636d6b8d4f0559832d10065abf4e58c5"
+    },
+    {
+      "trace_id": "databench_smolagents_0226",
+      "record_sha256": "9f10d930037a1b4d6634a26d35e18b7807043fced4c930bc0b739bc0d740fd9e",
+      "response_sha256": "1ae82add2e53080db215c28f4e34b351bca477f92f6cc2500b8ec1236c5f3f09"
     },
     {
       "trace_id": "databench_smolagents_0249",
@@ -19433,6 +23077,16 @@
       "trace_id": "databench_smolagents_0294",
       "record_sha256": "6ec061651f18e5490a0bfb1cc5e97ef9f1b371ccf9e105b6d2038c0a39f54644",
       "response_sha256": "540bf1e65a9b41e6dc8fa4301a29ecf811b2c76fe2619f12a1c20e251e9f3842"
+    },
+    {
+      "trace_id": "databench_smolagents_0322",
+      "record_sha256": "7775145a0e5e718818bbc1afe108054c47534d68a3ca7ca7883069c111d9e8a6",
+      "response_sha256": "aeba421b785ae643bb672e7e566a1797a610e76b67603312953248bba3d69b04"
+    },
+    {
+      "trace_id": "databench_smolagents_0333",
+      "record_sha256": "a67ac6add9c2ce5b7bd3b211a6126f4008a6dd7e407835afbebd8d2ef78056c8",
+      "response_sha256": "756104d20e0350ba2cdea4342aa563319a97b69518faa3697ea68fe939fb94a0"
     },
     {
       "trace_id": "databench_smolagents_0339",
@@ -19530,6 +23184,11 @@
       "response_sha256": "4aeb4d02139e8a04e72ab64bf32d5240e4b1df8386d5b15f4da541c6f3ab5c5b"
     },
     {
+      "trace_id": "databench_smolagents_0564",
+      "record_sha256": "609565fbe2eed8e1d53f9de100f606fa2ba6f483c276706e45daee762a30495a",
+      "response_sha256": "d19a575aaa18326d2440e1925c06d2d3c8e251b2fb07e562f8171589ae3c6c7a"
+    },
+    {
       "trace_id": "databench_smolagents_0587",
       "record_sha256": "0b17d72f0fd8a349adf33c27909d9f5b4a640eb5d34954fcd9637838357fc228",
       "response_sha256": "9bf141b596be388c950d94e9f960a642ee60fcc374ed4e2f6c0b662c25978b87"
@@ -19565,6 +23224,11 @@
       "response_sha256": "2c2555195b2d826773110f65b9a3dfc2721c0ddd239e6bd386ac9cba07dd735d"
     },
     {
+      "trace_id": "databench_smolagents_0672",
+      "record_sha256": "18d9be76374be73afeebc8beffb52a50071d6596df3b45bd5b720b20e676ed07",
+      "response_sha256": "c87edef0b913c079d988b968286fcf2945bab1edddd14226ecf265e59cc4ef77"
+    },
+    {
       "trace_id": "databench_smolagents_0678",
       "record_sha256": "a4c690d731a4bfd5b59e62a7ce58f330ba3320aa78bd02a634e239f62ac234b2",
       "response_sha256": "ce17ffc12bd2f572709e9a94475a24b9aa5fe69b137184ad4c055cf0c08db3f5"
@@ -19588,6 +23252,11 @@
       "trace_id": "dsqa_smolagents_0005",
       "record_sha256": "d38df87decbb3c385ca783ce0849df8e8c5dbce21f54b7b7c766ee1cdec8dea9",
       "response_sha256": "79d163f55d09be5e6f51b3080eb2374b749bc7ca37dae1a27274b1db45f85792"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0007",
+      "record_sha256": "9c9420d39a0ea90b07be71b34de81b80b91795edc059dfddf190678a78fa2831",
+      "response_sha256": "31e61b16c7c321f95b5f4cceacf64864dfb162c6f6f91f8cc6b7e1dc8071c958"
     },
     {
       "trace_id": "dsqa_smolagents_0011",
@@ -19665,9 +23334,19 @@
       "response_sha256": "7c68e03603fa87e0c8ac71fe80e90e8dca5c688cdf121ef62557888888bb1c47"
     },
     {
+      "trace_id": "dsqa_smolagents_0252",
+      "record_sha256": "d688c7b8a0171ba92b205fdcf3ec4739d5f43d540ecda03c8b688bf87d15af10",
+      "response_sha256": "1c7cc9c976ddaf2c265f4a87171b88c56557dd701ba9379dc4c6b51da283aadc"
+    },
+    {
       "trace_id": "dsqa_smolagents_0264",
       "record_sha256": "d94370c0cc5d782cabe4ce5dde58875d1386244ab314323c400f7a1b19925634",
       "response_sha256": "750484edd0c6c61092b79ba155a4cff23c80173acd867d65e5686bed61382233"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0267",
+      "record_sha256": "e4030a11273950f6e323a2e987c7ced83e1be1aabeeb226d4c1deb1fc482a2b1",
+      "response_sha256": "3f7519ad20be6ebf99f8e34b960a9ed8d9a7869251dd77873ba97a69357914f5"
     },
     {
       "trace_id": "dsqa_smolagents_0294",
@@ -19715,6 +23394,11 @@
       "response_sha256": "cab79d763704e6e35c513990efea648653084532d91abf126a80889c033a58d1"
     },
     {
+      "trace_id": "dsqa_smolagents_0415",
+      "record_sha256": "1432f8df8303179ecb39d7249c5610d1ea25f617940929d3242083a947f6f9fe",
+      "response_sha256": "1b371283f35177c86ad50c5983f0be72cd4911b3574f817de229121c3ae35e64"
+    },
+    {
       "trace_id": "dsqa_smolagents_0422",
       "record_sha256": "6b31d16478688f0b4d49457866b7c038f9dbb6cad4860fb1d502b7de04d19b85",
       "response_sha256": "f077075f850b21e775e39d128ef44f70ca933ad3b70379346cf479f4861b080c"
@@ -19723,6 +23407,16 @@
       "trace_id": "dsqa_smolagents_0428",
       "record_sha256": "5f217b52603f8125be872129bf41b6a581d202698652683dcfffc2e3224c513c",
       "response_sha256": "e4f97398590280c36447914ed913a33b3a292a851e8b849aab4e7d9c8964efcf"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0447",
+      "record_sha256": "9bb24e7caa65f306cdb73a543e9c6076fd9893a9d6f72b85514a35d3dd50264c",
+      "response_sha256": "62f74d8ce4c0154d74d2f3d038b5d742908a42c78dbe86b44b52c565242100c5"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0495",
+      "record_sha256": "808f95de532d93d4d5b77dc91cc1f06113713aff450ca4947edc036c7e074d08",
+      "response_sha256": "7f0f30d4065f09518662a513207bc141e3b3cf323e0bdb0d51262b29580421d3"
     },
     {
       "trace_id": "dsqa_smolagents_0510",
@@ -19735,14 +23429,29 @@
       "response_sha256": "e87e8f167a7578ff45a984700c9cdccce4b8b2baf80de53b890242fae1c864c8"
     },
     {
+      "trace_id": "dsqa_smolagents_0517",
+      "record_sha256": "b666180ea51bf0d08012a0ae05d65cd2fd751adc22071ea2bcaa74d38e07830a",
+      "response_sha256": "dddfc40dabc637e199d616aa7fa9dd9fd36497f013b6fd19c2d0cd879f7c6ebc"
+    },
+    {
       "trace_id": "dsqa_smolagents_0521",
       "record_sha256": "dad9666477ec6a17b4e7a7ff181153f29fb9b4925c6aa2b26764697563d6de57",
       "response_sha256": "718a23355ac8f1dd600f145d8be6c37dc32d8cc0fd67acf225e7351a9a85c65f"
     },
     {
+      "trace_id": "dsqa_smolagents_0523",
+      "record_sha256": "64206d01a0c4f470092b98380561582ac74fda13e3f2655b23c062436f595475",
+      "response_sha256": "136748b8bfd61c42a529052aa730b4ee9e465665a4478ffeb0ebe8e2843c2fb7"
+    },
+    {
       "trace_id": "dsqa_smolagents_0528",
       "record_sha256": "8de93cf9d145aef073dd4f9fd41a5994f4ce69b77d97f5f6bc010fd2ff9edf4f",
       "response_sha256": "874a6f86cd7cfd2b209ead8d9d3347ab598a46d00ac3ba11a3106633eb0c5191"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0566",
+      "record_sha256": "38c1b6de5906bb541dd76b624c47e9c5ba64c7a62ea09bb8996064d135fcda85",
+      "response_sha256": "7912cb80393b271a9fc5564c7e3f5a1432ed3d0452f3adc552078dbb3c50012b"
     },
     {
       "trace_id": "dsqa_smolagents_0584",
@@ -19800,6 +23509,11 @@
       "response_sha256": "b94cc5d4be93dcc5e3f6c752a5a0c2cea0e5e57080f164deb394ddcd209beeed"
     },
     {
+      "trace_id": "dsqa_smolagents_0735",
+      "record_sha256": "450dd044c1d478f843546d264ec45e070751c8bb42625245845589c1df8325f6",
+      "response_sha256": "3e3a99eb9adf212c7da41ed71ecb8c8038ae5bb6329885e181e2ba47f5064ef0"
+    },
+    {
       "trace_id": "dsqa_smolagents_0748",
       "record_sha256": "3b1390c098ecae15b762c7338260abe1c7bf37b4d18354cc460bd7686ebe46b9",
       "response_sha256": "721148da5bc0295b41706dc7a8923c70cc22c9964a0703b7815d6b70abc1de36"
@@ -19820,9 +23534,19 @@
       "response_sha256": "d9ad557ade65494eebbfdb1600ad4b8643134c7f5afed2f6955828cae656a0e0"
     },
     {
+      "trace_id": "dsqa_smolagents_0775",
+      "record_sha256": "0df288d9242cc0a44523bcc25c19ac53f050f3d0e6f7151d936538ec2f5e8ebb",
+      "response_sha256": "ffa4ed683f6178e94f986801f3e7b15c73eb1f8fea22b7fc00f665b47aa0c1c0"
+    },
+    {
       "trace_id": "dsqa_smolagents_0783",
       "record_sha256": "d83658aa7eecbe0c4399e2b08593008db08ba485054f3e1c0abbc0f68e7f3182",
       "response_sha256": "a27c917c835a8437063047f65be11295fa2da4667de5700a550cf1f0134aded1"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0788",
+      "record_sha256": "6e0bad7023f029c925f9ec01e9f3f287e8c31c15ba75ffc4a668ae071eed3b3b",
+      "response_sha256": "bfb4da0dc79a9f7276bf31a712e4ad3094dc00a7fce8eb47a7371292ea38e60a"
     },
     {
       "trace_id": "dsqa_smolagents_0790",
@@ -19835,9 +23559,29 @@
       "response_sha256": "e7da702193ed1a69bdffb289e568d1a9aaddcb07966a832748fb1ea492304457"
     },
     {
+      "trace_id": "dsqa_smolagents_0805",
+      "record_sha256": "3c7458bd22c835ac179ade2edf55c3874f415a4337c15ea4a243f592eaf6652e",
+      "response_sha256": "10ad22aed64ea8146083364868c649f996c8211afe0828753c2a88aaf149d4fd"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0808",
+      "record_sha256": "3cbfa9fa458ef6e719c19f46745516dc551abf4b9efaf56db7975a25ff7fe826",
+      "response_sha256": "5153bd80934f216a83af56f2e9fe8a495a087e8f374e402f6535f25fe0551b2c"
+    },
+    {
+      "trace_id": "dsqa_smolagents_0814",
+      "record_sha256": "9adf7631cc688a9922d5a7519b3e1d4d83625a85fb4fc66f80a14e45b5ab290f",
+      "response_sha256": "47d8d2e998eae57bdce05f5fd88975b74588824e45196a4921d4ceba8f4b200b"
+    },
+    {
       "trace_id": "gaia_magentic-one_0018",
       "record_sha256": "187bda3461c034e4f71f68c73e113b5864ca9b7242567dc3a06439d77e87d7de",
       "response_sha256": "ca7bfb9e74bde0e5468e420d0a11782ba4361444eb0d5502c96edc113b09fa88"
+    },
+    {
+      "trace_id": "gaia_magentic-one_0029",
+      "record_sha256": "03d07917b595aefdc74e2c5f6359a14aba55698de5d97b67dbc26bd0aaa1b328",
+      "response_sha256": "b66ebaa89e129715d4996236404fa189f52199cb637fb00b9b3bb98673feb308"
     },
     {
       "trace_id": "gaia_magentic-one_0057",
@@ -19885,9 +23629,19 @@
       "response_sha256": "faec5038045bb0905f9899bf018e0caaa55fa756e17a1d33aebd0589c4b2b4f0"
     },
     {
+      "trace_id": "gaia_magentic-one_0170",
+      "record_sha256": "28a69bf1b7b1a7e59f973d2215e09b618952e3ec4561058f1678e8edae98fb5f",
+      "response_sha256": "516593cccdf4645abdbfec47711fe881c9d95a5fd4a1dfadf95c971d03a0b4b2"
+    },
+    {
       "trace_id": "gaia_magentic-one_0219",
       "record_sha256": "cb2cde2d0346a9a8b739094d1e10a13d01be27c5d46c9deabe07dc495518a5b6",
       "response_sha256": "b0e8646ed1979b12620684672f396af13c9e7694304fabd5d131468557f1d431"
+    },
+    {
+      "trace_id": "gaia_magentic-one_0222",
+      "record_sha256": "15166484331e805c735ad7e6100c4df928f1ec715204cdfac2661e0eba2c34de",
+      "response_sha256": "a632ee960cb8917a42a8d11dec08a217135ca89104661a5dbcc0547e071278de"
     },
     {
       "trace_id": "gaia_magentic-one_0246",
@@ -19898,6 +23652,16 @@
       "trace_id": "gaia_magentic-one_0261",
       "record_sha256": "e757964f337939a5143daf039f5e29758fa79f2fb9a9e2e97348bf08ac045e80",
       "response_sha256": "fab88759df53cd5038cd14c918b5379ee36b53de3c8f5619eaa5c964e43bb645"
+    },
+    {
+      "trace_id": "gaia_magentic-one_0265",
+      "record_sha256": "d6caf3eebd3ff0dac91245722db0a175e1a6abbe9a9048283ab2ca479a1b4ade",
+      "response_sha256": "8e99536ddf47a171bec5a5eada8624ce4c777583f223cb281dce593eff3a412d"
+    },
+    {
+      "trace_id": "gaia_magentic-one_0290",
+      "record_sha256": "1dc8804e45b219c98fe1e1d43d1580b2cf787f38ae3271a5c7d5a8f58517e08f",
+      "response_sha256": "6f5b9a29724719dc1a2015157dd45412a35f5fa051d47f6d5d0288716fff6c34"
     },
     {
       "trace_id": "gpqa_debate_0013",
@@ -19935,6 +23699,11 @@
       "response_sha256": "7fbea0ec95ac0d1ade93a867d3e7e09583d168fff7144fc345c4a9c4c2ac498a"
     },
     {
+      "trace_id": "humaneval_macnet_0003",
+      "record_sha256": "5e9ca5c92465038f23ca8e2d806558a3e5ff38024ea296cc2290f51081607369",
+      "response_sha256": "e820ff2e23c8d2bbad7f3cc0e69cd9d427315669f2c0d1527b18490c52d55a25"
+    },
+    {
       "trace_id": "humaneval_macnet_0018",
       "record_sha256": "01d2841e90d887775edbf40e9e5854c7ba4710b55bd65146002bb14071e4d439",
       "response_sha256": "bc685e0181a9bd5dfbfe8b8a4da6df84ea8c43c497e732e2d5011c792d1a4660"
@@ -19955,6 +23724,11 @@
       "response_sha256": "cd1ac687ee4bef60278bb78131ca8398cadc01a23b55b09774f492ee86c5f95c"
     },
     {
+      "trace_id": "kramabench_smolagents_0053",
+      "record_sha256": "e79e4a77ff294b3acc683660c05bee94ce132a05e41c5fd799a0577dbdc72d30",
+      "response_sha256": "003f665c8fe98160e7ce016f88c070703ab08e4c69858dc6e40cdaa7ba0ff3ab"
+    },
+    {
       "trace_id": "kramabench_smolagents_0068",
       "record_sha256": "b73ab12be1a67baf25b82c919753e97cea97ca3e1397108e943cc7aa324352ca",
       "response_sha256": "9118fc92027b504bb34546826f70954c03e387176af648b6eea6e2a180d49754"
@@ -19968,6 +23742,11 @@
       "trace_id": "livecodebench_pro_macnet_0063",
       "record_sha256": "3acd167990ccfea337b46d93bd2c1d51d4503fc1e43ade2256a6672a5e51ac7e",
       "response_sha256": "e39328529f8232bfa7d5fe685d42d0a745d59f255deca6ea170436c8646d1665"
+    },
+    {
+      "trace_id": "livecodebench_pro_macnet_0066",
+      "record_sha256": "35c3982dd2a97dc0fc9638be44da17bf8078223523e086cf25f9e6a9ee92e0bd",
+      "response_sha256": "0209762bc8e35fe5aa1bcfb5099a9c41de712e8f0cf173170c437a243f35276a"
     },
     {
       "trace_id": "livecodebench_pro_macnet_0069",
@@ -20005,9 +23784,19 @@
       "response_sha256": "72da83a8c10b5503479598b3bf4aa183eb43fa1272ef69413d4d7a3405afcb8b"
     },
     {
+      "trace_id": "math_debate_0034",
+      "record_sha256": "b7c962f02171d8d5ebba50e893c3eab3c74c488c18fa5eca0b3777d159e550bc",
+      "response_sha256": "dd50df1b247154508e13636f68d7bd5459c9ddb493ac0cf65175cdb7399c6878"
+    },
+    {
       "trace_id": "math_debate_0096",
       "record_sha256": "afcbc3d1e34890f2d4eeb0f96d61454c1e0d158c3d9d84172bd2e8357e1c6bc5",
       "response_sha256": "bb23b5559dd98eb8867d7642f90f27c557a996b344379cc7da34457cb4445cf8"
+    },
+    {
+      "trace_id": "math_debate_0107",
+      "record_sha256": "bf29adec3ee4bd040c60a30e7e09aa0de414eab595a31c5dbf5d79cba7b100c3",
+      "response_sha256": "40673730b071e6f33ca0d0453bc5a8d031116675f396376aa70588ed3b88f414"
     },
     {
       "trace_id": "math_debate_0112",
@@ -20095,6 +23884,11 @@
       "response_sha256": "51ec9a7a75f4f8c6157b1435780058b44c719d95628dde2fae88544a6392b371"
     },
     {
+      "trace_id": "math_mathchat_0279",
+      "record_sha256": "1de30eee7d8600c815b5400deb9b6c369d01ed137d13891e9854c1fa338ecf76",
+      "response_sha256": "8722a19cd9606d2f050643c7ad4a6998fa36a57d1791f456afa7008edd749893"
+    },
+    {
       "trace_id": "math_mathchat_0292",
       "record_sha256": "40fb2b80333b4e3f26bcbf1cdf7180633ddf37cef137d3aec8e5f882458dbb55",
       "response_sha256": "284c9d3fdd2fcff4733be53dca8dab5fd1f0f7a2adfaf4db4ec41466e3b5c0f0"
@@ -20115,9 +23909,24 @@
       "response_sha256": "5e1e15530d7ad4e0b3db247ed580c7176c5bf8a277d87d235481a1e806f19b8f"
     },
     {
+      "trace_id": "mmlu_pro_debate_0008",
+      "record_sha256": "17df5f70bb07f345e33584b150eeb87fb93a729fb1d838737a46204ae8f8df08",
+      "response_sha256": "9d6222fd9f945afb074c8c375d3f0154a59823737c36529b71924cbd714a6910"
+    },
+    {
+      "trace_id": "mmlu_pro_debate_0016",
+      "record_sha256": "8fb70fe9a92741e9447afc4c47a12643b7643e35f1558bdc9860ca0868c050c5",
+      "response_sha256": "c19f6f5d2b8dc49a028c7e688952c0749707663374b247fffc2373522aeea2a6"
+    },
+    {
       "trace_id": "mmlu_pro_debate_0017",
       "record_sha256": "d5860a6cc865df5fee61446f55335a00438054677872e0a1a370c52f338944b7",
       "response_sha256": "2ee6d16ed4cec0dfa1f524a6c54277e7c85f657cfd8f93c073e3afccf6975267"
+    },
+    {
+      "trace_id": "mmlu_pro_debate_0033",
+      "record_sha256": "462bd9ca8d14fd3c30742164415f876c96861a07b647d6bdcadd1b67ea4a9107",
+      "response_sha256": "32ae2f90dc44b255c4b532cef7e55e7b977b44f4dcacea6281a42a5bd434fa09"
     },
     {
       "trace_id": "mmlu_pro_debate_0039",
@@ -20165,6 +23974,11 @@
       "response_sha256": "43a7ab67cde193d1620d487341c757eb19ff037248abb482036d772895608b8b"
     },
     {
+      "trace_id": "mmlu_pro_mathchat_0113",
+      "record_sha256": "9f66385f95456ee450aa3c3edd67896de55562417770a65648fe80d83755c59f",
+      "response_sha256": "0a7cd012c5c5c6960fdb7a7009d70fbdc51a58c1538c4641bf74b55f2955896f"
+    },
+    {
       "trace_id": "mmlu_pro_mathchat_0161",
       "record_sha256": "4e01b36736454c11c43a2cc414d2480543abafe4b19e1096433f8f5e5c623c14",
       "response_sha256": "080faac83b82e8908d8eb99b99b2170d1506208ba1f153d6cafa2898f3b8810b"
@@ -20205,6 +24019,11 @@
       "response_sha256": "c87d85388adfd99e98c074e5a29e3c52fea6ec1bd26a20f31b655dc0e9165b10"
     },
     {
+      "trace_id": "scibench_debate_0005",
+      "record_sha256": "a55e97c9ea1789d86a0526a080aeb6fcc3553fa0e21fa38fe585d83ec6f816e6",
+      "response_sha256": "d9310014d0a58677048d732943b4d9c58f79a1bf49554f6ac4ed8ee1fadd1b35"
+    },
+    {
       "trace_id": "scibench_debate_0018",
       "record_sha256": "0a5bd04d5a65e456c84f183f8e338656eef3289d7cc1f750c22835165adb52d1",
       "response_sha256": "2d26e1bc7c6a258e453ca46dcc2264ad6a7388506f1564bf9222ef4d285e12bf"
@@ -20233,6 +24052,11 @@
       "trace_id": "scibench_debate_0097",
       "record_sha256": "d5d99a051653db9b258aa20c8860d55e0492ee3bd9bfdcf6bdee0f5c08d30f30",
       "response_sha256": "3c18a59dd880aaeea0baa8eb52b81710c38e29f8412ebde5b632623b17d40e48"
+    },
+    {
+      "trace_id": "scibench_debate_0127",
+      "record_sha256": "e1d0cefc16e52964a13752727c7ff178e08aa4e2438495584a2dc51f62eab815",
+      "response_sha256": "eadec238120ed60dac36d40bd8a81cda4fd94c6d247ae714f50a20ffd59d4f18"
     },
     {
       "trace_id": "scibench_debate_0147",
@@ -20305,9 +24129,19 @@
       "response_sha256": "b6edc05d729e60225f90c77990a71f27dab8d1c2f6f53abe51bedcf01f7d41eb"
     },
     {
+      "trace_id": "scibench_mathchat_0061",
+      "record_sha256": "4a4a51e302a60c86905343d1c0fe66afe54351c9508ae8cec4c66537c1cc1223",
+      "response_sha256": "501536cdb9be69327005170cb10acb8945141068f7b4581dda324f79ae7a7a6a"
+    },
+    {
       "trace_id": "scibench_mathchat_0066",
       "record_sha256": "24ac71c4e76c591abb1229081eb668d605b90f364b8eca3a9238f9ffdbcf0753",
       "response_sha256": "ac41d9bfc77782c4c1173e3e4d70bf214a27db391b3c3b7ba4e4062ca11e4265"
+    },
+    {
+      "trace_id": "scibench_mathchat_0091",
+      "record_sha256": "f7ef1bbf8ad10c4a48e006fc7f485a884894de16c924ef6744a5a3a94f462dfc",
+      "response_sha256": "2006d3457f2b6005344270967160e339304cce691aa4d3a27ed88376254ec20e"
     },
     {
       "trace_id": "scibench_mathchat_0115",
@@ -20485,6 +24319,11 @@
       "response_sha256": "a2a39470b0d9238ee18acd6a5fbcbd0e6b0e8856f05b93a76e07b82fdff23225"
     },
     {
+      "trace_id": "simpleqa_verified_magentic-one_0300",
+      "record_sha256": "5ddeda2dc9dfdd5e709ceb24288f247802509eb97d44b6398c6b5c32ddfb6f44",
+      "response_sha256": "edc6ac5eeccb5e9a3dcfb23c6c8b98f49e21d85cf248b02a2f182749e7de3a8b"
+    },
+    {
       "trace_id": "simpleqa_verified_magentic-one_0307",
       "record_sha256": "733e286835f56f2fafa4b1dcc14e3571122c8bcae767cdfb875be3cbe0540c77",
       "response_sha256": "3c831a3fe807587950d504d7b433dfcbe2ad7bfc34e63c2fa804374988cb3e36"
@@ -20518,6 +24357,11 @@
       "trace_id": "simpleqa_verified_magentic-one_0387",
       "record_sha256": "a09aeda75a717db78ae8e6704105d828fc62006556e7709528a11c6073887214",
       "response_sha256": "0ef130175eef746a4cfefe3dec9ea1f0184dd4b18307f528dccf927b9fe216f3"
+    },
+    {
+      "trace_id": "simpleqa_verified_magentic-one_0399",
+      "record_sha256": "71dcd50c440c48de049f1c5b31b907246267398e409dcc07ff212be073b003fa",
+      "response_sha256": "0400843995b47ec0e92e00cb5746a29934dc7961a9f43d5be76b0230676c848a"
     },
     {
       "trace_id": "simpleqa_verified_magentic-one_0410",
@@ -20675,6 +24519,11 @@
       "response_sha256": "675d03c1686d28baab813141fc8aa2a2847aa951fe2a1d7704925432a8345f49"
     },
     {
+      "trace_id": "tablebench_smolagents_0285",
+      "record_sha256": "f0e65631cc53da77c0babd3ac7ee0949107c5ab6ca5e5fc19a8d0b61666ff3ae",
+      "response_sha256": "e5aaebb581deb9bc3144d15180a485a9040e2bbfcc085c0b293c2a080e013779"
+    },
+    {
       "trace_id": "tablebench_smolagents_0297",
       "record_sha256": "fb6ee5bf731e56e20078a015cc8b81132439eac6984b55d6ca8a629e7ed4e1ae",
       "response_sha256": "81021346c6a64845de18b7092511d3d257df813e010f9507716d8b2be10c5114"
@@ -20698,6 +24547,11 @@
       "trace_id": "tablebench_smolagents_0385",
       "record_sha256": "c8dcd7c304f7c75cbcd150533e89cda4d61fcb27fc9890a79e925c0cee76b48d",
       "response_sha256": "10ec7096825710c29dbc1126beadbf0c84fe0863e75bb036b102b761400ca64b"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0388",
+      "record_sha256": "cfdc401cdc091939a9930174475f4bd7d64339528d31097a16ac6ac5dbac6282",
+      "response_sha256": "00280dc7ee2d377d56c487a9bf52924717d058d84112e9509e04bb4358161660"
     },
     {
       "trace_id": "tablebench_smolagents_0393",
@@ -20770,6 +24624,11 @@
       "response_sha256": "a56f91d1ccae3af94d8632e6ee13ded668a3cff3f6caf285961c1c1ea264e0ce"
     },
     {
+      "trace_id": "tablebench_smolagents_0528",
+      "record_sha256": "538b37834b831da6d4edf67fc6a98fe4a694c018abcdf602ee8a324153a4d613",
+      "response_sha256": "7327e0aed9cf8214807dbf6dd9da9c95ce8be38209840fbab828124067e85e2b"
+    },
+    {
       "trace_id": "tablebench_smolagents_0533",
       "record_sha256": "4fa27dde52f3ac695304cdbfdce505ee5c83d131d321035d760dbfcfe1b7970f",
       "response_sha256": "84092b176a559fe8c997110eb61e8bea9a7d487012150bc09992d543d5f601c0"
@@ -20783,6 +24642,11 @@
       "trace_id": "tablebench_smolagents_0552",
       "record_sha256": "c9f12f82d0d656e2e4bd4ecd41ac1044be8024844084112a4e0e2c13825757e8",
       "response_sha256": "55f2d217b64d72468093fd0f374d72eafd74924e4d223a118ce017e1c9db5a13"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0598",
+      "record_sha256": "9301013c7f420ce1d065874b32ca1df16228ab37a758ab14bf4f68055dc3bec6",
+      "response_sha256": "2a0848305fd57103cf578f95bf27e60714d5e78d4d4a0e84b5679cf74495a30a"
     },
     {
       "trace_id": "tablebench_smolagents_0613",
@@ -20825,14 +24689,34 @@
       "response_sha256": "33f2049030c36e0109c5dfa11c8f42eebacf04d7a89f2d188520a68ddf81dcb6"
     },
     {
+      "trace_id": "tablebench_smolagents_0711",
+      "record_sha256": "2246f9356f3a0d07059f005179c4f459d12a5db36bda04403d23da14e14d77b4",
+      "response_sha256": "885130087ce568b8674732548d9678a75b036fb063581dc837a3ba6a1115b58f"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0722",
+      "record_sha256": "35645d5361c25bab71eda65ddf7cb0d45515496c4ae1e0cca362fd17bb32ff6a",
+      "response_sha256": "761e33df46c79c94b983109cc5d965167b0283f6ced8e45782f13c8ac9924d71"
+    },
+    {
       "trace_id": "tablebench_smolagents_0727",
       "record_sha256": "19324748fe43c8db072ad80ee7a3104497eef465f8a2475a4277bb9447e1e86e",
       "response_sha256": "bd56fe9c90564e76043bdb6db228071c1e9594ca184d331680d4bccd1d2856d0"
     },
     {
+      "trace_id": "tablebench_smolagents_0738",
+      "record_sha256": "702b7dc993f190d36e0362b699f567a8ea1b24c079d635c144e6f08100102b75",
+      "response_sha256": "2df4126b2dead3d96b2ab8fa686c59779f498c28517f90ec09eb7ab76b3f2f24"
+    },
+    {
       "trace_id": "tablebench_smolagents_0757",
       "record_sha256": "9b3911abfc64898a7c424b3928aa6fb287af14532762f977f573a64bc3c66f49",
       "response_sha256": "c12b5b8af634d2b7a7b83ea5c2e54b73551aecd1d0cbb92d7e53193f8e23b807"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0775",
+      "record_sha256": "4748fb234a2148fe8c5682cf1680afd336a8dc0aab5cbf9733ea1455bdb1c058",
+      "response_sha256": "6f3712e6dbfe419ae1932ed6c1bd5bdf6e263653e33e47fa279cf5c1a429f360"
     },
     {
       "trace_id": "tablebench_smolagents_0798",
@@ -20848,6 +24732,11 @@
       "trace_id": "tablebench_smolagents_0812",
       "record_sha256": "373d36a4a23f3a1a05877f631b003701513af3d5d6e72b13aa71c77929167d5d",
       "response_sha256": "9d97d5d41586e1de69af389c4ffd768c1ea09602a7ddbf75e7cd73dbdef3d55a"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0835",
+      "record_sha256": "e2e845904f7d28005f5c30065f0b3f345ef81b4893be7db870db774c3d6be167",
+      "response_sha256": "faa9cb8f50a82c313af14e28cc53bb40e74557e4a550e87859bbd068cdbc74d0"
     },
     {
       "trace_id": "tablebench_smolagents_0848",
@@ -20868,6 +24757,11 @@
       "trace_id": "tablebench_smolagents_0880",
       "record_sha256": "67949920dd8ecc3188dac58ec0897fb9f96cb9b18ae18853e3b0348acf5d6dfa",
       "response_sha256": "af6b4940033187b870fdfd4eda2b847244762e95e69287c0bdb71160cdc5a495"
+    },
+    {
+      "trace_id": "tablebench_smolagents_0902",
+      "record_sha256": "2a9932d9d43b22c6edf1984f29028a5e1b7aa5d5c8dae25c583ffa38b8cee665",
+      "response_sha256": "03f744095667d02fe26c65d44e8d5d18aa0e63aef7f4ab3b7c5cdc291ed95a95"
     }
   ]
 }

@@ -1,0 +1,82 @@
+PASS: 1444 ordered IDs, frozen dataset, 22 source hashes and all prompt digests.
+{"updated_at": "2026-12-11T07:50:11.079186+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 380, "exact_step_numerator": 250, "missing_count": 1064, "actual_spend_usd": 5.7019458, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 380}
+{"new_trace_id": "math_debate_0107", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 11254, "output_tokens": 8192, "total_tokens": 19446}}
+{"new_trace_id": "gaia_magentic-one_0265", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 3225, "output_tokens": 8192, "total_tokens": 11417}}
+{"updated_at": "2026-12-11T07:51:30.607996+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 382, "exact_step_numerator": 250, "missing_count": 1062, "actual_spend_usd": 5.7688536, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 382}
+{"new_trace_id": "scibench_debate_0127", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 7520, "output_tokens": 8192, "total_tokens": 15712}}
+{"new_trace_id": "databench_smolagents_0322", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2077, "output_tokens": 456, "total_tokens": 2533}}
+{"updated_at": "2026-12-11T07:52:34.590087+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 384, "exact_step_numerator": 251, "missing_count": 1060, "actual_spend_usd": 5.8061242, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 384}
+{"new_trace_id": "databench_smolagents_0564", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2029, "output_tokens": 277, "total_tokens": 2306}}
+{"new_trace_id": "gaia_magentic-one_0290", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 3031, "output_tokens": 8192, "total_tokens": 11223}}
+{"updated_at": "2026-12-11T07:53:28.554229+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 386, "exact_step_numerator": 252, "missing_count": 1058, "actual_spend_usd": 5.838285, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 386}
+{"new_trace_id": "tablebench_smolagents_0775", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2112, "output_tokens": 888, "total_tokens": 3000}}
+{"new_trace_id": "tablebench_smolagents_0835", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2329, "output_tokens": 783, "total_tokens": 3112}}
+{"updated_at": "2026-12-11T07:53:37.172408+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 388, "exact_step_numerator": 254, "missing_count": 1056, "actual_spend_usd": 5.8480732, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 388}
+{"new_trace_id": "alfworld_alfagent_0073", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3304, "output_tokens": 801, "total_tokens": 4105}}
+{"new_trace_id": "dacode_smolagents_0302", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 4210, "output_tokens": 7248, "total_tokens": 11458}}
+{"updated_at": "2026-12-11T07:54:35.739589+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 390, "exact_step_numerator": 255, "missing_count": 1054, "actual_spend_usd": 5.881344, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 390}
+{"new_trace_id": "databench_smolagents_0099", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 2649, "output_tokens": 8192, "total_tokens": 10841}}
+{"new_trace_id": "dsqa_smolagents_0267", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 7470, "output_tokens": 989, "total_tokens": 8459}}
+{"updated_at": "2026-12-11T07:55:45.425123+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 392, "exact_step_numerator": 256, "missing_count": 1052, "actual_spend_usd": 5.9208422, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 392}
+{"new_trace_id": "dsqa_smolagents_0775", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 6275, "output_tokens": 1332, "total_tokens": 7607}}
+{"new_trace_id": "dsqa_smolagents_0808", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 9958, "output_tokens": 8192, "total_tokens": 18150}}
+{"updated_at": "2026-12-11T07:56:59.626937+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 394, "exact_step_numerator": 257, "missing_count": 1050, "actual_spend_usd": 5.967552, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 394}
+{"new_trace_id": "gaia_magentic-one_0222", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3261, "output_tokens": 1807, "total_tokens": 5068}}
+{"new_trace_id": "dabench_smolagents_0262", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 6064, "output_tokens": 758, "total_tokens": 6822}}
+{"updated_at": "2026-12-11T07:57:13.936278+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 396, "exact_step_numerator": 258, "missing_count": 1048, "actual_spend_usd": 5.985085, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 396}
+{"new_trace_id": "dsqa_smolagents_0814", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 3074, "output_tokens": 1189, "total_tokens": 4263}}
+{"new_trace_id": "tablebench_smolagents_0722", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2039, "output_tokens": 606, "total_tokens": 2645}}
+{"new_trace_id": "alfworld_alfagent_0293", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 3696, "output_tokens": 8192, "total_tokens": 11888}}
+{"new_trace_id": "bigcodebench_macnet_0027", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 4497, "output_tokens": 8192, "total_tokens": 12689}}
+{"updated_at": "2026-12-11T07:58:27.366851+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 400, "exact_step_numerator": 260, "missing_count": 1044, "actual_spend_usd": 6.0565638, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 400}
+{"new_trace_id": "dsqa_smolagents_0252", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 6123, "output_tokens": 8192, "total_tokens": 14315}}
+{"new_trace_id": "databench_smolagents_0204", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2028, "output_tokens": 549, "total_tokens": 2577}}
+{"new_trace_id": "databench_smolagents_0086", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2085, "output_tokens": 392, "total_tokens": 2477}}
+{"new_trace_id": "tablebench_smolagents_0902", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2215, "output_tokens": 427, "total_tokens": 2642}}
+{"updated_at": "2026-12-11T07:59:24.328065+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 404, "exact_step_numerator": 263, "missing_count": 1040, "actual_spend_usd": 6.0996068, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 404}
+{"new_trace_id": "dsqa_smolagents_0415", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 2824, "output_tokens": 1194, "total_tokens": 4018}}
+{"new_trace_id": "gaia_magentic-one_0170", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 5246, "output_tokens": 8192, "total_tokens": 13438}}
+{"new_trace_id": "humaneval_macnet_0003", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3204, "output_tokens": 1242, "total_tokens": 4446}}
+{"new_trace_id": "tablebench_smolagents_0598", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 2865, "output_tokens": 1738, "total_tokens": 4603}}
+{"updated_at": "2026-12-11T08:00:41.899425+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 408, "exact_step_numerator": 266, "missing_count": 1036, "actual_spend_usd": 6.153317, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 408}
+{"new_trace_id": "dacode_smolagents_0230", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 3250, "output_tokens": 8192, "total_tokens": 11442}}
+{"new_trace_id": "dsqa_smolagents_0447", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 5421, "output_tokens": 1374, "total_tokens": 6795}}
+{"new_trace_id": "dacode_smolagents_0109", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 4763, "output_tokens": 2090, "total_tokens": 6853}}
+{"new_trace_id": "mmlu_pro_debate_0008", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 11194, "output_tokens": 8192, "total_tokens": 19386}}
+{"updated_at": "2026-12-11T08:01:46.301066+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 412, "exact_step_numerator": 268, "missing_count": 1032, "actual_spend_usd": 6.2414586, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 412}
+{"new_trace_id": "dsqa_smolagents_0007", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 6357, "output_tokens": 5156, "total_tokens": 11513}}
+{"new_trace_id": "bigcodebench_macnet_0085", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 4287, "output_tokens": 7877, "total_tokens": 12164}}
+{"new_trace_id": "dsqa_smolagents_0566", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 12756, "output_tokens": 2279, "total_tokens": 15035}}
+{"new_trace_id": "databench_smolagents_0333", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2040, "output_tokens": 909, "total_tokens": 2949}}
+{"new_trace_id": "scibench_debate_0005", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 5062, "output_tokens": 8192, "total_tokens": 13254}}
+{"new_trace_id": "dabench_smolagents_0075", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3137, "output_tokens": 732, "total_tokens": 3869}}
+{"new_trace_id": "dsqa_smolagents_0523", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 2867, "output_tokens": 903, "total_tokens": 3770}}
+{"new_trace_id": "kramabench_smolagents_0053", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 5808, "output_tokens": 2605, "total_tokens": 8413}}
+{"updated_at": "2026-12-11T08:03:01.801455+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 420, "exact_step_numerator": 273, "missing_count": 1024, "actual_spend_usd": 6.3754622, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 420}
+{"new_trace_id": "dsqa_smolagents_0735", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 7699, "output_tokens": 8192, "total_tokens": 15891}}
+{"new_trace_id": "dsqa_smolagents_0495", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3249, "output_tokens": 562, "total_tokens": 3811}}
+{"new_trace_id": "livecodebench_pro_macnet_0066", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 5130, "output_tokens": 8192, "total_tokens": 13322}}
+{"new_trace_id": "dacode_smolagents_0058", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 9606, "output_tokens": 6593, "total_tokens": 16199}}
+{"new_trace_id": "dabench_smolagents_0309", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 2982, "output_tokens": 8192, "total_tokens": 11174}}
+{"new_trace_id": "scibench_mathchat_0061", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3367, "output_tokens": 1466, "total_tokens": 4833}}
+{"new_trace_id": "mmlu_pro_debate_0033", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 7223, "output_tokens": 8192, "total_tokens": 15415}}
+{"new_trace_id": "math_mathchat_0279", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2670, "output_tokens": 1604, "total_tokens": 4274}}
+{"updated_at": "2026-12-11T08:04:17.474074+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 428, "exact_step_numerator": 276, "missing_count": 1016, "actual_spend_usd": 6.5549658, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 428}
+{"new_trace_id": "dsqa_smolagents_0805", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 4729, "output_tokens": 833, "total_tokens": 5562}}
+{"new_trace_id": "gaia_magentic-one_0029", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 4877, "output_tokens": 1705, "total_tokens": 6582}}
+{"new_trace_id": "dacode_smolagents_0186", "score": {"agent": true, "step": false, "mode": true}, "usage": {"input_tokens": 3209, "output_tokens": 1163, "total_tokens": 4372}}
+{"new_trace_id": "mmlu_pro_debate_0016", "score": {"agent": true, "step": false, "mode": false}, "usage": {"input_tokens": 4598, "output_tokens": 2029, "total_tokens": 6627}}
+{"new_trace_id": "tablebench_smolagents_0738", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2577, "output_tokens": 602, "total_tokens": 3179}}
+{"new_trace_id": "tablebench_smolagents_0388", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 2685, "output_tokens": 1237, "total_tokens": 3922}}
+{"new_trace_id": "mmlu_pro_mathchat_0113", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2831, "output_tokens": 957, "total_tokens": 3788}}
+{"new_trace_id": "math_debate_0034", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 11079, "output_tokens": 8192, "total_tokens": 19271}}
+{"updated_at": "2026-12-11T08:05:19.427081+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 436, "exact_step_numerator": 280, "missing_count": 1008, "actual_spend_usd": 6.6450484, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 436}
+{"new_trace_id": "alfworld_alfagent_0310", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 3806, "output_tokens": 702, "total_tokens": 4508}}
+{"new_trace_id": "dsqa_smolagents_0517", "score": {"agent": true, "step": false, "mode": true}, "usage": {"input_tokens": 5405, "output_tokens": 1002, "total_tokens": 6407}}
+{"new_trace_id": "dsqa_smolagents_0788", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 3277, "output_tokens": 866, "total_tokens": 4143}}
+{"new_trace_id": "tablebench_smolagents_0285", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2697, "output_tokens": 876, "total_tokens": 3573}}
+{"new_trace_id": "databench_smolagents_0137", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2214, "output_tokens": 807, "total_tokens": 3021}}
+{"new_trace_id": "databench_smolagents_0226", "score": {"agent": true, "step": true, "mode": false}, "usage": {"input_tokens": 2362, "output_tokens": 1470, "total_tokens": 3832}}
+{"new_trace_id": "simpleqa_verified_magentic-one_0300", "score": {"agent": true, "step": true, "mode": true}, "usage": {"input_tokens": 2595, "output_tokens": 567, "total_tokens": 3162}}
+{"new_trace_id": "scibench_mathchat_0091", "score": {"agent": false, "step": false, "mode": false}, "usage": {"input_tokens": 3147, "output_tokens": 8192, "total_tokens": 11339}}
+{"updated_at": "2026-12-11T08:06:35.469487+00:00", "status": "running", "reason": null, "cohort_count": 1444, "completed_count": 444, "exact_step_numerator": 286, "missing_count": 1000, "actual_spend_usd": 6.7168938, "reserved_liability_usd": 0.0, "ceiling_usd": 50, "attempts": 444}

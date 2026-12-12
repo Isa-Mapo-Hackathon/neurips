@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-11T07:57:55.032363+00:00",
+  "reviewed_head": "80cfee9802d97890d5071416fdd736ba1922e8c5",
+  "observed_max_inflight": 2,
+  "sample_saved": 16,
+  "sample_seconds": 383.7760240239986,
+  "saved_per_minute": 2.5014590279354407,
+  "serial_baseline_saved_per_minute": 2.4915548575080124,
+  "failures": [],
+  "completed_count": 396,
+  "exact_step_numerator": 258,
+  "actual_nusd": 5995942000,
+  "reserved_nusd": 457932800,
+  "active_reservations": 2,
+  "selection": {
+    "saved_per_minute_by_width": {
+      "2": 2.5014590279354407
+    },
+    "next_width": 4,
+    "ramp_complete": false,
+    "selection": "highest observed saved/minute over at least 16 IDs per width"
+  }
+}

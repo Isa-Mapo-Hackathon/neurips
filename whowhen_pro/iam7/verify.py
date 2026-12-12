@@ -89,6 +89,12 @@ def main():
         assert ledger['reserved_nusd'] == sum(e['bound_nusd'] for e in ledger['entries'] if e['state'] != 'settled')
         assert ledger['entries'][0]['charge_nusd'] == 33132400
         assert ledger['attempts'] == len(ledger['entries'])
+        assert summary['durable_admissions'] == ledger['attempts']
+        assert summary['settlements'] == sum(e['state'] == 'settled' for e in ledger['entries'])
+        uncertain = {e['trace_id'] for e in ledger['entries'] if e['state'] != 'settled'}
+        assert set(summary['unknown_outcome_ids']) == uncertain
+        assert set(summary['known_request_error_ids']) == errors - uncertain
+        assert summary['http_attempts'] == len(attempts)
         assert {r['trace_id'] for r in ledger['record_digests']} == set(completed)
         archives = read('publication.json')['continuation_publication']['raw_response_file_sha256']
         for saved in ledger['record_digests']:
@@ -107,7 +113,9 @@ def main():
                 assert math.isclose(use['cost'] * 1e9, charge)
         assert math.isclose(summary['reported_response_cost_usd'] * 1e9, ledger['actual_nusd'])
         assert math.isclose(summary['reserved_liability_usd'] * 1e9, ledger['reserved_nusd'])
-    print(f'PASS: hashes, pinned parser/scorer, {exact}/{len(predictions)} observed, {len(missing)} missing, {len(errors)} errors, usage and budget.')
+    print(f'PASS: hashes, pinned parser/scorer, {exact}/{len(predictions)} observed, '
+          f'{len(missing)} unattempted, {len(summary["unknown_outcome_ids"])} unknown outcomes, '
+          f'{len(summary["known_request_error_ids"])} known request errors, usage and budget.')
 
 
 if __name__ == '__main__':

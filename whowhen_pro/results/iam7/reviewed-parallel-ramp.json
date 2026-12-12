@@ -1,0 +1,52 @@
+{
+  "time": "2026-12-11T08:04:58.864640+00:00",
+  "windows": {
+    "2": {
+      "saved": 16,
+      "seconds": 383.7760240239986,
+      "saved_per_minute": 2.5014590279354407,
+      "observed_max_inflight": 2,
+      "failures": []
+    },
+    "4": {
+      "saved": 16,
+      "seconds": 245.75541481999971,
+      "saved_per_minute": 3.906322880833121,
+      "observed_max_inflight": 4,
+      "failures": []
+    },
+    "8": {
+      "saved": 16,
+      "seconds": 137.43705939800202,
+      "saved_per_minute": 6.985015571527543,
+      "observed_max_inflight": 8,
+      "failures": []
+    }
+  },
+  "selection": {
+    "saved_per_minute_by_width": {
+      "2": 2.5014590279354407,
+      "4": 3.906322880833121,
+      "8": 6.985015571527543
+    },
+    "next_width": 8,
+    "ramp_complete": true,
+    "selection": "highest observed saved/minute over at least 16 IDs per width"
+  },
+  "progress": {
+    "updated_at": "2026-12-11T08:04:17.474074+00:00",
+    "status": "running",
+    "reason": null,
+    "cohort_count": 1444,
+    "completed_count": 428,
+    "exact_step_numerator": 276,
+    "missing_count": 1016,
+    "actual_spend_usd": 6.5549658,
+    "reserved_liability_usd": 0.0,
+    "ceiling_usd": 50,
+    "attempts": 428
+  },
+  "actual_nusd": 6607755000,
+  "reserved_nusd": 228966400,
+  "live_reserved_count": 1
+}

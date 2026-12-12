@@ -1,6 +1,6 @@
-# Continuation controls — paused for admission-race re-review
+# Continuation controls — blocked after Orca restart
 
-Home's hold `msg_5fc447bc5147` is active. The native WSL evaluator exited after draining its admitted calls. There are 380 saved/scored IDs, 250 exact-step matches, USD 5.7019458 settled in the local ledger and zero outstanding liability. The suspension marker remains present. No serial fallback, replacement evaluator or paid request is permitted until Home explicitly clears re-review. Passing tests does not clear that gate.
+The evaluator is stopped with 449 scored responses, 291 exact-step matches, three unknown outcomes and 992 unattempted IDs. Local settled cost is USD 6.7438334 and unresolved liability is USD 0.6868992. The synchronized suspension marker remains set; Home direction is required before any paid continuation. See [README.md](README.md) and `interruption-handoff.json` for the current blocker.
 
 Owner e638 previously authorized continuing the exact existing route under USD 50 cumulative local-ledger accounting, including all earlier charges and uncertain liabilities. Historical provider billing attribution remains provisional. Home later authorized the bounded-concurrency implementation; see [CONCURRENCY.md](CONCURRENCY.md). No model, provider, input, prompt, scorer, temperature, reasoning setting or output-token cap changed.
 
@@ -27,4 +27,4 @@ The regression deterministically holds the admission mutex, queues a caller with
 .venv/bin/python whowhen_pro/iam7/verify.py
 ```
 
-The first historical interruption recovered `kramabench_smolagents_0068` from its already-paid archive; unknown duration remains null. This latest drain needed no recovery and preserved every completed response. Evidence: `admission-hold-reconciliation.json`, `summary.json`, `budget-ledger.json`, and the sanitized admission-race red/green logs.
+The first historical interruption recovered `kramabench_smolagents_0068` from its already-paid archive; unknown duration remains null. The later Orca restart required five additional settled-archive recoveries while three uncertain reservations remained untouched; see `orca-restart-recovery.json`. Evidence: `admission-hold-reconciliation.json`, `summary.json`, `budget-ledger.json`, and the sanitized admission-race red/green logs.

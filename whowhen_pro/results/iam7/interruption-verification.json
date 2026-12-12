@@ -1,0 +1,12 @@
+{
+  "offline_tests": 31,
+  "passed": true,
+  "paid_test_requests": 0,
+  "frozen_cohort_and_prompt_verification": "1444 IDs and all prompt digests matched",
+  "pinned_source_files_verified": 22,
+  "recovery": "five settled archives reparsed/scored and pinned offline; existing bytes and charge ledger unchanged",
+  "runtime_guard_changes": false,
+  "unknown_outcomes_preserved": 3,
+  "reserved_nusd": 686899200,
+  "no_restart": true
+}

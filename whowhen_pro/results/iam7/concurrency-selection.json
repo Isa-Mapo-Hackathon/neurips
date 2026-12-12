@@ -1,1 +1,1 @@
-{"saved_per_minute_by_width": {"2": 5.774866047326339}, "next_width": 4, "ramp_complete": false, "selection": "highest observed saved/minute over at least 16 IDs per width"}
+{"saved_per_minute_by_width": {"2": 2.5014590279354407, "4": 3.906322880833121, "8": 6.985015571527543}, "next_width": 8, "ramp_complete": true, "selection": "highest observed saved/minute over at least 16 IDs per width"}

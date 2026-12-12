@@ -1,0 +1,74 @@
+{
+  "saved_count": 444,
+  "missing_saved_attempts": [
+    {
+      "attempt": 445,
+      "trace_id": "tablebench_smolagents_0528",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6246200,
+      "archive_exists": true
+    },
+    {
+      "attempt": 446,
+      "trace_id": "simpleqa_verified_magentic-one_0399",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5680000,
+      "archive_exists": true
+    },
+    {
+      "attempt": 447,
+      "trace_id": "dabench_smolagents_0207",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 5111000,
+      "archive_exists": true
+    },
+    {
+      "attempt": 448,
+      "trace_id": "dabench_smolagents_0034",
+      "state": "reserved",
+      "bound_nusd": 228966400,
+      "charge_nusd": null,
+      "archive_exists": false
+    },
+    {
+      "attempt": 449,
+      "trace_id": "dabench_smolagents_0188",
+      "state": "reserved",
+      "bound_nusd": 228966400,
+      "charge_nusd": null,
+      "archive_exists": false
+    },
+    {
+      "attempt": 450,
+      "trace_id": "databench_smolagents_0484",
+      "state": "reserved",
+      "bound_nusd": 228966400,
+      "charge_nusd": null,
+      "archive_exists": false
+    },
+    {
+      "attempt": 451,
+      "trace_id": "databench_smolagents_0672",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 6020200,
+      "archive_exists": true
+    },
+    {
+      "attempt": 452,
+      "trace_id": "tablebench_smolagents_0711",
+      "state": "settled",
+      "bound_nusd": 228966400,
+      "charge_nusd": 3882200,
+      "archive_exists": true
+    }
+  ],
+  "actual_nusd": 6743833400,
+  "reserved_nusd": 686899200,
+  "prior_pid": 225805,
+  "process_exited": true,
+  "exclusive_lock_available": true
+}
