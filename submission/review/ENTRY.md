@@ -1,6 +1,6 @@
 # Public artifacts and verification
 
-[Report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/neuneu-c4)
+[Report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/neuneu-c4)
 
 Paper 2601.19831, *Neural Neural Scaling Laws*, Figure 3a. **The full result is inconclusive.** The report covers one predictor seed and six DataDecide C4 sizes. The [trace audit](TRACE-AUDIT.md) describes the dedicated rerun and the external reconstruction steps.
 

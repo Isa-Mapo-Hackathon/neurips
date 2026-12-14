@@ -14,7 +14,7 @@ tags:
 
 Pick a language model size and evaluation task. Move three handles or use the arrow keys on the sliders to forecast accuracy. Reveal the remaining checkpoints to compare your mean absolute error with three stored forecasts. Shuffle to try another curve.
 
-[Play on Hugging Face](https://mapotofu9-neuneu-c4.hf.space/challenge.html) · [Read the report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4)
+[Play on Hugging Face](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Read the report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4)
 
 ## Method and scope
 

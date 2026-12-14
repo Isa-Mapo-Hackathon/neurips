@@ -15,7 +15,7 @@ tags:
 ---
 # Forecasting C4 accuracy from early checkpoints
 
-[Prediction challenge](https://mapotofu9-neuneu-c4.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/neuneu-c4)
+[Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/neuneu-c4)
 
 **Full Figure 3a verdict — Inconclusive.** The released seed-0 NeuNeu predictor had lower mean absolute error than LC-PFN at each of six observable C4 sizes. This covers one held-out family and one predictor seed. The original claim also covers unseen seeds and architectures, five training seeds for neural predictors, Logistic, BNSL, NoLoss and Average. We did not establish the overall ranking or the separation of the ±2σ intervals.
 

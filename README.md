@@ -1,6 +1,6 @@
 # Neural Neural Scaling Laws · C4 reproduction
 
-[Live report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace)
+[Live report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace)
 
 How accurately can early training data predict a language model’s accuracy later in training? We tested two predictors on the same six C4 learning curves for each of 66 tasks. Try making your own forecast in the interactive challenge.
 

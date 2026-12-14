@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Predict the curve · NeuNeu</title>
@@ -30,7 +30,7 @@ section{background:white;border:1px solid #cfdbd6;border-radius:18px;padding:18p
 tr.excluded{background:#fff3d8}
 @media(max-width:640px){#scores{grid-template-columns:1fr 1fr}#scores div{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:space-between}#scores strong{font-size:16px}#numbers{overflow-x:auto}}
 </style>
-<main>
+</head><body><main>
 <header><span class="logo"><svg width="36" height="24" viewBox="0 0 36 24" aria-hidden="true"><path d="M1 21L11 11L17 16L28 4" fill="none" stroke="#087167" stroke-width="4"/><circle cx="30" cy="4" r="4" fill="#ce5518"/></svg> <a href="index.html">← C4 report</a></span> <span>06 SIZES · 66 TASKS</span></header>
 <h1>Can you predict the curve?</h1>
 <p>See how accurate a model is early in training. Sketch what happens next, then compare your forecast with three forecasting methods.</p>
@@ -192,4 +192,4 @@ $('reset').onclick=size.onchange=task.onchange=start;
 start();
 new ResizeObserver(draw).observe(plot);
 </script>
-</html>
+</body></html>

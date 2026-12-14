@@ -10,3 +10,4 @@ section{margin:3rem 0}p{max-width:77ch}figure{margin:1.5rem 0;background:white;b
 #logistic .byline{margin:0 0 .5rem}#logistic tr:last-child{font-weight:700;background:#e5f1ea}#logistic td:nth-child(3){color:var(--teal);font-weight:700}
 
 nav{flex-wrap:wrap}.actions{display:flex;gap:.8rem 1.3rem;align-items:center;flex-wrap:wrap;font-weight:600;font-size:.97rem}.play{background:var(--teal);border-radius:8px;color:white;padding:.75rem 1rem;text-decoration:none}.play:hover{background:#09483e}@media(max-width:540px){.actions{gap:12px 18px;font-size:.92rem}.play{width:100%;text-align:center}.byline{margin-top:2rem}nav{column-gap:14px}}
+main li a{overflow-wrap:anywhere}
