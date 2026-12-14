@@ -1,0 +1,13 @@
+66 tasks
+66 tasks, inference loop 0.704 s
+{'tasks': 66, 'targets': 1518, 'neuneu_macro_pp': 1.823702873755209, 'lc_pfn_macro_pp': 3.230636233805344, 'difference_pp': 1.406933360050135, 'neuneu_micro_pp': 1.823702873755209, 'lc_pfn_micro_pp': 3.230636233805344, 'neuneu_wins': 58, 'ties': 0}
+66 tasks
+66 tasks, inference loop 0.690 s
+{'tasks': 66, 'targets': 2112, 'neuneu_macro_pp': 1.938712310346807, 'lc_pfn_macro_pp': 3.143306422130709, 'difference_pp': 1.2045941117839019, 'neuneu_micro_pp': 1.938712310346807, 'lc_pfn_micro_pp': 3.143306422130709, 'neuneu_wins': 58, 'ties': 0}
+66 tasks
+66 tasks, inference loop 0.679 s
+{'tasks': 66, 'targets': 1056, 'neuneu_macro_pp': 1.7390522882710266, 'lc_pfn_macro_pp': 3.0592732351175616, 'difference_pp': 1.320220946846535, 'neuneu_micro_pp': 1.7390522882710266, 'lc_pfn_micro_pp': 3.0592732351175616, 'neuneu_wins': 60, 'ties': 0}
+66 tasks
+66 tasks, inference loop 0.709 s
+{'tasks': 66, 'targets': 1320, 'neuneu_macro_pp': 2.120344941721065, 'lc_pfn_macro_pp': 2.9236297494865644, 'difference_pp': 0.8032848077654994, 'neuneu_micro_pp': 2.120344941721065, 'lc_pfn_micro_pp': 2.9236297494865644, 'neuneu_wins': 46, 'ties': 0}
+Verified four score tables and summaries and four complete pairs of prediction files

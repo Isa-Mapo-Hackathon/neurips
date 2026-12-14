@@ -1,0 +1,2 @@
+Verified six LM checkpoints, shard, tokenizer, LC-PFN and five parquet hashes
+300M CPU control passed

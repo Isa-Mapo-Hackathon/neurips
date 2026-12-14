@@ -1,0 +1,36 @@
+{
+  "splits": [
+    "test"
+  ],
+  "rows": 8910,
+  "features": {
+    "size": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "task": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "anchor_step": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "step": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "acc_raw": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "neuneu_median": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "lcpfn_median": {
+      "dtype": "float64",
+      "_type": "Value"
+    }
+  }
+}

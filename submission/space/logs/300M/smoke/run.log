@@ -1,0 +1,45 @@
+Using device: cpu
+Loading neural model from ./model/best_model.pt...
+  Parameters: 19,223,917
+Loss file pattern: word_losses*.npy
+Inverse perplexity: enabled (bin_min=0.0, bin_max=1.0)
+Max encoder tokens: 256000
+Tasks to evaluate: ['arc_easy']
+
+Prediction mode: anchored
+  Processing arc_easy...
+
+Saved results to ../../neuneu-runs/brainstorm-20261213T003644Z/smoke/DataDecide-c4-300M_results.json
+Saved predictions to ../../neuneu-runs/brainstorm-20261213T003644Z/smoke/DataDecide-c4-300M_predictions.json
+
+================================================
+SUMMARY (Neural (anchored)): Mean Absolute Error
+================================================
+Task                          MAE         RMSE
+------------------------------------------------
+arc_easy                   0.0152       0.0183
+------------------------------------------------
+Mean                       0.0152       0.0183
+================================================
+
+Evaluation complete. Results saved to ../../neuneu-runs/brainstorm-20261213T003644Z/smoke
+real 2.22
+user 1.13
+sys 0.44
+           575029248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              420533  page reclaims
+                5464  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3062  voluntary context switches
+                5058  involuntary context switches
+         29907629724  instructions retired
+          7408701433  cycles elapsed
+           485819352  peak memory footprint

@@ -1,0 +1,5 @@
+README.md: OK
+data/paired.csv: OK
+expected.json: OK
+schedule.json: OK
+score.py: OK

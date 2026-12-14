@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Predict the curve · NeuNeu</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f5ee;color:#132f32;font:16px/1.4 system-ui;margin:0}
+main{width:min(1040px,94%);margin:2vh auto}header,nav,.row,footer,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,footer,.row{justify-content:space-between}header{border-bottom:1px solid #bbcbc6;padding:8px 0 14px}
+small,header,output{font:600 13px ui-monospace,monospace;letter-spacing:.045em}header{letter-spacing:.12em}
+.logo{display:flex;gap:9px;align-items:center}
+h1{font-size:clamp(31px,4.8vw,58px);letter-spacing:-.055em;line-height:1.08;margin:22px 0 8px}
+p{margin:6px 0 15px}nav{margin:16px 0}button,select{border:1px solid #afbfba;background:white;color:inherit;border-radius:9px;padding:10px 13px;font:600 15px system-ui;cursor:pointer;min-height:44px}
+select{max-width:100%}nav label{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14px;min-width:0}
+nav label+label{flex:1}nav select{min-width:0}button:hover{border-color:#087167;background:#e9f6ef}
+:focus-visible{outline:3px solid #265df3;outline-offset:3px}
+section{background:white;border:1px solid #cfdbd6;border-radius:18px;padding:18px 24px;box-shadow:0 4px 0 #18383c08}
+#plot{display:block;width:100%;height:clamp(222px,33vh,370px);touch-action:none;user-select:none}
+.legend{font-size:14px;font-weight:600}.key:before{content:"";width:24px;display:inline-block;border-top:3px solid var(--c);vertical-align:middle;margin-right:6px}
+.key:nth-child(2):before{border-top-style:dashed}.key:nth-child(4):before{border-top-style:dotted}
+#controls,#scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;margin:12px 0 16px}
+#controls label,#scores div{font-size:14px;font-weight:600}output{float:right;color:#ae4008}input{width:100%;margin:0;height:32px;accent-color:#c45315;cursor:pointer}
+#scores strong{display:block;font-size:25px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}.actions{display:flex;gap:8px}#go{background:#123e3d;color:white;border-color:transparent;padding-inline:22px}#go:hover{background:#076458}
+#hint{flex:1;min-width:220px;font-size:15px}footer,details{font-size:14px;margin-top:14px}summary{cursor:pointer;font-weight:650}a{color:#09645c}table{width:100%;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:4px;border-bottom:1px solid #ddd}
+@media(max-width:640px){header{font-size:11px}h1{margin-top:14px}section{padding:13px 10px}nav{gap:8px;margin:10px 0}nav label{display:block}nav select{display:block;width:100%}#mix{width:44px;padding:0;align-self:end}#mix span{display:none}#plot{height:235px}.legend{font-size:12px;gap:8px}.key:before{width:13px}.row{gap:6px}.actions{width:100%}#go{flex:1}output{display:block;float:none;margin:4px 0}#controls,#scores{margin:8px 0;gap:8px}#scores strong{font-size:20px}small{font-size:11px}main{margin:4px auto}p{font-size:15px}table{font-size:11px}th,td{padding:2px}}
+#scores{grid-template-columns:repeat(4,1fr);gap:8px}
+#advantage{background:#fdf1f6;border-left:3px solid #ac225b;padding:8px 12px;font-size:14px}
+.key:nth-child(5):before{border-top:4px double var(--c)}
+tr.excluded{background:#fff3d8}
+@media(max-width:640px){#scores{grid-template-columns:1fr 1fr}#scores div{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:space-between}#scores strong{font-size:16px}#numbers{overflow-x:auto}}
+</style>
+<main>
+<header><span class="logo"><svg width="36" height="24" viewBox="0 0 36 24" aria-hidden="true"><path d="M1 21L11 11L17 16L28 4" fill="none" stroke="#087167" stroke-width="4"/><circle cx="30" cy="4" r="4" fill="#ce5518"/></svg> NEUNEU / C4</span> <span>06 SIZES · 66 TASKS</span></header>
+<h1>Can you predict the curve?</h1>
+<p>See how accurate a model is early in training. Sketch what happens next, then compare your forecast with three forecasting methods.</p>
+<nav aria-label="Choose a curve">
+<label>Model size <select id="size"></select></label>
+<label>Task <select id="task"></select></label>
+<button id="mix" aria-label="Try a random curve">⤨ <span>Shuffle</span></button>
+</nav>
+<section>
+<div class="row"><div class="legend" id="legend"></div><small id="count"></small></div>
+<svg id="plot" role="img" aria-label="Accuracy by training step. Data table below. Adjust your prediction with the sliders."></svg>
+<div id="controls"></div>
+<div id="scores" hidden></div>
+<p id="advantage" hidden></p>
+<div class="row"><div id="hint" role="status"></div><div class="actions"><button id="reset">Reset</button><button id="go">Reveal results →</button></div></div>
+</section>
+<details><summary>How does forecasting work?</summary>
+<p>Each dot marks a checkpoint, a snapshot of a model during training. Accuracy is the percentage of questions it answers correctly. A model can improve overall while losing accuracy on a particular task.</p>
+<p>We show roughly the first fifth of available checkpoints. LC-PFN uses the early curve and training schedule. NeuNeu also sees how likely the model thinks individual words are at the last visible step. That extra information could distinguish two models with similar early scores. This comparison alone cannot tell us why a predictor wins.</p>
+<p>We connect your three guesses with straight lines and score only checkpoints available to all four players. Mean absolute error (MAE) averages the size of each miss. Predicting 51% when the model scored 47% costs 4 percentage points (pp). Lower is better.</p>
+<p>Logistic learns a separate S-shaped curve for each task from 4,160 non-C4 checkpoints. It converts the model’s measured loss on Pile text at each future step into a predicted accuracy. That gives it information you would have to wait for in practice. The paper used a different validation set, WebOrganizer shard 141.</p><p>On the 8,778 shared targets, NeuNeu averaged 1.93 pp, Logistic 2.48 pp and LC-PFN 3.19 pp. Logistic had lower error than NeuNeu at 90M and 150M. Try changing the size to see whether the same pattern holds for your task.</p><p>In the original two-method study of 8,910 targets across six equally weighted C4 sizes, NeuNeu averaged 1.93 pp versus 3.20 pp for LC-PFN. NeuNeu won 337 of 396 comparisons. One predictor seed and one data family leave the full Figure 3a claim inconclusive.</p></details>
+<details id="numbers"><summary>Checkpoint values</summary><table id="table"></table></details>
+<footer><span>Data from <a href="https://huggingface.co/datasets/allenai/DataDecide-eval-results">AI2 DataDecide</a> · <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a></span><a href="https://arxiv.org/abs/2601.19831v3">Neural Neural Scaling Laws ↗</a></footer>
+</main>
+<script>
+"use strict";
+const dataset=__DATA__;
+const $=id=>document.getElementById(id);
+const size=$('size'), task=$('task'), plot=$('plot');
+const colors=['#123e3d','#bd470b','#6642ca','#047eac','#ac225b'];
+const names=['Actual','You','NeuNeu','LC-PFN','Logistic'];
+const fmt=x=>(x*100).toFixed(1)+'%';
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+let steps,cut,truth,neural,lc,logistic,matched,knots,guess,shown,drag,scale;
+for(const s of Object.keys(dataset))size.add(new Option(s,s));
+size.value='300M';
+for(const key of Object.keys(dataset[size.value].tasks)){
+ const title=key.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase()).replace(/^Arc /,'ARC ').replace(/^Mmlu /,'MMLU · ');
+ task.add(new Option(title,key));
+}
+task.value='arc_easy';
+function start(){
+ const d=dataset[size.value];
+ steps=d.steps;cut=d.cut;
+ [truth,neural,lc,logistic]=d.tasks[task.value];
+ matched=logistic.flatMap((v,i)=>v===null?[]:[i]);
+ $('advantage').hidden=true;$('advantage').textContent='';
+ shown=false; drag=null;
+ knots=[cut-1,...[1,2,3].map(k=>cut-1+Math.round((steps.length-cut)*k/3))];
+ guess=knots.map(()=>truth[cut-1]);
+ $('controls').hidden=false;$('scores').hidden=true;$('scores').replaceChildren();
+ $('controls').innerHTML=knots.slice(1).map((i,j)=>'<label>Step '+steps[i].toLocaleString('en-US')+' <output></output><input type="range" min="0" max="1000" aria-label="Predicted accuracy at step '+steps[i]+'"></label>').join('');
+ sliders().forEach((el,j)=>el.oninput=()=>{guess[j+1]=+el.value/1000;draw()});
+ $('go').textContent='Reveal results →';
+ $('reset').textContent='Reset';
+ $('hint').textContent='Drag the three orange points or adjust the sliders. A flat line predicts no change.';
+ draw();
+}
+function sliders(){return [...document.querySelectorAll('input')]}
+function predict(i){
+ const j=knots.findIndex(k=>k>=i);
+ if(!j)return guess[0];
+ const t=(steps[i]-steps[knots[j-1]])/(steps[knots[j]]-steps[knots[j-1]]);
+ return guess[j-1]+t*(guess[j]-guess[j-1]);
+}
+function draw(){
+ const w=plot.clientWidth,h=plot.clientHeight,L=42,R=w-19,B=h-40,T=37;
+ const x=i=>L+(R-L)*(steps[i]-steps[0])/(steps.at(-1)-steps[0]);
+ const prefix=truth.slice(0,cut), last=prefix.at(-1);
+ const values=shown?[...truth,...neural,...lc,...logistic.filter(v=>v!==null),...guess]:[...prefix,...guess];
+ const low=Math.floor(Math.min(...values,last-.12)*10)/10;
+ const high=Math.ceil(Math.max(...values,last+.12)*10)/10;
+ if(drag===null)scale=[Math.max(0,low),Math.min(1,high)];
+ const [lo,hi]=scale,y=v=>B-(v-lo)*(B-T)/(hi-lo);
+ plot.coords={x,y,inv:p=>clamp(lo+(B-p)*(hi-lo)/(B-T),0,1)};
+ const anchor=x(cut-1);
+ const user=steps.map((_,i)=>predict(i));
+ const lines=[shown?truth:prefix,user.slice(cut-1),[last,...neural],[last,...lc],[null,...logistic]];
+ const shownNames=shown?names:['Observed','Your forecast'];
+ $('legend').innerHTML=shownNames.map((n,j)=>'<span class="key" style="--c:'+colors[j]+'">'+n+'</span>').join('');
+ $('count').textContent=cut+' observed · '+(shown?matched.length+' scored':(steps.length-cut)+' hidden');
+ const label=(a,b,s,align='middle')=>'<text x="'+a+'" y="'+b+'" text-anchor="'+align+'" fill="#45635f" font-size="12">'+s+'</text>';
+ let svg='<rect x="'+anchor+'" y="'+T+'" width="'+(R-anchor)+'" height="'+(B-T)+'" fill="'+(shown?'#f2f6f6':'#fff6e9')+'"/>';
+ svg+=label(L,22,'Accuracy','start')+label(R,22,shown?'Forecast period':'Your turn →','end');
+ for(let k=0;k<=4;k++){
+  const v=lo+k*(hi-lo)/4,p=y(v);
+  svg+='<path stroke="#dce5e3" d="M'+L+' '+p+'H'+R+'"/>'+label(L-6,p+4,+(v*100).toFixed(1)+'%','end');
+ }
+ svg+='<path stroke="#829792" stroke-dasharray="3 4" d="M'+anchor+' '+T+'V'+B+'"/>';
+ svg+=(anchor-L>62?label(L,B+18,steps[0],'start'):'')+label(anchor,B+18,steps[cut-1])+label(R,B+18,steps.at(-1),'end')+label((L+R)/2,h-2,'Training step');
+ for(const j of shown?[3,2,1,0]:[0,1]){
+  const points=lines[j].map((v,i)=>[x(i+(j?cut-1:0)),y(v)]);
+  svg+='<polyline fill="none" stroke="'+colors[j]+'" stroke-width="'+(j===0?3:2.5)+'" stroke-linejoin="round" stroke-dasharray="'+['none','7 4','none','2 3'][j]+'" points="'+points.join(' ')+'"/>';
+  if(!j)for(const [a,b] of points)svg+='<circle cx="'+a+'" cy="'+b+'" r="3.2" fill="'+colors[j]+'"/>';
+ }
+ if(!shown)sliders().forEach((el,j)=>{
+  const v=guess[j+1];
+  el.value=Math.round(v*1000);el.setAttribute('aria-valuetext',fmt(v));
+  el.previousElementSibling.textContent=fmt(v);
+  svg+='<circle cx="'+x(knots[j+1])+'" cy="'+y(v)+'" r="8" stroke="#bd470b" stroke-width="4" fill="white" style="cursor:ns-resize"/>';
+ });
+ if(shown){
+  let path='';
+  logistic.forEach((v,i)=>{
+   const a=x(cut+i);
+   if(v===null){
+    svg+='<path stroke="#976620" d="M'+(a-3)+' '+(B-6)+'l6 6m0 -6l-6 6"/>';
+    return;
+   }
+   path+=(i && logistic[i-1]!==null?'L':'M')+a+' '+y(v);
+   svg+='<rect width="5" height="5" x="'+(a-2.5)+'" y="'+(y(v)-2.5)+'" fill="'+colors[4]+'"/>';
+  });
+  svg+='<path data-series="logistic" d="'+path+'" fill="none" stroke="'+colors[4]+'" stroke-width="2"/>';
+ }
+ plot.innerHTML=svg;
+ $('table').innerHTML='<thead><tr><th>Step</th>'+shownNames.map(n=>'<th>'+n+'</th>').join('')+'</tr></thead><tbody>'+lines[0].map((v,i)=>'<tr'+(shown&&logistic[i-cut]===null?' class="excluded"':'')+'><td>'+steps[i]+'</td><td>'+fmt(v)+'</td>'+(shown?[user[i],neural[i-cut],lc[i-cut],logistic[i-cut]].map(t=>'<td>'+(i<cut?'—':t===null?'Skipped':fmt(t))+'</td>').join(''):'<td>—</td>')+'</tr>').join('')+'</tbody>';
+}
+function move(e){
+ if(drag===null||e.pointerId!==drag.id)return;
+ guess[drag.j]=Math.round(1000*plot.coords.inv(e.clientY-plot.getBoundingClientRect().top))/1000;
+ draw();
+}
+plot.onpointerdown=e=>{
+ if(shown||drag!==null)return;
+ const px=e.clientX-plot.getBoundingClientRect().left;
+ if(px<plot.coords.x(cut-1))return;
+ const distance=j=>Math.abs(plot.coords.x(knots[j])-px);
+ drag={id:e.pointerId,j:[1,2,3].sort((a,b)=>distance(a)-distance(b))[0]};
+ plot.setPointerCapture(e.pointerId);move(e);
+};
+plot.onpointermove=move;
+plot.onlostpointercapture=()=>{drag=null;draw()};
+function reveal(){
+ shown=true;drag=null;
+ const actual=truth.slice(cut);
+ const errors=[actual.map((_,i)=>predict(i+cut)),neural,lc,logistic].map(arr=>
+  100*matched.reduce((s,i)=>s+Math.abs(arr[i]-actual[i]),0)/matched.length);
+ $('scores').innerHTML=errors.map((v,i)=>'<div style="color:'+colors[i+1]+'">'+names[i+1]+'<strong>'+v.toFixed(2)+' pp</strong></div>').join('');
+ $('controls').hidden=true;$('scores').hidden=false;
+ const best=errors.indexOf(Math.min(...errors));
+ $('advantage').hidden=false;
+ $('advantage').textContent='Logistic gets an extra clue. It sees measured Pile loss at each future step. Lower loss means the model predicts text better.'+
+ (matched.length<actual.length?' × marks steps 11,250 and 22,500. No loss was available, so everyone skips both.':'');
+ const misses=matched.map(i=>predict(i+cut)-actual[i]);
+ const worst=misses.reduce((a,b,i)=>Math.abs(b)>Math.abs(misses[a])?i:a,0);
+ const gap=misses[worst];
+ $('hint').textContent=['You were','NeuNeu was','LC-PFN was','Logistic was'][best]+' closest. Scores are average misses in percentage points (pp). Your biggest miss was '+(100*Math.abs(gap)).toFixed(1)+' pp too '+(gap>0?'high':'low')+' at step '+steps[cut+matched[worst]].toLocaleString('en-US')+'.';
+ $('go').textContent='Next curve →';$('reset').textContent='Retry';
+ draw();
+}
+function shuffle(){
+ const n=task.length, k=size.selectedIndex*n+task.selectedIndex;
+ const next=(k+1+Math.floor(Math.random()*(n*size.length-1)))%(n*size.length);
+ size.selectedIndex=Math.floor(next/n);task.selectedIndex=next%n;start();
+}
+$('go').onclick=()=>shown?shuffle():reveal();
+$('mix').onclick=shuffle;
+$('reset').onclick=size.onchange=task.onchange=start;
+start();
+new ResizeObserver(draw).observe(plot);
+</script>
+</html>

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "config.json": {
+      "uri": "https://huggingface.co/allenai/DataDecide-dclm-baseline-90M/resolve/09d5cebfc8ca2b66af1e4099dcfecdd87d36fb9f/config.json",
+      "bytes": 1277,
+      "sha256": "20cec200b0caf1cd2fae923e472278e6f409172477574e9ed115f054ee0762bf"
+    },
+    "model.safetensors": {
+      "uri": "https://huggingface.co/allenai/DataDecide-dclm-baseline-90M/resolve/09d5cebfc8ca2b66af1e4099dcfecdd87d36fb9f/model.safetensors",
+      "bytes": 498039920,
+      "sha256": "3fd7373f7fb7883d9ddcb66086182b2b235cf44b624200d90f32daaa5190fdda"
+    }
+  },
+  "seconds": 9.781259125011275
+}

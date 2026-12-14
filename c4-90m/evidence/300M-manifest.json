@@ -1,0 +1,88 @@
+{
+  "repo": "allenai/DataDecide-c4-300M",
+  "default_steps": {
+    "0": "57ca562dfa9721619a3660e4d0df9c6ff6de5281",
+    "1250": "bc9bc8e68e2f53e73b63349997875c0165d0966a",
+    "2500": "d3cbeb0d93de049698ee6440c2028647fb2b0a84",
+    "3750": "e9a36063e311af7016275db70e8838cb3ff511b4",
+    "5000": "defd15846c2c066531406dd61fd38469fb211c0a",
+    "6250": "4ec341294f80dcb772e2f87b339bf3d4d0c8b0d1",
+    "7500": "4bd0432b4b0f1e5cdb8a4b9b687efeedec499f39",
+    "8750": "8a5b7b6a3d3fbf64a083d44d3f37726b7fdd0da7",
+    "10000": "6c7c5c708d1bd74c26737da79bee9ca9f826536c",
+    "11250": "da52241046686072e7b889cfcd9b0f20a14ac055",
+    "12500": "c6756d2e3569ed8217263a80d033bce837db73f7",
+    "13750": "bc0e3d8e891ccc511e1f8aca1e99dd6e5a366570",
+    "15000": "3aefeba9764ab2dbb0f18c84bec49c4703248230",
+    "16250": "e4d939546db0bfe087bf16292aba8cec6f5f15d8",
+    "17500": "06db88dd3f5d3fd2f07bb411eccd8e51788517fb",
+    "18750": "c0a6deb78f9d4c9367b7ad7660f1073d98e56cb4",
+    "20000": "47f415a066f6e4bba79a6f036bf09511f4844ee8",
+    "21250": "4d99eba89f9e578788272f18b4c6e6c349b80b6b",
+    "22500": "a49dd05d2f4ea4f62db2cdde21c4d44e2ffd3d58",
+    "23750": "6e6be786b70cc1547a2523593e6e3db93281c479",
+    "25000": "7caaf63bf5f1e9edb09fa7840438621e470ac673",
+    "26250": "ef9d5b8242920e5b977bca194e8234f639b7ddcf",
+    "27500": "61df7a53ad272db391e22e20a172637072df79d0",
+    "28750": "3f4f04ccca23fd733fa45858a7b0c7b8955e0ac5",
+    "30000": "6dc8f6f31f6cb9567f675d3df02c7a99d419bbac",
+    "31250": "7bbd466395bed43162a0122d9aa7cf8f0234e22b",
+    "32500": "50a9af229c7cdedc47ec77faaeb41c8cbdcdfaad",
+    "33750": "031c4f90c9640d7eca5665cca80ae6757c354391",
+    "35000": "8e592d70858f19204c5cc7c4fa1f73cfd7185682",
+    "36250": "6e623a829eba4afb102b2b4325d0325a8f73fc93",
+    "37500": "0647f108cc118986c71ca3c60140fe123e05dc8a",
+    "38750": "8fef392a8e50481f965650bb60862853e5612dab",
+    "40000": "f52ef543f1131f1337a8e22fa2e65998f4b912e3",
+    "41250": "27447c60556f60b48927c40607ad3ee739313f83",
+    "42500": "1fdaf6b9539d318652897c373119425313ffd904",
+    "43750": "84da8d4c1d6b037677b41785e11bc008e709eb50",
+    "45000": "20c69e5f69524ed87b7a959a9a5430be6ed845e0",
+    "45787": "98b44c1a11461fa42498ea88dcb8f5635c16cfcb"
+  },
+  "anchor": 10000,
+  "files": {
+    "config.json": {
+      "uri": "https://huggingface.co/allenai/DataDecide-c4-300M/resolve/6c7c5c708d1bd74c26737da79bee9ca9f826536c/config.json",
+      "bytes": 1278,
+      "sha256": "a0104f691ec7a7f6ccd3fb94aa55f4da01e5f5d74e38776825d1dcb3a81c67cd"
+    },
+    "model.safetensors": {
+      "uri": "https://huggingface.co/allenai/DataDecide-c4-300M/resolve/6c7c5c708d1bd74c26737da79bee9ca9f826536c/model.safetensors",
+      "bytes": 1485978864,
+      "sha256": "419e1ab7db09422c15681537d794f09c294dfcb56e2fd632ae49cb0f08485a17"
+    },
+    "data/train/datadecide_subset/val/val_00000141_tokens.npy": {
+      "uri": "https://media.githubusercontent.com/media/michahu/neuneu/e57a940682c4f8bccf0137ac41bde39a82dbb6d8/data/train/datadecide_subset/val/val_00000141_tokens.npy",
+      "bytes": 71664800,
+      "sha256": "1615235ef8e45c22983079f7780eedfac9fb1e0ac2c4b557ff08d4d08f5d0b6d"
+    },
+    "data/train/datadecide_subset/val/val_00000141_boundaries.npy": {
+      "uri": "https://media.githubusercontent.com/media/michahu/neuneu/e57a940682c4f8bccf0137ac41bde39a82dbb6d8/data/train/datadecide_subset/val/val_00000141_boundaries.npy",
+      "bytes": 103712,
+      "sha256": "7a7c0a490d438e45c16f809d9ec1a5a78cf008c34341feba695611c32717b292"
+    },
+    "data/DataDecide-c4-300M/step10000-seed-default/eval_losses_shard_00000141.npy": {
+      "uri": "https://media.githubusercontent.com/media/michahu/neuneu/e57a940682c4f8bccf0137ac41bde39a82dbb6d8/data/DataDecide-c4-300M/step10000-seed-default/eval_losses_shard_00000141.npy",
+      "bytes": 28934528,
+      "sha256": "ab638dbfc42a4dcede1aefcfadb56d61573890895b20f193fa513a5bc884a281"
+    }
+  },
+  "tokenizer": {
+    "tokenizer.json": {
+      "uri": "https://huggingface.co/allenai/OLMo-1B/resolve/344d48f1ef038097ed9471da33ddf2721e59f474/tokenizer.json",
+      "bytes": 2115113,
+      "sha256": "9ad33b4b39a9f83973c3f8c42a01948dd5b877a28ac9a5356956c4ff4ed0b714"
+    },
+    "tokenizer_config.json": {
+      "uri": "https://huggingface.co/allenai/OLMo-1B/resolve/344d48f1ef038097ed9471da33ddf2721e59f474/tokenizer_config.json",
+      "bytes": 5492,
+      "sha256": "2076c0f5842818df6372ac9699df1056cee7a44e01650677599e0d1d57de5755"
+    },
+    "special_tokens_map.json": {
+      "uri": "https://huggingface.co/allenai/OLMo-1B/resolve/344d48f1ef038097ed9471da33ddf2721e59f474/special_tokens_map.json",
+      "bytes": 65,
+      "sha256": "b77491e270c6fcc5b2ecf22370f7318a6a18d3cabea09ba7bab92e9bf12656c2"
+    }
+  }
+}

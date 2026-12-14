@@ -1,0 +1,37 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+mapping {'n': 256000, 'n_nan': 0, 'mae': 1.863631041487679e-08, 'p99': 9.5367431640625e-07, 'max': 1.52587890625e-05}
+You are using a model of type hf_olmo to instantiate a model of type olmo. This is not supported for all configurations of models and can yield errors.
+2026-12-12 19:19:06,571 - INFO - Initializing model parameters...
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 36.91it/s]
+document 1, tokens 1024
+document 101, tokens 58121
+document 201, tokens 115933
+document 301, tokens 177252
+document 401, tokens 230995
+document 501, tokens 285353
+document 601, tokens 348312
+{'size': '1B', 'device': 'mps', 'lm_documents': 624, 'word_mapping_documents': 498, 'tokens_forwarded': 362933, 'sampled_metal_driver_peak_bytes': 9585623040, 'word_mapping_control': {'n': 256000, 'n_nan': 0, 'mae': 1.863631041487679e-08, 'p99': 9.5367431640625e-07, 'max': 1.52587890625e-05}}
+real 306.73
+user 19.33
+sys 11.81
+           673742848  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              204724  page reclaims
+              324822  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               43272  voluntary context switches
+              322517  involuntary context switches
+        416028352674  instructions retired
+        127410979576  cycles elapsed
+         11624663848  peak memory footprint

@@ -1,0 +1,29 @@
+{
+  "cli_exit": 0,
+  "helper_exit": 0,
+  "paired_rows": 8910,
+  "task_size_pairs": 396,
+  "wins": 337,
+  "ties": 0,
+  "neuneu_pp": 1.9284709087300551,
+  "lcpfn_pp": 3.1964792394483967,
+  "six_predictor_pairs": true,
+  "paired_sha256": "d1de8f83a0f16c301178ba8c206b63b5c7be8cc959ba5ded05ad7d7ed70856df",
+  "weight_sha256": {
+    "neuneu": "05be3a844f056d14a10d3ce05778e8aec512e3b618c45367392d0efc09c5ea4f",
+    "lcpfn": "195df6bafff54addf3535ceb15944d1f6d48924221911f7b48517dab2e0e7b84"
+  },
+  "archives_sha256": {
+    "space-review.tar.gz": "e77d834e36edbb3ceef1163a0f495a98a77187e467e259b2e689ca8c7109f289",
+    "open-artifact-review.tar.gz": "3d2792acefd2306086baec188de104c274383b5289238954a309b1447a14f9d8"
+  },
+  "payloads_verified": {
+    "space": 128,
+    "dataset": 5
+  },
+  "inference_seconds": 122.58,
+  "maximum_rss_bytes": 573603840,
+  "started_utc": "2026-12-13T06:29:44Z",
+  "ended_utc": "2026-12-13T06:32:20Z",
+  "full_figure": "Inconclusive"
+}

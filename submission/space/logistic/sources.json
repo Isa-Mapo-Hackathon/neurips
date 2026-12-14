@@ -1,0 +1,27 @@
+[
+  {
+    "uri": "https://huggingface.co/datasets/allenai/DataDecide-ppl-results/resolve/c4a9fa360a0c8351e71f3ede04dd165995fab68c/data/train-00000-of-00001.parquet",
+    "bytes": 2030850,
+    "sha256": "dda83054c20f9a378db63d48baf094b1d73ad5fa4b3af5e30768bff0ccd00886"
+  },
+  {
+    "uri": "https://huggingface.co/datasets/allenai/DataDecide-eval-results/resolve/9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00000-of-00004.parquet",
+    "bytes": 177076112,
+    "sha256": "c745c956fdbeeb6c77d0bfe83c7e05392ec7bd4c1ad2fe1687c45d3a299304b4"
+  },
+  {
+    "uri": "https://huggingface.co/datasets/allenai/DataDecide-eval-results/resolve/9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00001-of-00004.parquet",
+    "bytes": 166722164,
+    "sha256": "8b877cbc1fcdecc2f15c49080421352565788cceb3b22b564321b016c56455d0"
+  },
+  {
+    "uri": "https://huggingface.co/datasets/allenai/DataDecide-eval-results/resolve/9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00002-of-00004.parquet",
+    "bytes": 165698553,
+    "sha256": "3b2db4aca29e1dbeecaaf185e05cd72b2e741e9e31bbdb6e9abd3d514885d636"
+  },
+  {
+    "uri": "https://huggingface.co/datasets/allenai/DataDecide-eval-results/resolve/9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00003-of-00004.parquet",
+    "bytes": 183828635,
+    "sha256": "0abd307c85707ad6f79bcc6a5b7e7ad9208ce0f71879ee37f77900b585e313b7"
+  }
+]

@@ -1,0 +1,33 @@
+neuneu.log
+lcpfn.log
+neuneu.log
+lcpfn.log
+neuneu.log
+lcpfn.log
+neuneu.log
+lcpfn.log
+neuneu.log
+lcpfn.log
+neuneu.log
+lcpfn.log
+{"neuneu_pp": 1.9284709087300551, "lcpfn_pp": 3.1964792394483967, "difference_pp": 1.2680083307183418} 8910 paired targets
+real 117.65
+user 91.93
+sys 52.63
+           573587456  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            45425181  page reclaims
+                 116  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  37  voluntary context switches
+              865193  involuntary context switches
+          1942205842  instructions retired
+           437969860  cycles elapsed
+            14238104  peak memory footprint

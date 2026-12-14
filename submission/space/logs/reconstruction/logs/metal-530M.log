@@ -1,0 +1,12 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+mapping {'n': 256000, 'n_nan': 0, 'mae': 1.863631041487679e-08, 'p99': 9.5367431640625e-07, 'max': 1.52587890625e-05}
+You are using a model of type hf_olmo to instantiate a model of type olmo. This is not supported for all configurations of models and can yield errors.
+2026-12-13 16:34:50,176 - INFO - Initializing model parameters...
+document 1, tokens 1024
+document 101, tokens 58121
+document 201, tokens 115933
+document 301, tokens 177252
+document 401, tokens 230995
+document 501, tokens 285353
+document 601, tokens 348312
+{'size': '530M', 'device': 'mps', 'lm_documents': 624, 'word_mapping_documents': 498, 'tokens_forwarded': 362933, 'sampled_metal_driver_peak_bytes': 6434734080, 'word_mapping_control': {'n': 256000, 'n_nan': 0, 'mae': 1.863631041487679e-08, 'p99': 9.5367431640625e-07, 'max': 1.52587890625e-05}}

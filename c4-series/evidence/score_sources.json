@@ -1,0 +1,65 @@
+[
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00000-of-00004.parquet",
+    "groups_read": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ],
+    "matched_rows": 2046
+  },
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00001-of-00004.parquet",
+    "groups_read": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246
+    ],
+    "matched_rows": 4224
+  },
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00002-of-00004.parquet",
+    "groups_read": [
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "matched_rows": 2772
+  },
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00003-of-00004.parquet",
+    "groups_read": [
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "matched_rows": 1452
+  }
+]

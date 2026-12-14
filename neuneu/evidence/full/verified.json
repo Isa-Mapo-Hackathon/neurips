@@ -1,0 +1,14 @@
+{
+  "tasks": 66,
+  "excluded": [],
+  "targets": 1848,
+  "macro_mae_pp": 2.027435277199208,
+  "micro_mae_pp": 2.0274352771992086,
+  "max_author_diff_pp": 0.0,
+  "manual_first": {
+    "step": 11250,
+    "median": 0.47730717062950134,
+    "accuracy": 0.47474747474747475,
+    "absolute_error_pp": 0.25596958820265914
+  }
+}

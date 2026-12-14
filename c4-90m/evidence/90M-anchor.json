@@ -1,0 +1,13 @@
+{
+  "size": "90M",
+  "lm_documents": 624,
+  "word_mapping_documents": 498,
+  "tokens_forwarded": 362933,
+  "word_mapping_control": {
+    "n": 256000,
+    "n_nan": 0,
+    "mae": 1.863631041487679e-08,
+    "p99": 9.5367431640625e-07,
+    "max": 1.52587890625e-05
+  }
+}

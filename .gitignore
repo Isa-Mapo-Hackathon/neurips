@@ -1,0 +1,22 @@
+# Local language-model inputs, predictor weights and development environments
+*.npy
+*.npy.gz
+*.npz
+*.pt
+*.pt.gz
+*.safetensors
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# The public Pythia source fingerprint and retrieval URL are in pythia_index.json.
+/neuneu/evidence/pythia_zero_shot.json.gz
+
+# Session exports and owner-only review material
+*.jsonl
+.env
+.env.*
+/private/
+/original/
+/candidate/
