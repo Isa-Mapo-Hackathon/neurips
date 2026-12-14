@@ -1,6 +1,6 @@
 # Neural Neural Scaling Laws · C4 reproduction
 
-[Live report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Compare two tasks](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Make a forecast](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html#forecast) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace)
+[Live report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Best Explainer reflection](submission/space/personal-takeaway.md) · [Compare two tasks](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Make a forecast](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html#forecast) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace)
 
 How accurately can early training data predict a language model’s accuracy later in training? We compared NeuNeu, Logistic and LC-PFN across the same six C4 sizes and 66 tasks. The interactive explainer begins with two tests where the same model gets the same rounded score. Choose what happens next, then draw your own forecast and compare it with all three methods.
 
