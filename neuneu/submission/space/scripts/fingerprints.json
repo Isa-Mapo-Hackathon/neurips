@@ -1,0 +1,26 @@
+{
+  "90M": {
+    "anchor_sha256": "794f4efbc72514fa31e5ff308dfa101b4a423316aacfe9bd25083ef1d8887db4",
+    "schedule_sha256": "e1d929584b07956a788fba3ce73604ae7e675b56c24246e668f0bad917e74a2f"
+  },
+  "150M": {
+    "anchor_sha256": "c3f3c7688a2e469c9648753a663f3bcd99e33a0268ec85a12f937a50d20414be",
+    "schedule_sha256": "4dc73c4ba6fded1510fdaf4845fff78cab55899241d95e2025e8a97d8d215a16"
+  },
+  "300M": {
+    "anchor_sha256": "a7989d5dd746c5d1b04b315ffaf4ef14809ea2be8704003f888fa460fc5ca4f3",
+    "schedule_sha256": "9a02d496799034ffa643f4c122af76c71f6d9954c1f324f5be8a6146fd4e6ddd"
+  },
+  "530M": {
+    "anchor_sha256": "ff4523d4c4edbf0f6fe3b9736489397a15f68ec5d00f044984764783c5612a5a",
+    "schedule_sha256": "f9bc473f80b1bda32a4b4cf358b26ba6c1fa58e817cf0e1b43aea8f2852224cf"
+  },
+  "750M": {
+    "anchor_sha256": "d427c3fb03e93b249621066591f4e09c4481da9ca1b19ce7bb67348ea323778d",
+    "schedule_sha256": "dea2e8d0ebe18e623d7c42c9fee8fc9faf1124f73070044ea363033bd361eef9"
+  },
+  "1B": {
+    "anchor_sha256": "d75514161ea770018685b4d33b37013f1c8413ec9527cc51d66b97abde982bce",
+    "schedule_sha256": "3cac18cb38df6190cd841bf32a46ae5e6b8e41397232305b38570f3cca6bc10b"
+  }
+}

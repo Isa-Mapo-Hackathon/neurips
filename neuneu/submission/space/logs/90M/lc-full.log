@@ -1,0 +1,21 @@
+66 tasks, inference loop 0.679 s
+real 1.09
+user 0.99
+sys 3.14
+           224837632  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              347805  page reclaims
+                2578  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 621  voluntary context switches
+               44676  involuntary context switches
+         16081609670  instructions retired
+         16032618340  cycles elapsed
+           174949000  peak memory footprint

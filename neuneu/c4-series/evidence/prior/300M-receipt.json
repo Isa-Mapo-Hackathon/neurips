@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-13T00:49:57.325977+00:00",
+  "archive": "neuneu-figure3a-local.tar.gz",
+  "archive_bytes": 271065,
+  "archive_sha256": "635935340d98d915086dada7e9c40416b6fef8faea2e589574b5a48be7a6f16c",
+  "extraction": "extracted",
+  "output": "verified-run",
+  "checked_payloads": 32,
+  "verified": [
+    "offline replay matched archived CSV and JSON byte for byte",
+    "69 pinned input hashes matched",
+    "all NeuNeu prediction records exactly matched",
+    "all LC-PFN forecast CSV rows matched byte for byte",
+    "fresh paired table and aggregate matched byte for byte"
+  ],
+  "fresh_neuneu_wall_s": 60.4806,
+  "fresh_neuneu_peak_rss_bytes": 575291392,
+  "result": {
+    "tasks": 66,
+    "targets": 1848,
+    "neuneu_mae_pp": 2.027435277199208,
+    "lcpfn_mae_pp": 3.219179444640798,
+    "delta_pp": 1.19174416744159,
+    "neuneu_wins": 56
+  }
+}

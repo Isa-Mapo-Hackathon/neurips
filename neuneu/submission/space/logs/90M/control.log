@@ -1,0 +1,42 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+Traceback (most recent call last):
+  File "$REPO/c4-90m/anchor.py", line 91, in <module>
+    main()
+  File "$REPO/c4-90m/anchor.py", line 60, in main
+    np.testing.assert_array_equal(word_bounds,ref_bounds[:n+1])
+  File "$AUTHOR/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1061, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "$AUTHOR/.venv/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 926, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 493 / 499 (98.8%)
+Max absolute difference among violations: 241
+Max relative difference among violations: 0.00106324
+ ACTUAL: array([     0,    611,    677,    814,   1120,   1396,   1503,   1892,
+         2053,   2117,   3109,   3537,   4965,   5411,   5656,   5810,
+         5962,   6344,   7248,   7421,   7724,   8078,   8556,   9076,...
+ DESIRED: array([     0,    611,    677,    814,   1120,   1396,   1504,   1893,
+         2055,   2119,   3111,   3539,   4968,   5414,   5659,   5813,
+         5966,   6348,   7253,   7426,   7729,   8083,   8561,   9081,...
+real 7.13
+user 6.06
+sys 0.41
+           297172992  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               20406  page reclaims
+                3359  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2788  voluntary context switches
+                2518  involuntary context switches
+        206635731958  instructions retired
+         30007430152  cycles elapsed
+           199508736  peak memory footprint

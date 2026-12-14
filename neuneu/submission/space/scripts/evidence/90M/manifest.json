@@ -1,0 +1,43 @@
+{
+  "repo": "allenai/DataDecide-c4-90M",
+  "default_steps": {
+    "0": "1d1981b056e8dcf5d444c44ad7b34dd2db01c0f4",
+    "1250": "bb435031642fccf36ef9e619572cc1b36b081a4f",
+    "2500": "a8630c0c78d431741c71149122655844ac6e6a34",
+    "3750": "0642aa964c948372a619054b24d2373bb024422d",
+    "5000": "3d5fa2c7dcac3a569db97f3d89191b7f8c2f981d",
+    "6250": "81509731c5dfdf9a159b75ec8ddbcf499c74a7ba",
+    "7500": "5e124c213f9268a87c67bf06cba09cb5798e097c",
+    "8750": "e6f6c5f3a76122916083b6d5ab8b4fde8a000b0a",
+    "10000": "b92bf239c1475773379c57a19af22f48a3e080f8",
+    "11250": "3af8229a17e30e9e727d610ff623895e97885296",
+    "12500": "5965e91cc9dcc6f2f60aa186d903d14b393fbbf7",
+    "13750": "431528998420b64bae67c52ecf9747ea3c458728",
+    "15000": "9a553c2fb8d90efaf398924f4736c0058b9d3d41",
+    "16250": "be4eeeca30ae93e4528d1e31ccdeff041397f574",
+    "17500": "dea3b1a2bb0be86a220bfc0efca2054fd4e08dc5",
+    "18750": "1daafe4e3b5966945de4d85513c50a5dc8fe351e",
+    "20000": "fec6973dafee671c7ef7aac94a09521d03243115",
+    "21250": "a3647190b711b5cfe96cc8b33e4793f612f3ac2d",
+    "22500": "cbb4b29c7a25847e7fe799f211556b0ca238dd86",
+    "23750": "172ef64ff59bdec8a6d65e5f2fde2c547cb51de4",
+    "25000": "2e3eadd88605a0dcff68600224d5109957e4ce48",
+    "26250": "fca9a2a3f3f44f66e8f770e30ec31c9362939583",
+    "27500": "5121bbbeeb7c21439b1320653356a148c3855793",
+    "28750": "66c1f148a5d83773fb7062a2dbfec5dba9ad6644",
+    "29901": "2e612c115480fa22d56ab35f1b7468a686c32ad9"
+  },
+  "anchor": 7500,
+  "files": {
+    "config.json": {
+      "uri": "https://huggingface.co/allenai/DataDecide-c4-90M/resolve/5e124c213f9268a87c67bf06cba09cb5798e097c/config.json",
+      "bytes": 1277,
+      "sha256": "20cec200b0caf1cd2fae923e472278e6f409172477574e9ed115f054ee0762bf"
+    },
+    "model.safetensors": {
+      "uri": "https://huggingface.co/allenai/DataDecide-c4-90M/resolve/5e124c213f9268a87c67bf06cba09cb5798e097c/model.safetensors",
+      "bytes": 498039920,
+      "sha256": "03f075cb4f6a2e244541b33a619d8c61bd79217491274b78500976dccd8d9bf0"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "tokenizer.json": {
+    "uri": "https://huggingface.co/EleutherAI/gpt-neox-20b/resolve/c292233c833e336628618a88a648727eb3dff0a7/tokenizer.json",
+    "bytes": 2113710,
+    "sha256": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+  },
+  "tokenizer_config.json": {
+    "uri": "https://huggingface.co/EleutherAI/gpt-neox-20b/resolve/c292233c833e336628618a88a648727eb3dff0a7/tokenizer_config.json",
+    "bytes": 156,
+    "sha256": "6c50f7b37042a059c71a347be27bc53cc4fcb0f6c8166b00712f3937c91e6bc7"
+  },
+  "special_tokens_map.json": {
+    "uri": "https://huggingface.co/EleutherAI/gpt-neox-20b/resolve/c292233c833e336628618a88a648727eb3dff0a7/special_tokens_map.json",
+    "bytes": 90,
+    "sha256": "c0b3c279b6ecdb71996a86ffb4d4ab94dfdb5df95f00bac9515688faef2ff5dd"
+  }
+}

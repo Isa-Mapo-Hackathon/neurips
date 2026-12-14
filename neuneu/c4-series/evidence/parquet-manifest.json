@@ -1,0 +1,42 @@
+{
+  "repo_revision": "9919b5a0e61e57a85021263918fa82d6ceaee038",
+  "files": [
+    {
+      "rfilename": "data/train-00000-of-00004.parquet",
+      "size": 177076112,
+      "lfs": {
+        "sha256": "c745c956fdbeeb6c77d0bfe83c7e05392ec7bd4c1ad2fe1687c45d3a299304b4",
+        "size": 177076112,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "data/train-00001-of-00004.parquet",
+      "size": 166722164,
+      "lfs": {
+        "sha256": "8b877cbc1fcdecc2f15c49080421352565788cceb3b22b564321b016c56455d0",
+        "size": 166722164,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "data/train-00002-of-00004.parquet",
+      "size": 165698553,
+      "lfs": {
+        "sha256": "3b2db4aca29e1dbeecaaf185e05cd72b2e741e9e31bbdb6e9abd3d514885d636",
+        "size": 165698553,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "data/train-00003-of-00004.parquet",
+      "size": 183828635,
+      "lfs": {
+        "sha256": "0abd307c85707ad6f79bcc6a5b7e7ad9208ce0f71879ee37f77900b585e313b7",
+        "size": 183828635,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "note": "HF whole-file hashes from pinned metadata. Acquisition used selected row groups and columns. The local score projection is covered by SHA256SUMS."
+}

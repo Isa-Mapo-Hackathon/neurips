@@ -1,0 +1,21 @@
+{'tasks': 66, 'targets': 2112, 'neuneu_macro_pp': 1.938712310346807, 'lc_pfn_macro_pp': 3.143306422130709, 'difference_pp': 1.2045941117839019, 'neuneu_micro_pp': 1.938712310346807, 'lc_pfn_micro_pp': 3.143306422130709, 'neuneu_wins': 58, 'ties': 0}
+real 0.04
+user 0.03
+sys 0.00
+            33734656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2774  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  10  involuntary context switches
+           874437541  instructions retired
+           180672314  cycles elapsed
+            21954968  peak memory footprint

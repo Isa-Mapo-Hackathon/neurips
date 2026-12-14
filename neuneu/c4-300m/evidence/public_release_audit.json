@@ -1,0 +1,176 @@
+{
+  "utc": "2026-12-13T00:47:22.812412+00:00",
+  "public_sources": [
+    {
+      "url": "https://api.github.com/repos/michahu/neuneu/branches",
+      "status": 200,
+      "bytes": 391,
+      "sha256": "52b9f2a794525f2e14086b8936b9c4894a3faf2e38b5e2b711a0e4f57a4cf3ee",
+      "branches": {
+        "anon": "880b2b1ec28310a87e5407f80c95f89fd98a30ff",
+        "main": "e57a940682c4f8bccf0137ac41bde39a82dbb6d8"
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/michahu/neuneu/tags",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://api.github.com/repos/michahu/neuneu/releases",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://api.github.com/repos/michahu/neuneu/actions/artifacts",
+      "status": 200,
+      "bytes": 32,
+      "sha256": "244563f989470892c537c9a4622920af0d228ee4528f7d00c64a06d6cd95856c",
+      "count": 0
+    },
+    {
+      "url": "https://api.github.com/repos/michahu/neuneu/issues?state=all",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/papers/2601.19831",
+      "status": 200,
+      "bytes": 2563,
+      "sha256": "a5722ed6d51f2da8e63985ecdd9941c17cb0f38e70236da12d597aa770be7ec9",
+      "linked_counts": {
+        "numTotalModels": 0,
+        "numTotalDatasets": 0,
+        "numTotalSpaces": 0
+      }
+    },
+    {
+      "url": "https://huggingface.co/api/models?filter=arxiv:2601.19831",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/models?search=neuneu",
+      "status": 200,
+      "bytes": 218,
+      "sha256": "25f07bbc1d853d84e6f9baf94fdb4707473d39feee9c034eac91a74fe089a9ca",
+      "count": 1,
+      "ids": [
+        "Qvi/Neuneuu"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/api/models?author=michahu",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?filter=arxiv:2601.19831",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?search=neuneu",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/datasets?author=michahu",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?filter=arxiv:2601.19831",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?search=neuneu",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://huggingface.co/api/spaces?author=michahu",
+      "status": 200,
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "count": 0,
+      "ids": []
+    },
+    {
+      "url": "https://zenodo.org/api/records?q=%22Neural%20Neural%20Scaling%20Laws%22&size=5",
+      "status": 200,
+      "bytes": 457,
+      "sha256": "fd0a9e632e6b8fcc1f7447ff49f3dca31b0ee7d4747ec7af7b484116a08d4723",
+      "count": 0
+    },
+    {
+      "url": "https://arxiv.org/src/2601.19831v3",
+      "status": 200,
+      "bytes": 3903621,
+      "sha256": "c759fadf7a5dfa704539827b20fd9dab292a3f8fd8163498cf509fb9236102c3",
+      "files": [
+        "00README.json",
+        "example_paper.bib",
+        "figures/architecture.pdf",
+        "figures/combined_ablation_figure_ab.png",
+        "figures/comparison_arc_easy_combined.png",
+        "figures/conceptual_v2.pdf",
+        "figures/hellaswag_neuneu_vs_logistic_c4_750m.png",
+        "figures/invp_ablation_comparison.png",
+        "figures/mae_comparison_1x5.png",
+        "figures/task_and_quantile_ablation.png",
+        "figures/trajectory_grid_150M_c4.png",
+        "figures/trajectory_grid_1B_c4.png",
+        "figures/trajectory_grid_300M_c4.png",
+        "neurips_2026.sty",
+        "neurips_2026.tex"
+      ]
+    },
+    {
+      "url": "https://api2.openreview.net/notes?id=FmoL6zqWpY",
+      "status": 403,
+      "unverified": "HTTP error"
+    },
+    {
+      "url": "https://openreview.net/attachment?id=FmoL6zqWpY&name=supplementary_material",
+      "status": 403,
+      "unverified": "HTTP error"
+    },
+    {
+      "url": "https://anonymous.4open.science/api/repo/neuneu-144C/files/",
+      "status": 410,
+      "unverified": "HTTP error"
+    }
+  ]
+}

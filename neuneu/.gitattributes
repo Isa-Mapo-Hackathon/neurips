@@ -1,0 +1,4 @@
+# Preserve hashes for Python CSV output (CRLF) and captured process output.
+*.csv -text whitespace=cr-at-eol
+*.log -text whitespace=-trailing-space
+*.gz -text

@@ -1,0 +1,11 @@
+{
+  "tasks": 66,
+  "targets": 1518,
+  "neuneu_macro_pp": 1.823702873755209,
+  "lc_pfn_macro_pp": 3.230636233805344,
+  "difference_pp": 1.406933360050135,
+  "neuneu_micro_pp": 1.823702873755209,
+  "lc_pfn_micro_pp": 3.230636233805344,
+  "neuneu_wins": 58,
+  "ties": 0
+}

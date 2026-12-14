@@ -1,0 +1,119 @@
+{
+  "repo": "allenai/DataDecide-c4-1B",
+  "default_steps": {
+    "0": "b1b22da3af7a9fffa81b7eac28b3a7961a469506",
+    "2500": "65d0369dea11e5c8366573713dca67fa64da8a77",
+    "5000": "7257ba8fc8142c821934a74b22b1339096d1b566",
+    "7500": "af46ffea75378d198341e7df23bef5b9a7cb6932",
+    "10000": "6c279c83fc4d7a8b089f3eecaeec454c9d4b2e1c",
+    "12500": "603f689f9fd130e02f5da3b8d5039c4b562a1c86",
+    "15000": "911e51e32f2f38a2cc08cff8fd76e10305450e80",
+    "17500": "ad2dbc1de5a8b27c85b67f904eaefdd375204d46",
+    "20000": "8ff3ea06fb5212b599f70e888679f621ed0f3d4c",
+    "22500": "2de707530f808fb01a9465178bb13af45c58e50b",
+    "25000": "a191cec0919c51c2536a34bac598c755f52df69e",
+    "27500": "33b36ce8f190b7e698aedc303083232ded183d8f",
+    "30000": "8b3d15e216101b3660e2ff2ba41a40a981b91cee",
+    "32500": "66ad5c58edb1a99688b4f1e9eab903d4ada7b356",
+    "35000": "b7a5769aaee48b97badbb5031b5ec59851139dd6",
+    "37500": "f1830fd08cf3c3e1718ccd35d1b5c0d5342c2eb4",
+    "40000": "c5cc6ceb82d75800d48222326434d4da49aa9273",
+    "42500": "5182224b1c207ad1cfb202f2808b9a6396f5995f",
+    "45000": "84a21804ec9aec7f40cef0056027151a7edb206a",
+    "47500": "4ea1731bc4f8148117b1ded9024a4f19218cfde6",
+    "50000": "a97225c14cede24d57048f8ecfff252d9098fc5f",
+    "52500": "7baab61952667746307f4f59e964662c46071bbc",
+    "55000": "c99fc29bf4d76f15fbd3cf2d29b2fa27bac26d63",
+    "57500": "2fac42ac8d971cd91af7dad366813fff0847f9bc",
+    "60000": "fc335f4b1fd76be962fcb6271d4f1a6efff4471a",
+    "62500": "8d5ecec84c05ac65dc5cd51929f8d87824a54e62",
+    "65000": "79eeb4d5c40161bf4837871311d4a77c1135628f",
+    "67500": "691cbac16963165f2712700f7126c81cf44b12cc",
+    "69369": "b93cc9b391d41ff1007490d184b3402b7c2d2103"
+  },
+  "anchor": 15000,
+  "revision": "911e51e32f2f38a2cc08cff8fd76e10305450e80",
+  "weight_files": [
+    "model-00001-of-00002.safetensors",
+    "model-00002-of-00002.safetensors"
+  ],
+  "files": {
+    "config.json": {
+      "rfilename": "config.json",
+      "blobId": "05f4ef82cfc33b7b334788dec2c0c50afc7a0199",
+      "size": 1278
+    },
+    "model-00001-of-00002.safetensors": {
+      "rfilename": "model-00001-of-00002.safetensors",
+      "blobId": "c120987df3866605e0aa1a25f347b0cabc045308",
+      "size": 4707339552,
+      "lfs": {
+        "sha256": "26740f6d2da5bc5f6431bc16d333801b73061e8a0c8af857fc2ca791ec149e00",
+        "size": 4707339552,
+        "pointerSize": 135
+      }
+    },
+    "model-00002-of-00002.safetensors": {
+      "rfilename": "model-00002-of-00002.safetensors",
+      "blobId": "7c28b8403c6c238fb24e6659aaf72f5f4916654d",
+      "size": 412090512,
+      "lfs": {
+        "sha256": "fabdb2a3f794d44a1d6d414dea6f25d023fd547bc955d7e2e106b9eb86b70fe3",
+        "size": 412090512,
+        "pointerSize": 134
+      }
+    }
+  },
+  "config": {
+    "activation_type": "swiglu",
+    "alibi": false,
+    "alibi_bias_max": 8.0,
+    "architectures": [
+      "OLMoForCausalLM"
+    ],
+    "attention_dropout": 0.0,
+    "attention_layer_norm": false,
+    "attention_layer_norm_with_affine": false,
+    "bias_for_layer_norm": false,
+    "block_group_size": 1,
+    "block_type": "sequential",
+    "clip_qkv": null,
+    "d_model": 2048,
+    "emb_init_std": null,
+    "embedding_dropout": 0.0,
+    "embedding_layer_norm": false,
+    "embedding_size": 50304,
+    "eos_token_id": 50279,
+    "flash_attention": true,
+    "include_bias": false,
+    "init_cutoff_factor": 3.0,
+    "init_device": "cuda",
+    "init_fn": "normal",
+    "init_std": 0.02,
+    "layer_norm_eps": 1e-06,
+    "layer_norm_type": "rms",
+    "layer_norm_with_affine": true,
+    "max_sequence_length": 2048,
+    "mlp_hidden_size": null,
+    "mlp_ratio": 8,
+    "model_type": "hf_olmo",
+    "multi_query_attention": null,
+    "n_heads": 16,
+    "n_kv_heads": null,
+    "n_layers": 16,
+    "norm_after": false,
+    "pad_token_id": 1,
+    "precision": "amp_bf16",
+    "residual_dropout": 0.0,
+    "rope": true,
+    "rope_full_precision": true,
+    "rope_theta": 10000,
+    "scale_emb_init": false,
+    "scale_logits": false,
+    "torch_dtype": "float32",
+    "transformers_version": "4.50.3",
+    "use_cache": true,
+    "vocab_size": 50280,
+    "weight_tying": false
+  }
+}

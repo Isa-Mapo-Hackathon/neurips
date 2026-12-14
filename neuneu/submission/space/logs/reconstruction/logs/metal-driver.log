@@ -1,0 +1,9 @@
+Reconstructing 150M
+c3f3c7688a2e469c9648753a663f3bcd99e33a0268ec85a12f937a50d20414be  fresh/150M/anchor.npy
+Reconstructing 530M
+ff4523d4c4edbf0f6fe3b9736489397a15f68ec5d00f044984764783c5612a5a  fresh/530M/anchor.npy
+Reconstructing 750M
+d427c3fb03e93b249621066591f4e09c4481da9ca1b19ce7bb67348ea323778d  fresh/750M/anchor.npy
+Reconstructing 1B
+d75514161ea770018685b4d33b37013f1c8413ec9527cc51d66b97abde982bce  fresh/1B/anchor.npy
+Six anchor hashes matched including five fresh reconstructions

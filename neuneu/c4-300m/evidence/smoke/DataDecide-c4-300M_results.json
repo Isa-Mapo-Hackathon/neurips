@@ -1,0 +1,18 @@
+{
+  "model_name": "DataDecide-c4-300M",
+  "model_type": "neural_anchored",
+  "tasks": [
+    "arc_easy"
+  ],
+  "results": [
+    {
+      "task": "arc_easy",
+      "mae": 0.015233777083560449,
+      "rmse": 0.01825225029220333,
+      "num_samples": null,
+      "correlation": null
+    }
+  ],
+  "checkpoint": "./model/best_model.pt",
+  "context_ratio": 0.2
+}

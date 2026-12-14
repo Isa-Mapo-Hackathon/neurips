@@ -1,0 +1,11 @@
+{
+  "revision": "e57a940682c4f8bccf0137ac41bde39a82dbb6d8",
+  "command": ".venv/bin/python -u -m src.analysis.eval_scaling_predictions --data_dir ./data --output_dir ../../neuneu-runs/brainstorm-20261213T003644Z/smoke --context_ratio 0.2 --prediction_mode anchored --device cpu neural --model_name DataDecide-c4-300M --checkpoint ./model/best_model.pt '--tasks=[\"arc_easy\"]'",
+  "wall_s": 2.2233,
+  "peak_rss_bytes": 575029248,
+  "task_start_s": {
+    "arc_easy": 1.2931
+  },
+  "saved_s": 2.0904,
+  "exit_code": 0
+}

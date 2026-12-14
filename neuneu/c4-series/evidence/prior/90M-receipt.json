@@ -1,0 +1,30 @@
+{
+  "verified_utc": "2026-12-13T02:22:50.968262+00:00",
+  "bundle": "c4-90m-local.tar.gz",
+  "bytes": 1183773,
+  "sha256": "bc20d28ea2753e497455b12f8553974a9c82bb68da4bcda95781be5608fec573",
+  "package_files_checked": 48,
+  "byte_identical_regenerated_payloads_sha256_uncompressed": {
+    "90M-anchor.npy.gz": "794f4efbc72514fa31e5ff308dfa101b4a423316aacfe9bd25083ef1d8887db4",
+    "score_rows.json.gz": "9091064952bca71178e6d158f69c54cdb5c859670e33e728252134cd8a0bb97b",
+    "control.json": "a16ba356a9d7a585b8fc10a5b59d2460f1e0a4bba686ddf97856fac4e8739150",
+    "alignment.json.gz": "e38703bb0415300abf8e378976af608031e55a81ade4e6cdd8058d2f34f97ed8",
+    "full-predictions.json.gz": "94a8b1df1ae109e18988e971cc5eecc85a3e6bd792bd9816659d696c1305cd81",
+    "full-lcpfn.csv.gz": "6082e5220e3e6803fcebd835d6118477d31eaebc2360dc1f921064bba2ecf070",
+    "full-by_task.csv": "faba651e926fbe009852757dd2a02e6535b35ccf540fa85c8b153627484a3608",
+    "full-summary.json": "a5a2e687d37a4274cca3c321b71bcc26af23470ec75c9cc87c423e724ebe2147"
+  },
+  "result": {
+    "tasks": 66,
+    "targets": 1056,
+    "neuneu_macro_pp": 1.921577761087015,
+    "lc_pfn_macro_pp": 3.6028503515094044,
+    "difference_pp": 1.681272590422389,
+    "neuneu_micro_pp": 1.921577761087015,
+    "lc_pfn_micro_pp": 3.6028503515094044,
+    "neuneu_wins": 59,
+    "ties": 0
+  },
+  "control_and_lm_source": "cached verified immutable weights and shard; score projection independently reread from pinned parquet",
+  "previous_300M_package_checksum_verified": true
+}

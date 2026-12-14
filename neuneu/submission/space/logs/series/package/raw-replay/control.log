@@ -1,0 +1,26 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+mapping {'n': 256000, 'n_nan': 0, 'mae': 1.863631041487679e-08, 'p99': 9.5367431640625e-07, 'max': 1.52587890625e-05}
+You are using a model of type hf_olmo to instantiate a model of type olmo. This is not supported for all configurations of models and can yield errors.
+2026-12-12 19:12:01,472 - INFO - Initializing model parameters...
+document 1, tokens 1024
+{'size': '300M', 'device': 'mps', 'lm_documents': 9, 'word_mapping_documents': 8, 'tokens_forwarded': 3331, 'sampled_metal_driver_peak_bytes': 3748823040, 'word_mapping_control': {'n': 256000, 'n_nan': 0, 'mae': 1.863631041487679e-08, 'p99': 9.5367431640625e-07, 'max': 1.52587890625e-05}, 'token_control': {'n': 3331, 'n_nan': 1, 'mae': 2.3271776383565097e-06, 'p99': 1.0352134704589861e-05, 'max': 2.1219253540039062e-05}, 'word_control': {'n': 2055, 'n_nan': 0, 'mae': 2.709182136926637e-06, 'p99': 1.239776611328125e-05, 'max': 2.288818359375e-05}, 'encoder_probability_control': {'n': 2055, 'n_nan': 0, 'mae': 2.2274674125356388e-07, 'p99': 2.086162567138672e-06, 'max': 3.159046173095703e-06}, 'passed': True}
+real 7.98
+user 6.18
+sys 0.56
+           438616064  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               30403  page reclaims
+                2702  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2579  voluntary context switches
+                5259  involuntary context switches
+        206164981642  instructions retired
+         30158258114  cycles elapsed
+          3851011176  peak memory footprint

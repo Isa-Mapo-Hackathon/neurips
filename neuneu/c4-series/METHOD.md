@@ -1,0 +1,49 @@
+# Reproducing the C4 comparison
+
+These runs use the released seed-0 NeuNeu predictor and the public 12-layer LC-PFN checkpoint. They estimate forecast errors on the six C4 language-model sizes in Figure 3a. The full figure also includes other model families, predictor seeds and baselines. [Paper and evaluation definitions](https://arxiv.org/html/2601.19831v3#S2.SS4) · [Pinned evaluator](https://github.com/michahu/neuneu/tree/e57a940682c4f8bccf0137ac41bde39a82dbb6d8)
+
+### Inputs and checks
+
+The new runs cover 150M, 530M, 750M and 1B. The 90M and 300M task tables in `evidence/prior` come from the separate checksummed 90M and 300M runs. The 300M run used the author's released input arrays. The other five runs reconstruct the inputs from public DataDecide score rows and immutable LM revisions. Each size contributes one pretraining run and the same 66 tasks. [AI2 evaluation data at the pinned revision](https://huggingface.co/datasets/allenai/DataDecide-eval-results/tree/9919b5a0e61e57a85021263918fa82d6ceaee038)
+
+For each task, the join uses `data=C4`, the specified model size, `seed=default`, the `acc_raw` metric, positive training steps and branches named `step<step>-seed-default`. Auxiliary seeds are excluded. Across 2,442 published task/step records on the 300M control, `acc_raw` matched the released accuracies exactly. The control also had the same 38 default revisions and published average-loss steps. For the other sizes the score/revision intersection reconstructs the eligible schedule. The authors' original per-run inclusion lists remain unverified. Missing branches or missing scores are recorded separately by task. Repeated scores are rejected. Details appear in each `alignment.json.gz` and `inventory.json`.
+
+With N positive aligned steps, the author code includes indices zero through floor(N × 0.2). Step IDs can be irregular. NeuNeu's gaps use the position within the aligned series. LC-PFN uses the numeric step divided by the last aligned step. Both methods receive exactly the same prefix accuracies and forecast exactly the same suffix. Scoring uses the median forecast, computes absolute errors in percentage points, and averages within task. The headline C4 average weights tasks equally within a size and then weights all six sizes equally. A separate pooled average weights each task/checkpoint target equally.
+
+### Loss control and reconstruction
+
+The shared shard is WebOrganizer 141. The code reconstructs causal next-token cross-entropy in float32 with up to 1,024 tokens per document, preserving the original terminal masks. It includes the checkpoint's actual RMS normalization epsilon (1e-6 for these checkpoints) and disables tokenizer cleanup when reconstructing whitespace-word boundaries. Word conversion preserves the author's indexing of the flattened truncated token-loss stream by original document ranges. Each fixed context needs only the first 256,000 word losses at its unique last-observed checkpoint. The four new runs use the Apple GPU for the LM forward, processing one document at a time with right padding to bounded lengths. The two forecasting models run on CPU. [Released preprocessing script](https://github.com/michahu/neuneu/blob/e57a940682c4f8bccf0137ac41bde39a82dbb6d8/scripts/convert_to_word_losses.py)
+
+On the 300M control the 256,000-word mapping had a largest difference of 0.00001526 nats against the cached values. A fresh LM forward over 3,331 token positions, including one matching terminal NaN, differed by 0.00000233 nats on average. The mean and maximum errors over 2,055 encoder probabilities were 0.000000223 and 0.00000316. This validates the local Metal implementation on a released sample. Ground-truth cached anchors for the new sizes were unavailable for direct comparison. [Control measurements](evidence/control.json)
+
+NeuNeu calls the pinned author's anchored prediction function with the actual reconstructed word array. The CNN and LC-PFN use no future LM losses. A direct call avoids the stock CLI's dependency on a separate average-loss file. A standard-library scorer independently derives the split again from the raw AI2 records, checks both methods' saved coverage, finite quantiles and task/step truths, then verifies every NeuNeu task MAE against the author utility. All four runs include a one-task ARC-Easy smoke test and retain full forecast rows. Predictor training and held-out fitting were unnecessary.
+
+### Commands
+
+From the extracted archive directory, use Python 3.12 to verify checksums, regenerate the four paired task tables from their predictions and recalculate both six-size averages offline.
+
+```sh
+shasum -a 256 -c SHA256SUMS
+python3.12 replay.py ../score-replay
+python3.12 summary.py
+```
+
+For full predictor replay using locally reconstructed anchors, use the pinned author checkout with its isolated Python environment, the legacy LC-PFN environment and the released LC-PFN weights. Set `ANCHORS` to the sources directory generated by the [six-size entry point](../submission/space/README.md). Start in a new output directory.
+
+```sh
+python3.12 replay.py ../predictor-replay --anchors "$ANCHORS" --repo "$R" --lc-python "$LC_PYTHON" --lc-weights "$LC_WEIGHTS"
+```
+
+For a reconstruction from public sources on an Apple Silicon Mac, first use an existing verified checkout or run `bash setup_mini.sh "$R"` at a fresh path with Git LFS and uv installed. Use an isolated Python 3.9 environment for `evidence/lcpfn.requirements.txt`. Verify both LC-PFN weight hashes in `evidence/lcpfn-model.sha256`. The following command fetches the four immutable anchor revisions, the 300M control and the shared shard, runs the control and scores each model sequentially. Exact numeric replay is tested on the recorded platform. [LC-PFN release weight](https://ml.informatik.uni-freiburg.de/research-artifacts/lcpfn/pfn_EPOCH1000_EMSIZE512_NLAYERS12_NBUCKETS1000.pt.gz)
+
+```sh
+bash from_public.sh ../new-public-run "$R" "$LC_PYTHON" "$LC_WEIGHTS"
+```
+
+Original downloads reused the verified 90M shard and 300M control checkpoint on the Mini. Hardware was an Apple M6 with 16 GiB unified memory and about 125 GiB of free disk at the start. Stage logs use macOS `/usr/bin/time -lp`. Maximum RSS measures host-resident memory, and the separate macOS peak footprint and PyTorch's sampled Metal allocation include different subsets of GPU and shared memory. These values should not be added together. Exact wall times, RSS and peak footprint for each stage are recorded in each model's `timings.json`. Charges were zero.
+
+To re-read the public score projection and rebuild the four anchors from already downloaded, hash-verified weights on the Mini, run the following from the archive. This reuses the shard and weight directories from the measured series and compares the regenerated uncompressed anchor hashes with the recorded fingerprints.
+
+```sh
+bash rebuild_cached.sh ../anchor-replay "$ORIGINAL_RUN" "$R"
+```

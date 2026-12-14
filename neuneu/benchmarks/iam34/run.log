@@ -1,0 +1,55 @@
+Special tokens have been added in the vocabulary, make sure the associated word embeddings are fine-tuned or trained.
+You are using a model of type hf_olmo to instantiate a model of type olmo. This is not supported for all configurations of models and can yield errors.
+2026-12-13 15:34:12,981 - INFO - Initializing model parameters...
+document 1, tokens 1024
+document 101, tokens 58121
+document 201, tokens 115933
+document 301, tokens 177252
+document 401, tokens 230995
+document 501, tokens 285353
+document 601, tokens 348312
+You are using a model of type hf_olmo to instantiate a model of type olmo. This is not supported for all configurations of models and can yield errors.
+2026-12-13 15:35:13,234 - INFO - Initializing model parameters...
+document 1, tokens 1024
+{
+  "device": "mps",
+  "setup_s": 0.7107334589818493,
+  "mapping_s": 5.149369833001401,
+  "load_and_forward_s": 60.23117129202001,
+  "convert_save_s": 0.01792674997705035,
+  "total_s": 66.10920133398031,
+  "peak_rss_bytes": 1322844160,
+  "sampled_metal_peak_bytes": 4019896320,
+  "tokens": 362933,
+  "docs": 624,
+  "mapped_docs": 498,
+  "words": 256000,
+  "mean_loss": 5.011572360992432,
+  "prefix_bytes": 1024128,
+  "shard_capped_tokens": 7232576,
+  "cpu_first_document": {
+    "n": 1024,
+    "n_nan": 1,
+    "mae": 1.8699882291544154e-05,
+    "p99": 7.74722546339035e-05,
+    "max": 0.00010262662544846535
+  }
+}
+       67.59 real        15.93 user         6.26 sys
+          1415938048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              404525  page reclaims
+               30348  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1269  voluntary context switches
+              140415  involuntary context switches
+        388753910470  instructions retired
+         94646304022  cycles elapsed
+          7232114528  peak memory footprint

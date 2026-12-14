@@ -1,0 +1,84 @@
+{
+  "sizes": [
+    {
+      "size": "90M",
+      "tasks": 66,
+      "targets": 1056,
+      "per_task": 16,
+      "neuneu_pp": 1.921577761087015,
+      "lcpfn_pp": 3.6028503515094044,
+      "difference_pp": 1.681272590422389,
+      "wins": 59,
+      "ties": 0
+    },
+    {
+      "size": "150M",
+      "tasks": 66,
+      "targets": 1518,
+      "per_task": 23,
+      "neuneu_pp": 1.823702873755209,
+      "lcpfn_pp": 3.230636233805344,
+      "difference_pp": 1.406933360050135,
+      "wins": 58,
+      "ties": 0
+    },
+    {
+      "size": "300M",
+      "tasks": 66,
+      "targets": 1848,
+      "per_task": 28,
+      "neuneu_pp": 2.027435277199208,
+      "lcpfn_pp": 3.219179444640798,
+      "difference_pp": 1.19174416744159,
+      "wins": 56,
+      "ties": 0
+    },
+    {
+      "size": "530M",
+      "tasks": 66,
+      "targets": 2112,
+      "per_task": 32,
+      "neuneu_pp": 1.938712310346807,
+      "lcpfn_pp": 3.143306422130709,
+      "difference_pp": 1.2045941117839019,
+      "wins": 58,
+      "ties": 0
+    },
+    {
+      "size": "750M",
+      "tasks": 66,
+      "targets": 1056,
+      "per_task": 16,
+      "neuneu_pp": 1.7390522882710266,
+      "lcpfn_pp": 3.0592732351175616,
+      "difference_pp": 1.320220946846535,
+      "wins": 60,
+      "ties": 0
+    },
+    {
+      "size": "1B",
+      "tasks": 66,
+      "targets": 1320,
+      "per_task": 20,
+      "neuneu_pp": 2.120344941721065,
+      "lcpfn_pp": 2.9236297494865644,
+      "difference_pp": 0.8032848077654994,
+      "wins": 46,
+      "ties": 0
+    }
+  ],
+  "total_targets": 8910,
+  "task_size_pairs": 396,
+  "wins": 337,
+  "ties": 0,
+  "equal_size": {
+    "neuneu_pp": 1.9284709087300551,
+    "lcpfn_pp": 3.1964792394483967,
+    "difference_pp": 1.2680083307183416
+  },
+  "pooled_targets": {
+    "neuneu_pp": 1.9387342771347809,
+    "lcpfn_pp": 3.1858817460104496,
+    "difference_pp": 1.2471474688756687
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "claim_id": "2601.19831/figure-3a",
+  "verdict": "Inconclusive",
+  "metric": "Median forecast MAE in accuracy percentage points",
+  "reported": {
+    "full_figure": {
+      "NeuNeu": 1.99,
+      "Logistic": 3.56,
+      "LC-PFN": 3.7,
+      "BNSL": 3.94,
+      "NoLoss": 2.11
+    },
+    "c4_panel": {
+      "Logistic": 2.29,
+      "NeuNeu": 1.92,
+      "LC-PFN": 3.29
+    }
+  },
+  "measured": {
+    "sizes": [
+      {
+        "size": "90M",
+        "tasks": 66,
+        "targets": 1056,
+        "per_task": 16,
+        "neuneu_pp": 1.921577761087015,
+        "lcpfn_pp": 3.6028503515094044,
+        "difference_pp": 1.6812725904223893,
+        "wins": 59,
+        "ties": 0
+      },
+      {
+        "size": "150M",
+        "tasks": 66,
+        "targets": 1518,
+        "per_task": 23,
+        "neuneu_pp": 1.823702873755209,
+        "lcpfn_pp": 3.230636233805344,
+        "difference_pp": 1.406933360050135,
+        "wins": 58,
+        "ties": 0
+      },
+      {
+        "size": "300M",
+        "tasks": 66,
+        "targets": 1848,
+        "per_task": 28,
+        "neuneu_pp": 2.027435277199208,
+        "lcpfn_pp": 3.219179444640798,
+        "difference_pp": 1.1917441674415898,
+        "wins": 56,
+        "ties": 0
+      },
+      {
+        "size": "530M",
+        "tasks": 66,
+        "targets": 2112,
+        "per_task": 32,
+        "neuneu_pp": 1.938712310346807,
+        "lcpfn_pp": 3.143306422130709,
+        "difference_pp": 1.204594111783902,
+        "wins": 58,
+        "ties": 0
+      },
+      {
+        "size": "750M",
+        "tasks": 66,
+        "targets": 1056,
+        "per_task": 16,
+        "neuneu_pp": 1.7390522882710266,
+        "lcpfn_pp": 3.0592732351175616,
+        "difference_pp": 1.320220946846535,
+        "wins": 60,
+        "ties": 0
+      },
+      {
+        "size": "1B",
+        "tasks": 66,
+        "targets": 1320,
+        "per_task": 20,
+        "neuneu_pp": 2.120344941721065,
+        "lcpfn_pp": 2.9236297494865644,
+        "difference_pp": 0.8032848077654995,
+        "wins": 46,
+        "ties": 0
+      }
+    ],
+    "total_targets": 8910,
+    "task_size_pairs": 396,
+    "wins": 337,
+    "ties": 0,
+    "equal_size": {
+      "neuneu_pp": 1.9284709087300551,
+      "lcpfn_pp": 3.1964792394483967,
+      "difference_pp": 1.2680083307183418
+    },
+    "pooled_targets": {
+      "neuneu_pp": 1.9387342771347809,
+      "lcpfn_pp": 3.1858817460104496,
+      "difference_pp": 1.2471474688756687
+    }
+  },
+  "scope": "Six observable C4 sizes, default pretraining runs and released seed-0 predictor",
+  "entrypoint": "reproduce.py",
+  "hardware": "Apple M6, 16 GiB, CPU forecasts; four anchors on MPS",
+  "tolerance_pp_for_aggregate_replay": 1e-10,
+  "runtime_min": 1.9881666666666669,
+  "runtime_scope": "Fresh six-size CPU predictor rerun from cached verified anchors, excludes LM anchor reconstruction and downloads",
+  "peak_rss_bytes": 573489152,
+  "paired_csv_sha256": "d1de8f83a0f16c301178ba8c206b63b5c7be8cc959ba5ded05ad7d7ed70856df",
+  "logistic_sensitivity": {
+    "metric": "MAE in accuracy percentage points",
+    "scope": "Alternative future validation losses, separate from Figure 3a",
+    "pile": "ln(Pile perplexity)",
+    "mean10": "Mean log perplexity over ten non-C4 validation sets",
+    "excluded_steps": {
+      "300M": [
+        11250,
+        22500
+      ]
+    },
+    "fallback_task": "mmlu_abstract_algebra",
+    "entrypoint": "logistic/compare.py",
+    "training_checkpoints": 4160,
+    "families": 24,
+    "configurations": 144,
+    "targets": 8778,
+    "by_size": {
+      "90M": {
+        "neuneu": 1.921577761087015,
+        "pile": 1.597286903066111,
+        "mean10": 1.756703990945004,
+        "lcpfn": 3.6028503515094044
+      },
+      "150M": {
+        "neuneu": 1.823702873755209,
+        "pile": 1.6309902060212944,
+        "mean10": 1.74334291837111,
+        "lcpfn": 3.230636233805344
+      },
+      "300M": {
+        "neuneu": 2.055635882243086,
+        "pile": 2.2670375959460194,
+        "mean10": 2.380059539475074,
+        "lcpfn": 3.1946609221725257
+      },
+      "530M": {
+        "neuneu": 1.938712310346807,
+        "pile": 2.6872590643491856,
+        "mean10": 2.6617618846191093,
+        "lcpfn": 3.143306422130709
+      },
+      "750M": {
+        "neuneu": 1.7390522882710266,
+        "pile": 2.4727962937624524,
+        "mean10": 2.5358593452420766,
+        "lcpfn": 3.0592732351175616
+      },
+      "1B": {
+        "neuneu": 2.120344941721065,
+        "pile": 4.195945058387007,
+        "mean10": 3.859580386879413,
+        "lcpfn": 2.9236297494865644
+      }
+    },
+    "equal_size": {
+      "neuneu": 1.9331710095707013,
+      "pile": 2.4752191869220117,
+      "mean10": 2.4895513442552977,
+      "lcpfn": 3.192392819037018
+    },
+    "pooled": {
+      "neuneu": 1.9429133277438935,
+      "pile": 2.4923930421748675,
+      "mean10": 2.503965688520906,
+      "lcpfn": 3.1805879341199548
+    },
+    "neuneu_wins": {
+      "pile": 218,
+      "mean10": 220,
+      "lcpfn": 335
+    },
+    "no_retry_tasks": 65,
+    "no_retry_equal_size": {
+      "neuneu": 1.9061782434246077,
+      "pile": 2.468584820983902,
+      "mean10": 2.4828321865707372,
+      "lcpfn": 3.1314206202961707
+    }
+  }
+}

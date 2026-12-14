@@ -1,0 +1,38 @@
+[
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00000-of-00004.parquet",
+    "groups_read": [],
+    "matched_rows": 0
+  },
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00001-of-00004.parquet",
+    "groups_read": [
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246
+    ],
+    "matched_rows": 2442
+  },
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00002-of-00004.parquet",
+    "groups_read": [],
+    "matched_rows": 0
+  },
+  {
+    "file": "datasets/allenai/DataDecide-eval-results@9919b5a0e61e57a85021263918fa82d6ceaee038/data/train-00003-of-00004.parquet",
+    "groups_read": [
+      248,
+      249,
+      250,
+      251,
+      252
+    ],
+    "matched_rows": 1452
+  }
+]
