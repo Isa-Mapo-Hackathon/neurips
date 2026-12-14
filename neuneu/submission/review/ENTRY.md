@@ -1,6 +1,6 @@
 # Public artifacts and verification
 
-[Report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/neuneu-c4)
+[Report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/main/neuneu)
 
 Paper 2601.19831, *Neural Neural Scaling Laws*, Figure 3a. **The full result is inconclusive.** The report covers one predictor seed and six DataDecide C4 sizes. The [trace audit](TRACE-AUDIT.md) describes the dedicated rerun and the external reconstruction steps.
 
@@ -12,7 +12,7 @@ A separate Logistic study uses measured future Pile validation losses. On 8,778 
 
 The primary dataset archive retains its original hash. The updated Space includes the separate Logistic study. The extracted dataset scorer reproduced the reported averages. The eight offline form checks passed for code, environment, results, logs, machine-readable results, exact environment, secrets and personal data. The form samples files. These checks cannot certify complete log coverage, trace acceptance, ownership, publication or eligibility.
 
-From the repository root, download the [pinned form checker](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form/blob/e0b3469024e9fd3032a117211775a4cda88f78f2/checks.py) and run the following. The test verifies the checker hash before loading it.
+From the `neuneu/` directory, download the [pinned form checker](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-submission-form/blob/e0b3469024e9fd3032a117211775a4cda88f78f2/checks.py) and run the following. The test verifies the checker hash before loading it.
 
 ```sh
 work=$(mktemp -d)

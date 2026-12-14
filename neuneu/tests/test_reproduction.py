@@ -16,7 +16,7 @@ SPACE = ROOT / "submission/space"
 DATASET = ROOT / "submission/open-artifact"
 EVIDENCE = ROOT / "c4-series/evidence"
 MANIFESTS = [
-    ROOT / "neuneu/evidence/SHA256SUMS", ROOT / "neuneu/PACKAGE_SHA256SUMS",
+    ROOT / "c4-300m/evidence/SHA256SUMS", ROOT / "c4-300m/PACKAGE_SHA256SUMS",
     ROOT / "c4-90m/SHA256SUMS", ROOT / "c4-series/SHA256SUMS",
     SPACE / "SHA256SUMS", DATASET / "SHA256SUMS", ROOT / "submission/review/SHA256SUMS",
 ]

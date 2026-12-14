@@ -11,7 +11,7 @@ __pycache__/
 .DS_Store
 
 # The public Pythia source fingerprint and retrieval URL are in pythia_index.json.
-/neuneu/evidence/pythia_zero_shot.json.gz
+/c4-300m/evidence/pythia_zero_shot.json.gz
 
 # Session exports and owner-only review material
 *.jsonl

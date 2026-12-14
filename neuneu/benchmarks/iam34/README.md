@@ -33,7 +33,7 @@ The existing conversion uses original document ranges against concatenated losse
 
 ## Repeat locally
 
-Use the [pinned environment](../../submission/space/README.md) with R set to the author checkout at e57a940682c4f8bccf0137ac41bde39a82dbb6d8. Run from the repository root with Python 3.12, assertions enabled and Metal available. The benchmark reuses the existing tokenizer and shard when present. The download timer covers checkpoint files only.
+Use the [pinned environment](../../submission/space/README.md) with R set to the author checkout at e57a940682c4f8bccf0137ac41bde39a82dbb6d8. Run from the `neuneu/` directory with Python 3.12, assertions enabled and Metal available. The benchmark reuses the existing tokenizer and shard when present. The download timer covers checkpoint files only.
 
 ```sh
 export PYTHONPATH="$PWD/c4-series:$R"

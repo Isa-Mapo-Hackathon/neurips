@@ -59,7 +59,7 @@ async function check() {
     await send("Page.enable");
     await send("Accessibility.enable");
     const url = pathToFileURL(path.resolve(__dirname, "../submission/space/index.html")).href;
-    for (const width of [390, 1280]) {
+    for (const width of [320, 390, 1280]) {
       await send("Emulation.setDeviceMetricsOverride", {width, height: 900, deviceScaleFactor: 1, mobile: false});
       await send("Page.navigate", {url});
       while (!await evaluate("document.readyState === 'complete' && !!document.querySelector('.plotrow')")) {
@@ -67,9 +67,38 @@ async function check() {
       }
       assert.deepEqual(await evaluate(`[
         document.documentElement.scrollWidth, innerWidth, document.querySelectorAll('.plotrow').length,
-        document.querySelectorAll('#comparison tbody tr').length,
+        document.querySelectorAll('#paired tbody tr').length,
         document.querySelectorAll('#logistic tbody tr').length,
         document.querySelector('#logistic tbody tr:last-child td:nth-child(3)').textContent]`), [width, width, 6, 6, 7, '2.475']);
+      const study = require("../submission/space/results.json").logistic_sensitivity;
+      for (const loss of ["pile", "mean10", "pile"]) {
+        const data = await evaluate(`(() => {
+          const choice = document.querySelector('input[name="loss"][value="${loss}"]');
+          if (!choice) return null;
+          choice.click();
+          const values = nodes => [...nodes].filter(el => el.getClientRects().length)
+            .map(el => el.textContent.trim());
+          return {
+            scores: values(document.querySelectorAll('.metrics .value')),
+            rows: [...document.querySelectorAll('.plotrow')].map(row => [
+              row.querySelector('strong').textContent,
+              ...values(row.querySelectorAll('.track b'))
+            ]),
+            bars: [...document.querySelectorAll('.track i')].filter(el => el.getClientRects().length)
+              .map(el => parseFloat(el.style.width)),
+            fits: document.documentElement.scrollWidth === innerWidth
+          };
+        })()`);
+        assert.ok(data, "Missing Logistic loss selector");
+        const scores = row => [row.neuneu, row[loss], row.lcpfn];
+        const display = row => scores(row).map(v => v.toFixed(3));
+        assert.deepEqual(data.scores, display(study.equal_size));
+        assert.deepEqual(data.rows, Object.entries(study.by_size).map(([size,row]) => [size,...display(row)]));
+        const expected = Object.values(study.by_size).flatMap(row => scores(row).map(v => 100*v/5));
+        assert.equal(data.bars.length, expected.length);
+        data.bars.forEach((width, i) => assert.ok(Math.abs(width - expected[i]) < 0.001));
+        assert.ok(data.fits);
+      }
       for (const type of ["keyDown", "keyUp"]) {
         await send("Input.dispatchKeyEvent", {type, key: "Tab", code: "Tab", windowsVirtualKeyCode: 9});
       }

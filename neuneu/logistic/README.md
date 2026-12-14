@@ -23,7 +23,7 @@ On 8,778 common C4 targets, seed-0 NeuNeu reduced mean absolute error by **21.9%
 
 ## Reproduce
 
-Run from the repository root. The release contains training keys and fitted predictions. The offline scorer checks the paired target keys and recomputes every score directly from those predictions. A fresh fit also verifies each forecast against the fitted equation and source losses. Use a temporary copy to keep the original results intact.
+Run from the `neuneu/` directory. The release contains training keys and fitted predictions. The offline scorer checks the paired target keys and recomputes every score directly from those predictions. A fresh fit also verifies each forecast against the fitted equation and source losses. Use a temporary copy to keep the original results intact.
 
 ```sh
 work=$(mktemp -d)

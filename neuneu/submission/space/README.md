@@ -15,9 +15,15 @@ tags:
 ---
 # Forecasting C4 accuracy from early checkpoints
 
-[Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/neuneu-c4)
+[Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/main/neuneu)
 
 **Full Figure 3a verdict — Inconclusive.** The released seed-0 NeuNeu predictor had lower mean absolute error than LC-PFN at each of six observable C4 sizes. This covers one held-out family and one predictor seed. The original claim also covers unseen seeds and architectures, five training seeds for neural predictors, Logistic, BNSL, NoLoss and Average. We did not establish the overall ranking or the separation of the ±2σ intervals.
+
+## Three methods on the same 8,778 targets
+
+The [main chart](https://mapotofu9-neuneu-c4.static.hf.space/#comparison) shows mean absolute forecast error in percentage points. NeuNeu scored **1.9332**, Logistic with Pile loss **2.4752** and LC-PFN **3.1924**. Select the ten-set average to see the alternative Logistic fit at **2.4896**. The two 300M steps without validation losses are excluded across methods. Logistic uses measured future validation losses as inputs. Neither variant uses the paper’s exact loss source. [Method and refit](#logistic-sensitivity-study)
+
+## Original comparison on 8,910 targets
 
 | Metric in accuracy percentage points | Paper, full Figure 3a | Paper, C4 panel | Measured, six C4 sizes |
 |---|---:|---:|---:|
@@ -27,7 +33,7 @@ tags:
 | BNSL / NoLoss | 3.94 / 2.11 | — | Unmeasured |
 | Average ablation | Included | — | Unmeasured |
 
-Over 8,910 paired targets, NeuNeu won 337 of 396 task–size pairs, LC-PFN won 59 and there were zero ties. The headline weights each size equally after averaging across its 66 tasks. A target-weighted calculation gives 1.938734 and 3.185882 pp. The C4 panel aggregates several predictor seeds. Exact author inclusion lists and their LC-PFN release remain unverified. [Per-size chart and table](index.html) · [Measured and reported results](results.json) · [Paper, Figure 3a](https://arxiv.org/html/2601.19831v3#S2.F3) · [Official task](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2601.19831.json)
+Over 8,910 paired targets, NeuNeu won 337 of 396 task–size pairs, LC-PFN won 59 and there were zero ties. The two-method comparison weights each size equally after averaging across its 66 tasks. A target-weighted calculation gives 1.938734 and 3.185882 pp. The C4 panel aggregates several predictor seeds. Exact author inclusion lists and their LC-PFN release remain unverified. [Coverage and original scores](https://mapotofu9-neuneu-c4.static.hf.space/#paired) · [Measured and reported results](results.json) · [Paper, Figure 3a](https://arxiv.org/html/2601.19831v3#S2.F3) · [Official task](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/papers/resolve/main/data/p/2601.19831.json)
 
 ## Inputs and split
 
