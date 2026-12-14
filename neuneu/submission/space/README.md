@@ -25,11 +25,13 @@ When we first tried to pick a paper from the list, we asked our agent to recomme
 
 We initially thought the paper presented a model predicting performance when model parameter is increasing, but it turns out it is able to predict across model sizes and training steps.
 
-During the reproduction, we have several interesting findings. First NeuNeu wins even when Logistic knows the future. Logistic receives measured validation losses from future checkpoints. NeuNeu only has early training information. NeuNeu still has lower error rate given the disadvantages. Second, the results show that NeuNeu does better when model size is bigger, it starts to win over Logistic starting around 300M model size. Third, identical early scores can lead to very different futures. For example, at training step 10,000, both tasks scored 31.75%, but scores differently in subsequent steps.
+During the reproduction, we have several interesting findings. First NeuNeu wins even when Logistic knows the future. Logistic receives measured validation losses from future checkpoints. NeuNeu only has early training information. NeuNeu still has lower error rate given the disadvantages. Second, the results show that NeuNeu does better when model size is bigger, it starts to win over Logistic starting around 300M model size. Third, nearly identical early scores can lead to very different futures.
+
+At training step 10,000, the same model’s scores on HellaSwag and Formal Logic both round to 31.75%. In our explainer, we first ask readers to guess which task will have higher average accuracy over the next 28 checkpoints. When we reveal the results, readers can see how difficult it is to predict future performance from current accuracy alone.
 
 Our biggest limitation of reproducing was data availability. We take C4 as our evaluation dataset and it doesn't cover all the cases in paper. Although our results show that NeuNeu has a mean absolute prediction error of around 1.93 percentage points, we cannot fully verify the original claim because we didn't cover more datasets or using more seeds to run the tests. This experience taught us that there is a difference between reproducing a number and validating a scientific claim.
 
-**[Try the interactive explainer](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html).** At step 10,000 of training, the same C4 model scored 31.75% on two tests after rounding. Inspect the early curves and predict which test will score higher. Then draw a forecast on any of 396 curves. Switch the loss input after the reveal to see how it changes the Logistic forecast. The word-loss demo uses an invented sentence and synthetic values to illustrate what averaging can hide.
+**[Try the interactive explainer](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html).** Draw your own forecast on any of 396 curves. Switch the loss input after the reveal to see how it changes the Logistic forecast. The word-loss demo uses an invented sentence and synthetic values to illustrate what averaging can hide.
 
 ## Three methods on the same 8,778 targets
 
