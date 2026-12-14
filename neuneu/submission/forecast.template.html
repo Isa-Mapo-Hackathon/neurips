@@ -1,195 +1,150 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Predict the curve · NeuNeu</title>
+<title>Same score, different futures · NeuNeu</title>
+<meta name="description" content="Make a forecast from eight early scores, then test your intuition against three methods on real C4 training curves.">
 <style>
-*{box-sizing:border-box}body{background:#f5f5ee;color:#132f32;font:16px/1.4 system-ui;margin:0}
-main{width:min(1040px,94%);margin:2vh auto}header,nav,.row,footer,.legend{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-header,footer,.row{justify-content:space-between}header{border-bottom:1px solid #bbcbc6;padding:8px 0 14px}
-small,header,output{font:600 13px ui-monospace,monospace;letter-spacing:.045em}header{letter-spacing:.12em}
-.logo{display:flex;gap:9px;align-items:center}
-h1{font-size:clamp(31px,4.8vw,58px);letter-spacing:-.055em;line-height:1.08;margin:22px 0 8px}
-p{margin:6px 0 15px}nav{margin:16px 0}button,select{border:1px solid #afbfba;background:white;color:inherit;border-radius:9px;padding:10px 13px;font:600 15px system-ui;cursor:pointer;min-height:44px}
-select{max-width:100%}nav label{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14px;min-width:0}
-nav label+label{flex:1}nav select{min-width:0}button:hover{border-color:#087167;background:#e9f6ef}
-:focus-visible{outline:3px solid #265df3;outline-offset:3px}
-section{background:white;border:1px solid #cfdbd6;border-radius:18px;padding:18px 24px;box-shadow:0 4px 0 #18383c08}
-#plot{display:block;width:100%;height:clamp(222px,33vh,370px);touch-action:none;user-select:none}
-.legend{font-size:14px;font-weight:600}.key:before{content:"";width:24px;display:inline-block;border-top:3px solid var(--c);vertical-align:middle;margin-right:6px}
-.key:nth-child(2):before{border-top-style:dashed}.key:nth-child(4):before{border-top-style:dotted}
-#controls,#scores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;margin:12px 0 16px}
-#controls label,#scores div{font-size:14px;font-weight:600}output{float:right;color:#ae4008}input{width:100%;margin:0;height:32px;accent-color:#c45315;cursor:pointer}
-#scores strong{display:block;font-size:25px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-[hidden]{display:none!important}.actions{display:flex;gap:8px}#go{background:#123e3d;color:white;border-color:transparent;padding-inline:22px}#go:hover{background:#076458}
-#hint{flex:1;min-width:220px;font-size:15px}footer,details{font-size:14px;margin-top:14px}summary{cursor:pointer;font-weight:650}a{color:#09645c}table{width:100%;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:4px;border-bottom:1px solid #ddd}
-@media(max-width:640px){header{font-size:11px}h1{margin-top:14px}section{padding:13px 10px}nav{gap:8px;margin:10px 0}nav label{display:block}nav select{display:block;width:100%}#mix{width:44px;padding:0;align-self:end}#mix span{display:none}#plot{height:235px}.legend{font-size:12px;gap:8px}.key:before{width:13px}.row{gap:6px}.actions{width:100%}#go{flex:1}output{display:block;float:none;margin:4px 0}#controls,#scores{margin:8px 0;gap:8px}#scores strong{font-size:20px}small{font-size:11px}main{margin:4px auto}p{font-size:15px}table{font-size:11px}th,td{padding:2px}}
-#scores{grid-template-columns:repeat(4,1fr);gap:8px}
-#advantage{background:#fdf1f6;border-left:3px solid #ac225b;padding:8px 12px;font-size:14px}
-.key:nth-child(5):before{border-top:4px double var(--c)}
-tr.excluded{background:#fff3d8}
-@media(max-width:640px){#scores{grid-template-columns:1fr 1fr}#scores div{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:space-between}#scores strong{font-size:16px}#numbers{overflow-x:auto}}
+__CSS__
 </style>
-<main>
-<header><span class="logo"><svg width="36" height="24" viewBox="0 0 36 24" aria-hidden="true"><path d="M1 21L11 11L17 16L28 4" fill="none" stroke="#087167" stroke-width="4"/><circle cx="30" cy="4" r="4" fill="#ce5518"/></svg> NEUNEU / C4</span> <span>06 SIZES · 66 TASKS</span></header>
-<h1>Can you predict the curve?</h1>
-<p>See how accurate a model is early in training. Sketch what happens next, then compare your forecast with three forecasting methods.</p>
-<nav aria-label="Choose a curve">
-<label>Model size <select id="size"></select></label>
-<label>Task <select id="task"></select></label>
-<button id="mix" aria-label="Try a random curve">⤨ <span>Shuffle</span></button>
-</nav>
-<section>
-<div class="row"><div class="legend" id="legend"></div><small id="count"></small></div>
-<svg id="plot" role="img" aria-label="Accuracy by training step. Data table below. Adjust your prediction with the sliders."></svg>
-<div id="controls"></div>
-<div id="scores" hidden></div>
-<p id="advantage" hidden></p>
-<div class="row"><div id="hint" role="status"></div><div class="actions"><button id="reset">Reset</button><button id="go">Reveal results →</button></div></div>
+</head>
+<body>
+<main id="compare">
+<header id="forecast">
+  <a class="brand" href="#compare" aria-label="NeuNeu, compare two tasks">
+    <svg width="37" height="28" viewBox="0 0 37 28" fill="none" aria-hidden="true">
+      <path d="M2 22L11 14L19 18L33 4" stroke="#087461" stroke-width="3.5"/>
+      <path d="M2 11L11 17L19 12L33 22" stroke="#bc490c" stroke-width="3.5" stroke-dasharray="4 2"/>
+      <circle cx="33" cy="4" r="3.6" fill="#087461"/><circle cx="33" cy="22" r="3.6" fill="#bc490c"/>
+    </svg>NeuNeu<span>C4</span>
+  </a>
+  <nav aria-label="Explore the experiment">
+    <a id="compareLink" href="#compare" aria-current="page">Compare two tasks</a>
+    <a id="playLink" href="#forecast">Make a forecast</a>
+  </nav>
+  <a class="report" href="__REPORT__">Full report <span aria-hidden="true">↗</span></a>
+</header>
+<noscript>Enable JavaScript to explore the measured curves. The full report also includes the scores in tables.</noscript>
+<section id="guide" aria-labelledby="guideTitle">
+  <h1 id="guideTitle" tabindex="-1">Same score. <em>What comes next?</em></h1>
+  <p class="intro">One 300M model, two tests. At step 10,000, both scores round to <strong id="shared"></strong>.</p>
+  <div class="lesson">
+    <div class="graph">
+      <div class="readout">
+        <span class="task-a">HellaSwag <strong id="hellaAcc"></strong></span>
+        <span class="task-b">Formal Logic <strong id="logicAcc"></strong></span>
+        <span id="currentStep"></span>
+      </div>
+      <svg class="chart" id="pairedPlot" role="slider" tabindex="0" aria-label="Explore the observed training steps" aria-orientation="horizontal" aria-valuemin="1" aria-describedby="exploreTip"></svg>
+      <div class="underplot">
+        <span id="exploreTip">Slide or use ← → to inspect.</span>
+        <button class="text" id="dataOpen" aria-haspopup="dialog">View data</button>
+      </div>
+    </div>
+    <div class="question">
+      <div id="ask">
+        <span class="eyebrow">Your prediction</span>
+        <h2>Which test will score higher on average over the next 28 checkpoints?</h2>
+        <div id="choices">
+          <button data-pick="0"><i class="dot a"></i><span>HellaSwag<small>Choose a likely story ending</small></span></button>
+          <button data-pick="1"><i class="dot b"></i><span>Formal Logic<small>Reason about statements</small></span></button>
+          <button data-pick="2"><i class="equal">≈</i><span>About the same<small>Within 1 percentage point</small></span></button>
+        </div>
+      </div>
+      <div id="outcome" hidden>
+        <div class="pair-feedback"><span id="feedback" class="eyebrow"></span><button class="text" id="again">Try again</button></div>
+        <h2 id="outcomeTitle" tabindex="-1"></h2>
+        <p id="insight"></p>
+        <p class="future-label">Mean accuracy over all 28 later checkpoints</p>
+        <div class="means">
+          <button data-try="hellaswag"><small>HellaSwag</small><strong id="hellaMean"></strong><span>Try this task →</span></button>
+          <button data-try="mmlu_formal_logic"><small>Formal Logic</small><strong id="logicMean"></strong><span>Try this task →</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<details><summary>How does forecasting work?</summary>
-<p>Each dot marks a checkpoint, a snapshot of a model during training. Accuracy is the percentage of questions it answers correctly. A model can improve overall while losing accuracy on a particular task.</p>
-<p>We show roughly the first fifth of available checkpoints. LC-PFN uses the early curve and training schedule. NeuNeu also sees how likely the model thinks individual words are at the last visible step. That extra information could distinguish two models with similar early scores. This comparison alone cannot tell us why a predictor wins.</p>
-<p>We connect your three guesses with straight lines and score only checkpoints available to all four players. Mean absolute error (MAE) averages the size of each miss. Predicting 51% when the model scored 47% costs 4 percentage points (pp). Lower is better.</p>
-<p>Logistic learns a separate S-shaped curve for each task from 4,160 non-C4 checkpoints. It converts the model’s measured loss on Pile text at each future step into a predicted accuracy. That gives it information you would have to wait for in practice. The paper used a different validation set, WebOrganizer shard 141.</p><p>On the 8,778 shared targets, NeuNeu averaged 1.93 pp, Logistic 2.48 pp and LC-PFN 3.19 pp. Logistic had lower error than NeuNeu at 90M and 150M. Try changing the size to see whether the same pattern holds for your task.</p><p>In the original two-method study of 8,910 targets across six equally weighted C4 sizes, NeuNeu averaged 1.93 pp versus 3.20 pp for LC-PFN. NeuNeu won 337 of 396 comparisons. One predictor seed and one data family leave the full Figure 3a claim inconclusive.</p></details>
-<details id="numbers"><summary>Checkpoint values</summary><table id="table"></table></details>
-<footer><span>Data from <a href="https://huggingface.co/datasets/allenai/DataDecide-eval-results">AI2 DataDecide</a> · <a href="https://opendatacommons.org/licenses/by/1-0/">ODC-By 1.0</a></span><a href="https://arxiv.org/abs/2601.19831v3">Neural Neural Scaling Laws ↗</a></footer>
+<section id="lab" hidden aria-labelledby="labTitle">
+  <h1 id="labTitle" tabindex="-1">Can you <em>predict the curve?</em></h1>
+  <p class="intro">Draw what happens next, then compare your forecast with three methods.</p>
+  <div class="settings">
+    <label>Model size<select id="size"></select></label>
+    <label>Task<select id="task"></select></label>
+    <button id="mix" aria-label="Shuffle to a different curve"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"><path d="M2 5H5C9 5 11 15 15 15H18M15 12L18 15L15 18M2 15H5Q7 15 8 12M12 8Q13 5 15 5H18M15 2L18 5L15 8"/></svg><span>Shuffle</span></button>
+  </div>
+  <div class="game">
+    <div class="row"><div class="legend" id="legend"></div><small id="count"></small></div>
+    <svg class="chart" id="plot" role="img" aria-label="Task accuracy by training step. Use the sliders below to change your forecast."></svg>
+    <div id="controls"></div>
+    <div id="scores" hidden role="group" aria-live="polite" aria-label="Mean absolute forecast error in percentage points"></div>
+    <div id="advantage" hidden>
+      <label for="lossChoice">Logistic input</label>
+      <select id="lossChoice" aria-describedby="lossNote">
+        <option value="pile">Pile loss</option>
+        <option value="mean10">Ten-set average</option>
+      </select>
+      <span id="lossNote"></span>
+    </div>
+    <div class="row game-bottom">
+      <div id="hint" role="status"></div>
+      <div class="actions"><button id="reset">Reset</button><button id="go">Reveal results →</button></div>
+    </div>
+  </div>
+</section>
+<section class="clues" aria-labelledby="clueTitle">
+  <div class="row">
+    <h2 id="clueTitle">What can each forecaster see?</h2>
+    <button id="openWords" class="text" aria-haspopup="dialog"><span class="mini-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Try the word-loss demo <span aria-hidden="true">↗</span></button>
+  </div>
+  <div class="inputs">
+    <article><h3><i class="signal early" aria-hidden="true"></i>You &amp; LC-PFN</h3>
+      <p>You both see the early scores and the training schedule. LC-PFN uses patterns learned from other curves.</p></article>
+    <article><h3><i class="signal words" aria-hidden="true"></i>NeuNeu</h3>
+      <p>The same clues, plus the probability the model gave each of 256,000 words in a text sample at the last visible step.</p></article>
+    <article><h3><i class="signal future" aria-hidden="true"></i>Logistic</h3>
+      <p>A single measure of text prediction error at each <strong>future</strong> step. You can only get this clue once training reaches that step.</p></article>
+  </div>
+</section>
+<footer>
+  <span><button class="text" id="detailsOpen" aria-haspopup="dialog">How this works</button><button class="text" id="numbersOpen" aria-haspopup="dialog" hidden>Checkpoint values</button></span>
+  <span>Data from <a href="https://huggingface.co/datasets/allenai/DataDecide-eval-results" target="_blank" rel="noopener noreferrer">AI2 DataDecide</a> · <a href="https://opendatacommons.org/licenses/by/1-0/" target="_blank" rel="noopener noreferrer">ODC-By</a></span>
+  <a href="https://arxiv.org/abs/2601.19831v3" target="_blank" rel="noopener noreferrer">Neural Neural Scaling Laws ↗</a>
+</footer>
 </main>
+<dialog id="wordDemo" aria-labelledby="wordTitle">
+  <div class="row"><span class="eyebrow">Illustration · synthetic values</span><button class="close" aria-label="Close word example">×</button></div>
+  <h2 id="wordTitle">Same average, different words</h2>
+  <p>A taller bar means a word surprised the model more. Move the slider to change how well Model B predicts each word. Watch both averages.</p>
+  <div id="wordRows"></div>
+  <label for="variation">Difference between easy and hard words</label>
+  <input id="variation" type="range" min="0" max="9" value="6">
+  <p id="wordSummary" role="status"></p>
+  <p>Logistic sees an average at each future step. NeuNeu sees individual word probabilities at the last early step. This toy example shows what an average hides. It cannot tell us why one forecast wins.</p>
+  <form method="dialog"><button class="solid">Back to the curves</button></form>
+</dialog>
+<dialog id="details" aria-labelledby="detailsTitle">
+  <div class="row"><span class="eyebrow">About the experiment</span><button class="close" aria-label="Close explanation">×</button></div>
+  <h2 id="detailsTitle">How this works</h2>
+  <h3>Why two curves?</h3>
+  <p>The same 300M-parameter C4 model took both tests. A checkpoint is a saved stage of training. Both scores round to 31.75% at step 10,000, but the paths there differ. Both tasks share the same model and word probabilities. The example illustrates the limits of a single accuracy score. It does not isolate the effect of word probabilities.</p>
+  <h3>What does word loss mean?</h3>
+  <p>It measures surprise. If the model gave the next word probability <em>p</em>, the loss for that word is −ln(<em>p</em>). A 37% chance gives a loss of about 1. In the demo each probability refers to the next word given the words before it.</p>
+  <h3>What is a forecast?</h3>
+  <p>We show roughly the first fifth of the checkpoints. Drag three handles or use the sliders to guess the rest. We connect your guesses by straight lines in training steps. The chart can rescale on reveal. The stored forecasts and scores are embedded so the activity also works offline.</p>
+  <h3>How do we score it?</h3>
+  <p>We average the absolute difference between each prediction and actual accuracy. A prediction of 51% when the model scored 47% costs 4 percentage points (pp). A smaller error is better. All four players use the same steps. At 300M, two steps lack Logistic inputs, leaving 26 scored steps. The two-task example uses all 28 observed future scores because it compares actual outcomes only.</p>
+  <h3>What did we reproduce?</h3>
+  <p>We fitted a Logistic curve per task on 4,160 non-C4 checkpoints. Lower loss means better text prediction. After the reveal, switch between loss on the Pile, a collection of texts, and the mean loss across ten validation sets. Both substitute for the paper’s unavailable WebOrganizer losses. Over 8,778 common targets, averaging by task and then by size, NeuNeu scored 1.93 pp, Logistic 2.48 pp with the Pile or 2.49 pp with ten sets, and LC-PFN 3.19 pp. The original two-method study has 8,910 targets. One predictor seed and one data family leave the full Figure 3a claim inconclusive.</p>
+</dialog>
+<dialog id="values" aria-labelledby="tableTitle">
+  <div class="row"><h2 id="tableTitle">Checkpoint values</h2><button class="close" aria-label="Close checkpoint values">×</button></div>
+  <div class="tables" role="region" aria-labelledby="tableTitle" tabindex="0"><table id="table"></table><table id="pairTable"></table></div>
+</dialog>
 <script>
 "use strict";
 const dataset=__DATA__;
-const $=id=>document.getElementById(id);
-const size=$('size'), task=$('task'), plot=$('plot');
-const colors=['#123e3d','#bd470b','#6642ca','#047eac','#ac225b'];
-const names=['Actual','You','NeuNeu','LC-PFN','Logistic'];
-const fmt=x=>(x*100).toFixed(1)+'%';
-const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-let steps,cut,truth,neural,lc,logistic,matched,knots,guess,shown,drag,scale;
-for(const s of Object.keys(dataset))size.add(new Option(s,s));
-size.value='300M';
-for(const key of Object.keys(dataset[size.value].tasks)){
- const title=key.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase()).replace(/^Arc /,'ARC ').replace(/^Mmlu /,'MMLU · ');
- task.add(new Option(title,key));
-}
-task.value='arc_easy';
-function start(){
- const d=dataset[size.value];
- steps=d.steps;cut=d.cut;
- [truth,neural,lc,logistic]=d.tasks[task.value];
- matched=logistic.flatMap((v,i)=>v===null?[]:[i]);
- $('advantage').hidden=true;$('advantage').textContent='';
- shown=false; drag=null;
- knots=[cut-1,...[1,2,3].map(k=>cut-1+Math.round((steps.length-cut)*k/3))];
- guess=knots.map(()=>truth[cut-1]);
- $('controls').hidden=false;$('scores').hidden=true;$('scores').replaceChildren();
- $('controls').innerHTML=knots.slice(1).map((i,j)=>'<label>Step '+steps[i].toLocaleString('en-US')+' <output></output><input type="range" min="0" max="1000" aria-label="Predicted accuracy at step '+steps[i]+'"></label>').join('');
- sliders().forEach((el,j)=>el.oninput=()=>{guess[j+1]=+el.value/1000;draw()});
- $('go').textContent='Reveal results →';
- $('reset').textContent='Reset';
- $('hint').textContent='Drag the three orange points or adjust the sliders. A flat line predicts no change.';
- draw();
-}
-function sliders(){return [...document.querySelectorAll('input')]}
-function predict(i){
- const j=knots.findIndex(k=>k>=i);
- if(!j)return guess[0];
- const t=(steps[i]-steps[knots[j-1]])/(steps[knots[j]]-steps[knots[j-1]]);
- return guess[j-1]+t*(guess[j]-guess[j-1]);
-}
-function draw(){
- const w=plot.clientWidth,h=plot.clientHeight,L=42,R=w-19,B=h-40,T=37;
- const x=i=>L+(R-L)*(steps[i]-steps[0])/(steps.at(-1)-steps[0]);
- const prefix=truth.slice(0,cut), last=prefix.at(-1);
- const values=shown?[...truth,...neural,...lc,...logistic.filter(v=>v!==null),...guess]:[...prefix,...guess];
- const low=Math.floor(Math.min(...values,last-.12)*10)/10;
- const high=Math.ceil(Math.max(...values,last+.12)*10)/10;
- if(drag===null)scale=[Math.max(0,low),Math.min(1,high)];
- const [lo,hi]=scale,y=v=>B-(v-lo)*(B-T)/(hi-lo);
- plot.coords={x,y,inv:p=>clamp(lo+(B-p)*(hi-lo)/(B-T),0,1)};
- const anchor=x(cut-1);
- const user=steps.map((_,i)=>predict(i));
- const lines=[shown?truth:prefix,user.slice(cut-1),[last,...neural],[last,...lc],[null,...logistic]];
- const shownNames=shown?names:['Observed','Your forecast'];
- $('legend').innerHTML=shownNames.map((n,j)=>'<span class="key" style="--c:'+colors[j]+'">'+n+'</span>').join('');
- $('count').textContent=cut+' observed · '+(shown?matched.length+' scored':(steps.length-cut)+' hidden');
- const label=(a,b,s,align='middle')=>'<text x="'+a+'" y="'+b+'" text-anchor="'+align+'" fill="#45635f" font-size="12">'+s+'</text>';
- let svg='<rect x="'+anchor+'" y="'+T+'" width="'+(R-anchor)+'" height="'+(B-T)+'" fill="'+(shown?'#f2f6f6':'#fff6e9')+'"/>';
- svg+=label(L,22,'Accuracy','start')+label(R,22,shown?'Forecast period':'Your turn →','end');
- for(let k=0;k<=4;k++){
-  const v=lo+k*(hi-lo)/4,p=y(v);
-  svg+='<path stroke="#dce5e3" d="M'+L+' '+p+'H'+R+'"/>'+label(L-6,p+4,+(v*100).toFixed(1)+'%','end');
- }
- svg+='<path stroke="#829792" stroke-dasharray="3 4" d="M'+anchor+' '+T+'V'+B+'"/>';
- svg+=(anchor-L>62?label(L,B+18,steps[0],'start'):'')+label(anchor,B+18,steps[cut-1])+label(R,B+18,steps.at(-1),'end')+label((L+R)/2,h-2,'Training step');
- for(const j of shown?[3,2,1,0]:[0,1]){
-  const points=lines[j].map((v,i)=>[x(i+(j?cut-1:0)),y(v)]);
-  svg+='<polyline fill="none" stroke="'+colors[j]+'" stroke-width="'+(j===0?3:2.5)+'" stroke-linejoin="round" stroke-dasharray="'+['none','7 4','none','2 3'][j]+'" points="'+points.join(' ')+'"/>';
-  if(!j)for(const [a,b] of points)svg+='<circle cx="'+a+'" cy="'+b+'" r="3.2" fill="'+colors[j]+'"/>';
- }
- if(!shown)sliders().forEach((el,j)=>{
-  const v=guess[j+1];
-  el.value=Math.round(v*1000);el.setAttribute('aria-valuetext',fmt(v));
-  el.previousElementSibling.textContent=fmt(v);
-  svg+='<circle cx="'+x(knots[j+1])+'" cy="'+y(v)+'" r="8" stroke="#bd470b" stroke-width="4" fill="white" style="cursor:ns-resize"/>';
- });
- if(shown){
-  let path='';
-  logistic.forEach((v,i)=>{
-   const a=x(cut+i);
-   if(v===null){
-    svg+='<path stroke="#976620" d="M'+(a-3)+' '+(B-6)+'l6 6m0 -6l-6 6"/>';
-    return;
-   }
-   path+=(i && logistic[i-1]!==null?'L':'M')+a+' '+y(v);
-   svg+='<rect width="5" height="5" x="'+(a-2.5)+'" y="'+(y(v)-2.5)+'" fill="'+colors[4]+'"/>';
-  });
-  svg+='<path data-series="logistic" d="'+path+'" fill="none" stroke="'+colors[4]+'" stroke-width="2"/>';
- }
- plot.innerHTML=svg;
- $('table').innerHTML='<thead><tr><th>Step</th>'+shownNames.map(n=>'<th>'+n+'</th>').join('')+'</tr></thead><tbody>'+lines[0].map((v,i)=>'<tr'+(shown&&logistic[i-cut]===null?' class="excluded"':'')+'><td>'+steps[i]+'</td><td>'+fmt(v)+'</td>'+(shown?[user[i],neural[i-cut],lc[i-cut],logistic[i-cut]].map(t=>'<td>'+(i<cut?'—':t===null?'Skipped':fmt(t))+'</td>').join(''):'<td>—</td>')+'</tr>').join('')+'</tbody>';
-}
-function move(e){
- if(drag===null||e.pointerId!==drag.id)return;
- guess[drag.j]=Math.round(1000*plot.coords.inv(e.clientY-plot.getBoundingClientRect().top))/1000;
- draw();
-}
-plot.onpointerdown=e=>{
- if(shown||drag!==null)return;
- const px=e.clientX-plot.getBoundingClientRect().left;
- if(px<plot.coords.x(cut-1))return;
- const distance=j=>Math.abs(plot.coords.x(knots[j])-px);
- drag={id:e.pointerId,j:[1,2,3].sort((a,b)=>distance(a)-distance(b))[0]};
- plot.setPointerCapture(e.pointerId);move(e);
-};
-plot.onpointermove=move;
-plot.onlostpointercapture=()=>{drag=null;draw()};
-function reveal(){
- shown=true;drag=null;
- const actual=truth.slice(cut);
- const errors=[actual.map((_,i)=>predict(i+cut)),neural,lc,logistic].map(arr=>
-  100*matched.reduce((s,i)=>s+Math.abs(arr[i]-actual[i]),0)/matched.length);
- $('scores').innerHTML=errors.map((v,i)=>'<div style="color:'+colors[i+1]+'">'+names[i+1]+'<strong>'+v.toFixed(2)+' pp</strong></div>').join('');
- $('controls').hidden=true;$('scores').hidden=false;
- const best=errors.indexOf(Math.min(...errors));
- $('advantage').hidden=false;
- $('advantage').textContent='Logistic gets an extra clue. It sees measured Pile loss at each future step. Lower loss means the model predicts text better.'+
- (matched.length<actual.length?' × marks steps 11,250 and 22,500. No loss was available, so everyone skips both.':'');
- const misses=matched.map(i=>predict(i+cut)-actual[i]);
- const worst=misses.reduce((a,b,i)=>Math.abs(b)>Math.abs(misses[a])?i:a,0);
- const gap=misses[worst];
- $('hint').textContent=['You were','NeuNeu was','LC-PFN was','Logistic was'][best]+' closest. Scores are average misses in percentage points (pp). Your biggest miss was '+(100*Math.abs(gap)).toFixed(1)+' pp too '+(gap>0?'high':'low')+' at step '+steps[cut+matched[worst]].toLocaleString('en-US')+'.';
- $('go').textContent='Next curve →';$('reset').textContent='Retry';
- draw();
-}
-function shuffle(){
- const n=task.length, k=size.selectedIndex*n+task.selectedIndex;
- const next=(k+1+Math.floor(Math.random()*(n*size.length-1)))%(n*size.length);
- size.selectedIndex=Math.floor(next/n);task.selectedIndex=next%n;start();
-}
-$('go').onclick=()=>shown?shuffle():reveal();
-$('mix').onclick=shuffle;
-$('reset').onclick=size.onchange=task.onchange=start;
-start();
-new ResizeObserver(draw).observe(plot);
+__JS__
 </script>
+</body>
 </html>

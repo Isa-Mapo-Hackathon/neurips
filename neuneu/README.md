@@ -1,8 +1,8 @@
 # Neural Neural Scaling Laws · C4 reproduction
 
-[Live report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace)
+[Live report](https://huggingface.co/spaces/MapoTofu9/neuneu-c4) · [Compare two tasks](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Make a forecast](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html#forecast) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace)
 
-How accurately can early training data predict a language model’s accuracy later in training? We compared NeuNeu, Logistic and LC-PFN across the same six C4 sizes and 66 tasks. Try making your own forecast in the interactive challenge.
+How accurately can early training data predict a language model’s accuracy later in training? We compared NeuNeu, Logistic and LC-PFN across the same six C4 sizes and 66 tasks. The interactive explainer begins with two tests where the same model gets the same rounded score. Choose what happens next, then draw your own forecast and compare it with all three methods.
 
 ## Three methods on 8,778 shared targets
 
@@ -14,7 +14,7 @@ Run the commands in this guide from the `neuneu/` directory. From the repository
 
 [Play the offline C4 prediction challenge](submission/explainer/index.html) · [Explainer notes](submission/explainer/README.md)
 
-Open the local HTML in a browser. Rebuild with `python3 submission/build_explainer.py`. With Playwright Chromium installed, run `uv run --with playwright==1.58.0 tests/check_explainer.py`.
+Open the local HTML in a browser. The Space and offline editions embed the data, styles and controls from one template. Rebuild both from this directory with `python3 submission/build_explainer.py`. With Playwright Chromium installed, run `uv run --with playwright==1.58.0 tests/check_explainer.py`.
 
 ## Original comparison on 8,910 paired targets
 

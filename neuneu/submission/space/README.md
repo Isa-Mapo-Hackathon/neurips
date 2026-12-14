@@ -15,7 +15,9 @@ tags:
 ---
 # Forecasting C4 accuracy from early checkpoints
 
-[Prediction challenge](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/main/neuneu)
+[Compare two tasks](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html) · [Make a forecast](https://mapotofu9-neuneu-c4.static.hf.space/challenge.html#forecast) · [Results dataset](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-results) · [Redacted replay trace](https://huggingface.co/datasets/MapoTofu9/neuneu-c4-trace) · [GitHub](https://github.com/Isa-Mapo-Hackathon/neurips/tree/main/neuneu)
+
+**Try the interactive explainer.** At step 10,000 of training, the same C4 model scored 31.75% on two tests after rounding. Inspect the early curves and predict which test will score higher. Then draw a forecast on any of 396 curves. Switch the loss input after the reveal to see how it changes the Logistic forecast. The word-loss demo uses an invented sentence and synthetic values to illustrate what averaging can hide.
 
 **Full Figure 3a verdict — Inconclusive.** The released seed-0 NeuNeu predictor had lower mean absolute error than LC-PFN at each of six observable C4 sizes. This covers one held-out family and one predictor seed. The original claim also covers unseen seeds and architectures, five training seeds for neural predictors, Logistic, BNSL, NoLoss and Average. We did not establish the overall ranking or the separation of the ±2σ intervals.
 
